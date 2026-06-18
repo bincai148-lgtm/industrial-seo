@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "icesnow-10kg-ice-crusher-machine",
+    "name": "10kg Ice Crusher Machine",
+    "capacity": 10,
+    "unit": "KG",
+    "capacityRange": "5-10kg",
+    "feederSize": "360*290",
+    "motorPower": 4,
+    "dimensions": "1100*650*1120",
+    "description": "Compact 10kg ice crusher machine with 4 KW motor and 360×290 mm feeder opening. Ideal for small-scale ice crushing operations in seafood markets, restaurants, and food processing facilities.",
+    "features": [
+      "Crushing capacity of 5-10 kg per batch",
+      "4 KW motor for reliable crushing performance",
+      "360×290 mm feeder opening for easy loading",
+      "Compact footprint: 1100×650×1120 mm",
+      "Suitable for crushing block ice and tube ice",
+      "Robust construction for daily commercial use"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Seafood Processing",
+      "Food Processing",
+      "Supermarket & Retail",
+      "Fishery & Fishing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-25kg-ice-crusher-machine",
+    "name": "25kg Ice Crusher Machine",
+    "capacity": 25,
+    "unit": "KG",
+    "capacityRange": "20-30kg",
+    "feederSize": "360*290",
+    "motorPower": 4,
+    "dimensions": "1120*600*1120",
+    "description": "Medium-duty 25kg ice crusher machine with 4 KW motor and wide 360×290 mm feeder. Processes 20-30 kg of ice per batch for mid-scale commercial and industrial applications.",
+    "features": [
+      "Crushing capacity of 20-30 kg per batch",
+      "4 KW motor for steady crushing output",
+      "360×290 mm feeder opening for efficient loading",
+      "Compact design: 1120×600×1120 mm",
+      "Handles block ice, tube ice, and cube ice",
+      "Durable construction for continuous operation"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Seafood Processing",
+      "Food Processing",
+      "Supermarket & Retail",
+      "Fishery & Fishing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-50kg-ice-crusher-machine",
+    "name": "50kg Ice Crusher Machine",
+    "capacity": 50,
+    "unit": "KG",
+    "capacityRange": "50kg",
+    "feederSize": "460*300",
+    "motorPower": 5.5,
+    "dimensions": "1140*700*1050",
+    "description": "Industrial 50kg ice crusher machine with 5.5 KW motor and large 460×300 mm feeder opening. Designed for high-volume ice crushing in large commercial kitchens, fishing ports, and processing plants.",
+    "features": [
+      "Crushing capacity of 50 kg per batch",
+      "5.5 KW motor for powerful crushing action",
+      "Large 460×300 mm feeder for bigger ice blocks",
+      "Sturdy build: 1140×700×1050 mm",
+      "Designed for high-volume industrial use",
+      "Low maintenance with wear-resistant components"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Seafood Processing",
+      "Food Processing",
+      "Supermarket & Retail",
+      "Fishery & Fishing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-100kg-ice-crusher-machine",
+    "name": "100kg Ice Crusher Machine",
+    "capacity": 100,
+    "unit": "KG",
+    "capacityRange": "100kg",
+    "feederSize": "550*300",
+    "motorPower": 7.5,
+    "dimensions": "1140*780*1120",
+    "description": "Heavy-duty 100kg ice crusher machine with 7.5 KW motor and extra-large 550×300 mm feeder opening. Maximum-capacity ice crushing for large industrial facilities and central ice processing plants.",
+    "features": [
+      "Crushing capacity of 100 kg per batch",
+      "7.5 KW motor for extreme crushing power",
+      "Extra-large 550×300 mm feeder for large blocks",
+      "Heavy-duty construction: 1140×780×1120 mm",
+      "Highest capacity model in the Icesnow range",
+      "Engineered for continuous industrial operation"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Seafood Processing",
+      "Food Processing",
+      "Supermarket & Retail",
+      "Fishery & Fishing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]

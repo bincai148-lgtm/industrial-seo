@@ -1,0 +1,351 @@
+[
+  {
+    "slug": "icesnow-1-ton-tube-ice-machine",
+    "name": "1 Ton Tube Ice Machine",
+    "capacity": 1,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 11,
+    "totalPower": 4.9,
+    "compressorBrand": "Danfoss",
+    "compressorPower": 6,
+    "iceCutterPower": 0.37,
+    "waterPumpPower": 0.37,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling",
+    "dimensions": "1522×960×223",
+    "weight": 960,
+    "description": "Compact 1 ton tube ice machine with Danfoss 6 HP compressor. Ideal for small-scale tube ice production for beverage cooling and food processing, featuring air cooling for simple installation.",
+    "features": [
+      "1 ton daily tube ice production capacity",
+      "11 kW refrigeration capacity for efficient ice making",
+      "Danfoss 6 HP compressor for reliable operation",
+      "4.9 kW total power consumption for energy savings",
+      "Air cooling mode for straightforward installation",
+      "Produces clear, cylindrical tube ice ideal for beverages",
+      "Compact footprint for limited space environments"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-2-ton-tube-ice-machine",
+    "name": "2 Ton Tube Ice Machine",
+    "capacity": 2,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 16.7,
+    "totalPower": 9.27,
+    "compressorBrand": "Bitzer",
+    "compressorPower": 6,
+    "iceCutterPower": 0.5,
+    "waterPumpPower": 0.37,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling",
+    "dimensions": "1689×1250×2438",
+    "weight": 1200,
+    "description": "Reliable 2 ton tube ice machine with Bitzer 6 HP compressor. Designed for small to medium tube ice production with 16.7 kW refrigeration capacity and air cooling for easy deployment.",
+    "features": [
+      "2 ton daily tube ice production capacity",
+      "16.7 kW refrigeration capacity for steady output",
+      "Bitzer 6 HP compressor for reliable ice making",
+      "9.27 kW total power consumption",
+      "Air cooling for simplified installation and maintenance",
+      "1200 kg robust construction for continuous operation"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-3-ton-tube-ice-machine",
+    "name": "3 Ton Tube Ice Machine",
+    "capacity": 3,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 26.5,
+    "totalPower": 9.85,
+    "compressorBrand": "Bitzer",
+    "compressorPower": 12,
+    "iceCutterPower": 0.75,
+    "waterPumpPower": 0.55,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "1765×1610×2466",
+    "weight": 1400,
+    "description": "Medium-capacity 3 ton tube ice machine with Bitzer 12 HP compressor. Offers dual cooling mode flexibility — air cooling or water cooling — for adaptable installation in various environments.",
+    "features": [
+      "3 ton daily tube ice production capacity",
+      "26.5 kW refrigeration capacity for efficient production",
+      "Bitzer 12 HP compressor for reliable performance",
+      "9.85 kW total power for balanced efficiency",
+      "Dual cooling mode: air cooling or water cooling",
+      "Produces clear, uniform tube ice for commercial use"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-5-ton-tube-ice-machine",
+    "name": "5 Ton Tube Ice Machine",
+    "capacity": 5,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 54,
+    "totalPower": 18,
+    "compressorBrand": "Bitzer",
+    "compressorPower": 20,
+    "iceCutterPower": 1.1,
+    "waterPumpPower": 0.75,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "1800×1500×2920",
+    "weight": 2100,
+    "description": "Industrial 5 ton tube ice machine featuring a Bitzer 20 HP compressor and 54 kW refrigeration capacity. Dual cooling mode for flexible installation in food processing plants and cold chain facilities.",
+    "features": [
+      "5 ton daily tube ice production capacity",
+      "54 kW refrigeration capacity for industrial output",
+      "Bitzer 20 HP compressor for heavy-duty ice making",
+      "18 kW total power consumption",
+      "Dual cooling: air cooling or water cooling",
+      "2100 kg heavy-duty construction for long service life",
+      "Suitable for beverage, concrete cooling, and food processing"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-10-ton-tube-ice-machine",
+    "name": "10 Ton Tube Ice Machine",
+    "capacity": 10,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 65,
+    "totalPower": 40,
+    "compressorBrand": "Bitzer",
+    "compressorPower": 50,
+    "iceCutterPower": 1.5,
+    "waterPumpPower": 1.1,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "2078×1550×3088",
+    "weight": 3800,
+    "description": "Large-scale 10 ton tube ice machine with Bitzer 50 HP compressor delivering 65 kW refrigeration capacity. Water-cooled design for high-efficiency tube ice production in industrial facilities.",
+    "features": [
+      "10 ton daily tube ice production capacity",
+      "65 kW refrigeration capacity for maximum productivity",
+      "Bitzer 50 HP compressor for industrial duty",
+      "40 kW total power consumption",
+      "Water cooling for optimal heat exchange efficiency",
+      "3800 kg robust construction for 24/7 operation",
+      "Advanced control system for automatic ice making"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-15-ton-tube-ice-machine",
+    "name": "15 Ton Tube Ice Machine",
+    "capacity": 15,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 122.9,
+    "totalPower": 57.6,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 75,
+    "iceCutterPower": 2.2,
+    "waterPumpPower": 2.2,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "2400×1800×4100",
+    "weight": 4200,
+    "description": "High-output 15 ton tube ice machine with Bitzer/Hanbell 75 HP compressor and 122.9 kW refrigeration. Water-cooled system engineered for large-scale industrial tube ice production.",
+    "features": [
+      "15 ton daily tube ice production capacity",
+      "122.9 kW refrigeration capacity for high-volume output",
+      "Bitzer/Hanbell 75 HP compressor for maximum power",
+      "57.6 kW total power consumption",
+      "Water cooling for sustained high efficiency",
+      "4200 kg industrial construction for continuous operation",
+      "Dual ice cutter system for uniform tube ice quality"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-20-ton-tube-ice-machine",
+    "name": "20 Ton Tube Ice Machine",
+    "capacity": 20,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 152,
+    "totalPower": 64,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 100,
+    "iceCutterPower": 2.2,
+    "waterPumpPower": 1.5,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "2400×1900×4300",
+    "weight": 4800,
+    "description": "Industrial-scale 20 ton tube ice machine featuring Bitzer/Hanbell 100 HP compressor and 152 kW refrigeration. Designed for major ice plants and large-scale concrete cooling projects.",
+    "features": [
+      "20 ton daily tube ice production capacity",
+      "152 kW refrigeration capacity for industrial mega-output",
+      "Bitzer/Hanbell 100 HP compressor for extreme duty",
+      "64 kW total power consumption",
+      "Water cooling for peak thermal efficiency",
+      "4800 kg super-heavy-duty construction",
+      "Engineered for 24/7 continuous industrial operation"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-25-ton-tube-ice-machine",
+    "name": "25 Ton Tube Ice Machine",
+    "capacity": 25,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 191.9,
+    "totalPower": 92,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 125,
+    "iceCutterPower": 2.2,
+    "waterPumpPower": 3,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "2500×2000×4500",
+    "weight": 5600,
+    "description": "Ultra-high-capacity 25 ton tube ice machine with Bitzer/Hanbell 125 HP compressor and 191.9 kW refrigeration. Built for the largest tube ice production facilities and centralized ice plants.",
+    "features": [
+      "25 ton daily tube ice production capacity",
+      "191.9 kW refrigeration capacity for massive output",
+      "Bitzer/Hanbell 125 HP compressor for industrial severity",
+      "92 kW total power consumption",
+      "Water cooling for maximum efficiency",
+      "5600 kg extra-heavy-duty construction",
+      "Reinforced ice cutter mechanism for continuous high-volume production"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-30-ton-tube-ice-machine",
+    "name": "30 Ton Tube Ice Machine",
+    "capacity": 30,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 238,
+    "totalPower": 128.7,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 150,
+    "iceCutterPower": 2.2,
+    "waterPumpPower": 3,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "2500×2250×5000",
+    "weight": 6500,
+    "description": "Flagship 30 ton tube ice machine — the largest in the Icesnow tube ice range. Generates 238 kW refrigeration capacity with Bitzer/Hanbell 150 HP compressor for mega-scale industrial tube ice production.",
+    "features": [
+      "30 ton daily tube ice production capacity — our largest tube model",
+      "238 kW refrigeration capacity for maximum industrial output",
+      "Bitzer/Hanbell 150 HP compressor for extreme ice production",
+      "128.7 kW total power consumption",
+      "Water cooling for peak efficiency",
+      "6500 kg maximum-duty construction for permanent installation",
+      "Designed for large-scale ammonia and freon refrigeration systems"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]

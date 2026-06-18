@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "north-america",
+    "name": "North America",
+    "description": "Industrial ice machines for the USA, Canada, and Mexico markets. Emphasis on energy efficiency and compliance with local regulations."
+  },
+  {
+    "slug": "europe",
+    "name": "Europe",
+    "description": "Ice machines for the European market with CE certification, high energy efficiency standards, and environmentally friendly refrigerant options."
+  },
+  {
+    "slug": "asia-pacific",
+    "name": "Asia Pacific",
+    "description": "High-demand region for industrial ice machines across China, Southeast Asia, Australia and New Zealand. Wide range of capacities needed for diverse applications."
+  },
+  {
+    "slug": "middle-east-africa",
+    "name": "Middle East & Africa",
+    "description": "Ice machines designed for high ambient temperature environments in the Middle East and African markets. Robust cooling systems are essential."
+  },
+  {
+    "slug": "latin-america",
+    "name": "Latin America",
+    "description": "Growing market for industrial ice machines in Latin America, particularly in fishing and food processing sectors across coastal regions."
+  }
+]

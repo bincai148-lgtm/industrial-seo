@@ -1,0 +1,18 @@
+[
+  { "slug": "seafood", "name": "Seafood Processing", "description": "Ice machines for seafood processing, fish storage, and seafood market display. Flake and tube ice are preferred for rapid cooling and preservation.", "icon": "fish" },
+  { "slug": "fishery", "name": "Fishery & Fishing", "description": "Industrial ice production for fishing vessels, harbors, and fish processing plants. Block ice and flake ice are commonly used for long-duration preservation.", "icon": "anchor" },
+  { "slug": "food-processing", "name": "Food Processing", "description": "Ice machines integrated into food manufacturing lines for temperature control, mixing, and preservation.", "icon": "utensils" },
+  { "slug": "supermarket", "name": "Supermarket & Retail", "description": "Commercial ice machines for supermarket displays, retail fish counters, and grocery cold chains.", "icon": "shopping-cart" },
+  { "slug": "concrete-cooling", "name": "Concrete Cooling", "description": "Large-scale ice systems for mass concrete cooling in dam, bridge, and high-rise construction.", "icon": "hard-hat" },
+  { "slug": "chemical", "name": "Chemical & Industrial", "description": "Industrial ice machines for chemical processing and manufacturing process temperature control.", "icon": "flask" },
+  { "slug": "hotel", "name": "Hotel & Hospitality", "description": "Commercial ice machines for hotels, bars, restaurants, and hospitality venues.", "icon": "building" },
+  { "slug": "beverage", "name": "Beverage Industry", "description": "Ice production for beverage manufacturing, bottling plants, and drink cooling.", "icon": "coffee" },
+  { "slug": "laboratory", "name": "Laboratory & Research", "description": "Specialized ice machines for scientific laboratories and medical research.", "icon": "microscope" },
+  { "slug": "logistics", "name": "Cold Chain Logistics", "description": "Ice production for cold chain transportation, refrigerated logistics, and distribution hubs.", "icon": "truck" },
+  { "slug": "retail", "name": "Retail & Small Business", "description": "Compact ice machines for small retail businesses, convenience stores, and local markets.", "icon": "store" },
+  { "slug": "pharmaceutical", "name": "Pharmaceutical", "description": "Ice machines for pharmaceutical manufacturing, cold chain drug storage, and laboratory temperature control requiring ISO-grade ice.", "icon": "flask" },
+  { "slug": "mining", "name": "Mining & Tunneling", "description": "Industrial ice systems for deep mine cooling and tunnel construction temperature management.", "icon": "hard-hat" },
+  { "slug": "data-center", "name": "Data Center Cooling", "description": "Large-scale ice-based thermal storage systems for data center cooling and peak load shifting.", "icon": "building" },
+  { "slug": "ice-rink", "name": "Ice Rink & Sports", "description": "Ice production systems for skating rinks, curling facilities, and winter sports venues.", "icon": "building" },
+  { "slug": "catering", "name": "Catering", "description": "Ice machines for catering businesses, buffet setups, and food service operations requiring reliable ice supply for food presentation and beverage cooling.", "icon": "utensils" }
+]

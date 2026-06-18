@@ -1,0 +1,11 @@
+[
+  { "slug": "icesnow", "name": "Icesnow", "description": "Icesnow is a leading Chinese manufacturer of industrial flake ice machines, offering reliable and energy-efficient solutions from 0.3 to 50 tons daily capacity for global fishery and food processing markets.", "origin": "China" },
+  { "slug": "copeland", "name": "Copeland", "description": "Copeland compressors are known for reliability and efficiency in commercial refrigeration. Ideal for small to medium ice machines requiring consistent performance.", "origin": "USA" },
+  { "slug": "bitzer", "name": "Bitzer", "description": "Bitzer semi-hermetic compressors deliver industrial-grade durability and energy efficiency for medium to large ice production systems worldwide.", "origin": "Germany" },
+  { "slug": "mycom", "name": "Mycom", "description": "Mycom screw compressors provide heavy-duty ammonia refrigeration for large-scale industrial ice plants with the lowest total cost of ownership.", "origin": "Japan" },
+  { "slug": "frascold", "name": "Frascold", "description": "Frascold compressors offer European engineering excellence for medium-capacity refrigeration applications with superior energy ratings.", "origin": "Italy" },
+  { "slug": "danfoss", "name": "Danfoss", "description": "Danfoss provides compact, high-efficiency refrigeration solutions for small to medium commercial ice machines with advanced digital controls.", "origin": "Denmark" },
+  { "slug": "grasso", "name": "Grasso", "description": "Grasso reciprocating and screw compressors set the standard for heavy industrial ammonia refrigeration with decades of proven reliability.", "origin": "Netherlands" },
+  { "slug": "panasonic", "name": "Panasonic", "description": "Panasonic compressors deliver compact, high-efficiency performance for small-scale commercial ice machines with advanced inverter technology.", "origin": "Japan" },
+  { "slug": "hanbell", "name": "Hanbell", "description": "Hanbell screw compressors provide reliable and energy-efficient refrigeration for large-scale industrial ice production systems worldwide.", "origin": "China" }
+]

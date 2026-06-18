@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "icesnow-1-ton-ice-block-machine",
+    "name": "1 Ton Ice Block Machine",
+    "capacity": 1,
+    "unit": "Ton/24H",
+    "compressorPower": 4,
+    "compressorBrand": "Danfoss",
+    "coolingWay": "Air Cooling",
+    "iceWeight": "5/10/25",
+    "description": "Compact 1 ton ice block machine with Danfoss 4 kW compressor. Air-cooled design produces 5 kg, 10 kg, or 25 kg ice blocks. Ideal for small-scale ice production for fishing and food preservation.",
+    "features": [
+      "1 ton daily ice block production capacity",
+      "Danfoss 4 kW compressor for reliable performance",
+      "Air cooling for simple installation and maintenance",
+      "Produces 5 kg, 10 kg, or 25 kg ice blocks",
+      "Compact design for limited space facilities",
+      "Energy-efficient operation for small-scale production"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-2-ton-ice-block-machine",
+    "name": "2 Ton Ice Block Machine",
+    "capacity": 2,
+    "unit": "Ton/24H",
+    "compressorPower": 8.1,
+    "compressorBrand": "Bitzer",
+    "coolingWay": "Water Cooling",
+    "iceWeight": "5/10/25/50",
+    "description": "Reliable 2 ton ice block machine with Bitzer 8.1 kW compressor and water cooling. Produces multiple block sizes from 5 kg to 50 kg, suitable for small to medium cold chain and fishery operations.",
+    "features": [
+      "2 ton daily ice block production capacity",
+      "Bitzer 8.1 kW compressor for efficient ice making",
+      "Water cooling for improved thermal efficiency",
+      "Versatile ice block sizes: 5, 10, 25, or 50 kg",
+      "Robust construction for continuous operation",
+      "Ideal for fishery and cold chain logistics"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-3-ton-ice-block-machine",
+    "name": "3 Ton Ice Block Machine",
+    "capacity": 3,
+    "unit": "Ton/24H",
+    "compressorPower": 10.5,
+    "compressorBrand": "Bitzer",
+    "coolingWay": "Water Cooling",
+    "iceWeight": "5/10/25/50",
+    "description": "Medium-capacity 3 ton ice block machine with Bitzer 10.5 kW compressor. Water-cooled system producing 5 to 50 kg ice blocks for expanding cold chain and food processing businesses.",
+    "features": [
+      "3 ton daily ice block production capacity",
+      "Bitzer 10.5 kW compressor for steady output",
+      "Water cooling system for consistent performance",
+      "Flexible block sizes: 5, 10, 25, or 50 kg",
+      "Durable design for 24/7 operation",
+      "Suitable for food processing and industrial cooling"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-5-ton-ice-block-machine",
+    "name": "5 Ton Ice Block Machine",
+    "capacity": 5,
+    "unit": "Ton/24H",
+    "compressorPower": 18.5,
+    "compressorBrand": "Bitzer",
+    "coolingWay": "Water Cooling",
+    "iceWeight": "10/25/50",
+    "description": "Industrial 5 ton ice block machine with Bitzer 18.5 kW compressor. Water-cooled system designed for medium-scale ice production, producing 10 kg, 25 kg, or 50 kg ice blocks for commercial use.",
+    "features": [
+      "5 ton daily ice block production capacity",
+      "Bitzer 18.5 kW compressor for industrial duty",
+      "Water cooling for maximum efficiency",
+      "Block sizes: 10, 25, or 50 kg",
+      "Heavy-duty construction for continuous operation",
+      "Suitable for fishing ports and cold chain facilities"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-10-ton-ice-block-machine",
+    "name": "10 Ton Ice Block Machine",
+    "capacity": 10,
+    "unit": "Ton/24H",
+    "compressorPower": 33.6,
+    "compressorBrand": "Bitzer/Hanbell",
+    "coolingWay": "Water Cooling / Evaporative Cooling",
+    "iceWeight": "25/50/100",
+    "description": "Large-scale 10 ton ice block machine with Bitzer/Hanbell 33.6 kW compressor. Featuring dual cooling options — water cooling or evaporative cooling — for high-volume production of 25 kg to 100 kg ice blocks.",
+    "features": [
+      "10 ton daily ice block production capacity",
+      "Bitzer/Hanbell 33.6 kW compressor for high output",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Large block sizes: 25, 50, or 100 kg",
+      "Designed for industrial-scale ice plants",
+      "Energy-efficient operation for maximum productivity"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-15-ton-ice-block-machine",
+    "name": "15 Ton Ice Block Machine",
+    "capacity": 15,
+    "unit": "Ton/24H",
+    "compressorPower": 55.2,
+    "compressorBrand": "Bitzer/Hanbell",
+    "coolingWay": "Water Cooling / Evaporative Cooling",
+    "iceWeight": "25/50/100",
+    "description": "High-output 15 ton ice block machine with Bitzer/Hanbell 55.2 kW compressor. Dual cooling configuration for large-scale production of 25 kg to 100 kg ice blocks for major industrial facilities.",
+    "features": [
+      "15 ton daily ice block production capacity",
+      "Bitzer/Hanbell 55.2 kW compressor for maximum power",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Block sizes: 25, 50, or 100 kg",
+      "Industrial-grade construction for 24/7 operation",
+      "Ideal for central ice plants and concrete cooling"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-20-ton-ice-block-machine",
+    "name": "20 Ton Ice Block Machine",
+    "capacity": 20,
+    "unit": "Ton/24H",
+    "compressorPower": 63.4,
+    "compressorBrand": "Bitzer/Hanbell",
+    "coolingWay": "Water Cooling / Evaporative Cooling",
+    "iceWeight": "25/50/100",
+    "description": "Industrial-scale 20 ton ice block machine with Bitzer/Hanbell 63.4 kW compressor. Delivers reliable production of 25-100 kg ice blocks for large cold chain operations and industrial processing plants.",
+    "features": [
+      "20 ton daily ice block production capacity",
+      "Bitzer/Hanbell 63.4 kW compressor for heavy duty",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Large block sizes: 25, 50, or 100 kg",
+      "Built for continuous industrial operation",
+      "Advanced control system for automatic ice production"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-25-ton-ice-block-machine",
+    "name": "25 Ton Ice Block Machine",
+    "capacity": 25,
+    "unit": "Ton/24H",
+    "compressorPower": 95.5,
+    "compressorBrand": "Bitzer/Hanbell",
+    "coolingWay": "Water Cooling / Evaporative Cooling",
+    "iceWeight": "25/50/100",
+    "description": "Ultra-high-capacity 25 ton ice block machine with Bitzer/Hanbell 95.5 kW compressor. Designed for mega-scale ice production facilities requiring 25 kg to 100 kg blocks with dual cooling flexibility.",
+    "features": [
+      "25 ton daily ice block production capacity",
+      "Bitzer/Hanbell 95.5 kW compressor for extreme output",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Block sizes: 25, 50, or 100 kg",
+      "Extra-heavy-duty construction for permanent installation",
+      "Suitable for ammonia and freon refrigeration systems"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-30-ton-ice-block-machine",
+    "name": "30 Ton Ice Block Machine",
+    "capacity": 30,
+    "unit": "Ton/24H",
+    "compressorPower": 105.5,
+    "compressorBrand": "Bitzer/Hanbell",
+    "coolingWay": "Water Cooling / Evaporative Cooling",
+    "iceWeight": "25/50/100",
+    "description": "Flagship 30 ton ice block machine — the largest in the Icesnow range. Features Bitzer/Hanbell 105.5 kW compressor with dual cooling for maximum ice production of 25 kg to 100 kg blocks.",
+    "features": [
+      "30 ton daily ice block production capacity — our largest model",
+      "Bitzer/Hanbell 105.5 kW compressor for maximum power",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Large block sizes: 25, 50, or 100 kg",
+      "Maximum-duty construction for industrial severity",
+      "Designed for integration with large-scale refrigeration plants"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Food Processing",
+      "Cold Chain Logistics",
+      "Concrete Cooling"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]

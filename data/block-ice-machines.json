@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "icesnow-1-ton-block-ice-machine",
+    "name": "1 Ton Block Ice Machine",
+    "capacity": 1,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 7.5,
+    "totalPower": 6,
+    "compressorPower": 6,
+    "compressorBrand": "Danfoss",
+    "powerOfLiftingDeviceMotor": 0.18,
+    "coolingWay": "Air Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "3523×880×2073",
+    "iceHarvestWay": "Manual Forklift",
+    "description": "Compact 1 ton block ice machine with Danfoss 6 HP compressor. Produces 25 kg or 50 kg ice blocks with manual forklift harvest. Air-cooled design for simple installation in small to medium ice production facilities.",
+    "features": [
+      "1 ton daily block ice production capacity",
+      "7.5 kW refrigeration capacity for reliable ice making",
+      "Danfoss 6 HP compressor for efficient operation",
+      "6 kW total power consumption for energy savings",
+      "Produces 25 kg or 50 kg ice blocks",
+      "Manual forklift ice harvest system",
+      "Air cooling for straightforward installation and maintenance"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-2-ton-block-ice-machine",
+    "name": "2 Ton Block Ice Machine",
+    "capacity": 2,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 16.4,
+    "totalPower": 7.9,
+    "compressorPower": 10,
+    "compressorBrand": "Bitzer",
+    "powerOfLiftingDeviceMotor": 0.18,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "3979×1460×2050",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Reliable 2 ton block ice machine with Bitzer 10 HP compressor and water cooling. Features automatic rising/falling ice harvest system for efficient production of 25 kg or 50 kg ice blocks.",
+    "features": [
+      "2 ton daily block ice production capacity",
+      "16.4 kW refrigeration capacity for steady output",
+      "Bitzer 10 HP compressor for reliable performance",
+      "7.9 kW total power consumption",
+      "Water cooling for improved efficiency",
+      "Automatic rising/falling ice harvest system",
+      "Produces 25 kg or 50 kg ice blocks for flexible use"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-3-ton-block-ice-machine",
+    "name": "3 Ton Block Ice Machine",
+    "capacity": 3,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 26,
+    "totalPower": 12.6,
+    "compressorPower": 15,
+    "compressorBrand": "Bitzer",
+    "powerOfLiftingDeviceMotor": 0.37,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "4500×1550×2050",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Medium-capacity 3 ton block ice machine with Bitzer 15 HP compressor. Water-cooled system with automatic rising/falling harvest for efficient production of standard 25 kg or 50 kg ice blocks.",
+    "features": [
+      "3 ton daily block ice production capacity",
+      "26 kW refrigeration capacity for efficient production",
+      "Bitzer 15 HP compressor for reliable ice making",
+      "12.6 kW total power consumption",
+      "Water cooling system for consistent performance",
+      "Automatic rising/falling ice harvest mechanism",
+      "Produces clear, dense 25/50 kg ice blocks"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-5-ton-block-ice-machine",
+    "name": "5 Ton Block Ice Machine",
+    "capacity": 5,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 40,
+    "totalPower": 19.5,
+    "compressorPower": 28,
+    "compressorBrand": "Bitzer",
+    "powerOfLiftingDeviceMotor": 0.37,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "5320×1555×2315",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Industrial 5 ton block ice machine with Bitzer 28 HP compressor and 40 kW refrigeration capacity. Water-cooled with automatic harvest, designed for reliable block ice production in fishing and cold chain applications.",
+    "features": [
+      "5 ton daily block ice production capacity",
+      "40 kW refrigeration capacity for industrial output",
+      "Bitzer 28 HP compressor for heavy-duty ice making",
+      "19.5 kW total power consumption",
+      "Water cooling for maximum efficiency",
+      "Automatic rising/falling ice harvest system",
+      "Suitable for fishery, concrete cooling, and cold chain"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-10-ton-block-ice-machine",
+    "name": "10 Ton Block Ice Machine",
+    "capacity": 10,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 80,
+    "totalPower": 40.5,
+    "compressorPower": 50,
+    "compressorBrand": "Bitzer/Hanbell",
+    "powerOfLiftingDeviceMotor": 0.75,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "7700×2028×2537",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Large-scale 10 ton block ice machine with Bitzer/Hanbell 50 HP compressor delivering 80 kW refrigeration. Water-cooled system with automatic ice harvest for high-volume industrial block ice production.",
+    "features": [
+      "10 ton daily block ice production capacity",
+      "80 kW refrigeration capacity for maximum productivity",
+      "Bitzer/Hanbell 50 HP compressor for industrial duty",
+      "40.5 kW total power consumption",
+      "Water cooling for optimal heat exchange",
+      "Automatic rising/falling ice harvest system",
+      "Designed for 24/7 continuous operation in ice plants"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-15-ton-block-ice-machine",
+    "name": "15 Ton Block Ice Machine",
+    "capacity": 15,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 135,
+    "totalPower": 60,
+    "compressorPower": 75,
+    "compressorBrand": "Bitzer/Hanbell",
+    "powerOfLiftingDeviceMotor": 0.75,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "Condensing Unit 3120×2300×2100 / Block Ice Evaporator 5650×2110×2280",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "High-output 15 ton block ice machine with Bitzer/Hanbell 75 HP compressor and 135 kW refrigeration. Separate condensing unit and evaporator design for flexible installation in large ice plants.",
+    "features": [
+      "15 ton daily block ice production capacity",
+      "135 kW refrigeration capacity for high-volume output",
+      "Bitzer/Hanbell 75 HP compressor for maximum power",
+      "60 kW total power consumption",
+      "Water cooling for sustained efficiency",
+      "Separate condensing unit and evaporator for flexible layout",
+      "Automatic rising/falling ice harvest system"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-20-ton-block-ice-machine",
+    "name": "20 Ton Block Ice Machine",
+    "capacity": 20,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 187,
+    "totalPower": 71,
+    "compressorPower": 100,
+    "compressorBrand": "Bitzer/Hanbell",
+    "powerOfLiftingDeviceMotor": 0.75,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "Condensing Unit 4000×1950×2200 / Block Ice Evaporator 9369×2200×2600",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Industrial-scale 20 ton block ice machine featuring Bitzer/Hanbell 100 HP compressor and 187 kW refrigeration. Large evaporator and condensing unit for major ice production facilities.",
+    "features": [
+      "20 ton daily block ice production capacity",
+      "187 kW refrigeration capacity for industrial mega-output",
+      "Bitzer/Hanbell 100 HP compressor for extreme duty",
+      "71 kW total power consumption",
+      "Water cooling for peak thermal efficiency",
+      "Large-capacity evaporator for sustained production",
+      "Automatic rising/falling ice harvest system"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-25-ton-block-ice-machine",
+    "name": "25 Ton Block Ice Machine",
+    "capacity": 25,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 225,
+    "totalPower": 102.5,
+    "compressorPower": 125,
+    "compressorBrand": "Bitzer/Hanbell",
+    "powerOfLiftingDeviceMotor": 0.75,
+    "coolingWay": "Water Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "Condensing Unit 4000×2500×2200 / Block Ice Evaporator 9200×3000×2600",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Ultra-high-capacity 25 ton block ice machine with Bitzer/Hanbell 125 HP compressor and 225 kW refrigeration. Designed for the largest block ice production facilities with massive evaporator capacity.",
+    "features": [
+      "25 ton daily block ice production capacity",
+      "225 kW refrigeration capacity for massive output",
+      "Bitzer/Hanbell 125 HP compressor for industrial severity",
+      "102.5 kW total power consumption",
+      "Water cooling for maximum efficiency",
+      "Extra-large evaporator for continuous high-volume production",
+      "Automatic rising/falling ice harvest system"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-30-ton-block-ice-machine",
+    "name": "30 Ton Block Ice Machine",
+    "capacity": 30,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 268,
+    "totalPower": 113.5,
+    "compressorPower": 150,
+    "compressorBrand": "Bitzer/Hanbell",
+    "powerOfLiftingDeviceMotor": 1.5,
+    "coolingWay": "Water Cooling/Evaporative Cooling",
+    "iceWeight": "25/50",
+    "dimensions": "Condensing Unit 4000×2000×2200 / Block Ice Evaporator (7450×2200×2500)×2",
+    "iceHarvestWay": "Automatic Rising(Falling)",
+    "description": "Flagship 30 ton block ice machine — the largest in the Icesnow block ice range. Generates 268 kW refrigeration capacity with Bitzer/Hanbell 150 HP compressor and dual evaporator configuration for maximum ice production.",
+    "features": [
+      "30 ton daily block ice production capacity — our largest block model",
+      "268 kW refrigeration capacity for maximum industrial output",
+      "Bitzer/Hanbell 150 HP compressor for extreme ice production",
+      "113.5 kW total power consumption",
+      "Dual cooling: water cooling or evaporative cooling",
+      "Dual evaporator configuration for maximum capacity",
+      "Automatic rising/falling ice harvest system"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Fishery & Fishing",
+      "Concrete Cooling",
+      "Cold Chain Logistics",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]

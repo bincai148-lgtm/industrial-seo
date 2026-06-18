@@ -1,0 +1,411 @@
+[
+  {
+    "slug": "icesnow-50kg-commercial-ice-maker",
+    "name": "50Kg Commercial Ice Maker",
+    "capacity": 50,
+    "unit": "KG/24H",
+    "iceBinCapacity": 18,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 450,
+    "type": "Integrated",
+    "coolingMode": "Air Cooling",
+    "dimensions": "500×600×810",
+    "description": "Compact 50 kg commercial ice maker with 18 kg built-in ice bin. This integrated ice maker is perfect for small restaurants, cafes, and bars needing reliable daily ice production in a compact footprint.",
+    "features": [
+      "50 kg daily ice production capacity",
+      "18 kg integrated ice storage bin",
+      "Compact integrated design: 500×600×810 mm",
+      "450 W low power consumption for energy savings",
+      "1P/220V/50HZ standard power supply",
+      "Air cooling for simple installation and maintenance",
+      "Built-in storage bin keeps ice clean and ready to use"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-80kg-commercial-ice-maker",
+    "name": "80Kg Commercial Ice Maker",
+    "capacity": 80,
+    "unit": "KG/24H",
+    "iceBinCapacity": 18,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 480,
+    "type": "Integrated",
+    "coolingMode": "Air Cooling",
+    "dimensions": "660×700×920",
+    "description": "Compact 80 kg commercial ice maker with 18 kg bin capacity. Ideal for small to medium restaurants and cafes, offering reliable ice production with a space-saving integrated cabinet design.",
+    "features": [
+      "80 kg daily ice production capacity",
+      "18 kg integrated ice storage bin",
+      "480 W energy-efficient operation",
+      "1P/220V/50HZ standard power supply",
+      "Air cooling system for easy installation",
+      "Compact 660×700×920 mm footprint"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-100kg-commercial-ice-maker",
+    "name": "100Kg Commercial Ice Maker",
+    "capacity": 100,
+    "unit": "KG/24H",
+    "iceBinCapacity": 45,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 580,
+    "type": "Integrated",
+    "coolingMode": "Air Cooling",
+    "dimensions": "660×700×920",
+    "description": "Mid-range 100 kg commercial ice maker with 45 kg ice storage capacity. Suitable for busy restaurants, hotels, and supermarkets requiring consistent ice production and larger onboard storage.",
+    "features": [
+      "100 kg daily ice production capacity",
+      "45 kg integrated ice storage bin",
+      "580 W efficient power consumption",
+      "1P/220V/50HZ power supply for easy setup",
+      "Air cooling for low maintenance",
+      "Integrated design fits under standard counters"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-150kg-commercial-ice-maker",
+    "name": "150Kg Commercial Ice Maker",
+    "capacity": 150,
+    "unit": "KG/24H",
+    "iceBinCapacity": 45,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 780,
+    "type": "Integrated",
+    "coolingMode": "Air Cooling",
+    "dimensions": "660×700×920",
+    "description": "High-output 150 kg commercial ice maker with 45 kg bin. Designed for high-demand commercial kitchens and beverage service, delivering 150 kg daily production in a compact integrated cabinet.",
+    "features": [
+      "150 kg daily ice production capacity",
+      "45 kg built-in ice storage bin",
+      "780 W power for balanced performance",
+      "1P/220V/50HZ standard electrical connection",
+      "Air cooling for straightforward installation",
+      "Stainless steel cabinet for durability and hygiene"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-170kg-commercial-ice-maker",
+    "name": "170Kg Commercial Ice Maker",
+    "capacity": 170,
+    "unit": "KG/24H",
+    "iceBinCapacity": 145,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 840,
+    "type": "Split",
+    "coolingMode": "Air Cooling",
+    "dimensions": "580×900×1690",
+    "description": "Split-type 170 kg commercial ice maker with 145 kg storage bin. The split design separates the ice-making head from the storage cabinet for flexible installation and higher ice production capacity.",
+    "features": [
+      "170 kg daily ice production capacity",
+      "145 kg large storage bin for high-demand periods",
+      "840 W power consumption for efficient operation",
+      "Split design for flexible placement and service access",
+      "1P/220V/50HZ power supply",
+      "Air cooling for reliable operation"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-200kg-commercial-ice-maker",
+    "name": "200Kg Commercial Ice Maker",
+    "capacity": 200,
+    "unit": "KG/24H",
+    "iceBinCapacity": 145,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 860,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "580×900×1690",
+    "description": "Versatile 200 kg split-type commercial ice maker with 145 kg bin and dual cooling mode. Choose between air cooling or water cooling to match your installation environment for optimal efficiency.",
+    "features": [
+      "200 kg daily ice production capacity",
+      "145 kg large ice storage bin",
+      "860 W power for energy-efficient production",
+      "Split design for installation flexibility",
+      "Dual cooling mode: air cooling or water cooling",
+      "1P/220V/50HZ standard power supply"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-250kg-commercial-ice-maker",
+    "name": "250Kg Commercial Ice Maker",
+    "capacity": 250,
+    "unit": "KG/24H",
+    "iceBinCapacity": 281,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 1000,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "780×900×1690",
+    "description": "Heavy-duty 250 kg split commercial ice maker with 281 kg bin capacity. Engineered for busy commercial kitchens, hotels, and supermarkets requiring substantial ice reserves.",
+    "features": [
+      "250 kg daily ice production capacity",
+      "281 kg extra-large storage bin",
+      "1000 W power for reliable ice making",
+      "Split configuration for flexible installation",
+      "Dual cooling: air cooling or water cooling",
+      "1P/220V/50HZ power supply"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-300kg-commercial-ice-maker",
+    "name": "300Kg Commercial Ice Maker",
+    "capacity": 300,
+    "unit": "KG/24H",
+    "iceBinCapacity": 210,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 1050,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "780×900×1690",
+    "description": "High-capacity 300 kg split commercial ice maker with 210 kg storage. Designed for high-volume food service operations, offering 300 kg daily output with flexible cooling options.",
+    "features": [
+      "300 kg daily ice production capacity",
+      "210 kg ice storage bin",
+      "1050 W efficient power consumption",
+      "Split design for easy maintenance and service",
+      "Dual cooling: air cooling or water cooling",
+      "1P/220V/50HZ power supply"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-450kg-commercial-ice-maker",
+    "name": "450Kg Commercial Ice Maker",
+    "capacity": 450,
+    "unit": "KG/24H",
+    "iceBinCapacity": 281,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 2300,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "780×900×1895",
+    "description": "Industrial-capacity 450 kg split commercial ice maker with 281 kg bin. Built for large hotels, institutional kitchens, and centralized food service operations demanding high-volume cube ice.",
+    "features": [
+      "450 kg daily ice production capacity",
+      "281 kg large storage bin",
+      "2300 W power for heavy-duty production",
+      "Split design for commercial kitchen installation",
+      "Dual cooling mode: air cooling or water cooling",
+      "1P/220V/50HZ power supply"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-600kg-commercial-ice-maker",
+    "name": "600Kg Commercial Ice Maker",
+    "capacity": 600,
+    "unit": "KG/24H",
+    "iceBinCapacity": 281,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 2500,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "780×900×1895",
+    "description": "High-output 600 kg split commercial ice maker with 281 kg bin. Suitable for large-scale food service, catering operations, and commercial ice stations needing continuous, reliable ice supply.",
+    "features": [
+      "600 kg daily ice production capacity",
+      "281 kg ice storage bin",
+      "2500 W power for sustained high output",
+      "Split design for flexible placement",
+      "Dual cooling: air cooling or water cooling",
+      "1P/220V/50HZ standard electrical connection"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-700kg-commercial-ice-maker",
+    "name": "700Kg Commercial Ice Maker",
+    "capacity": 700,
+    "unit": "KG/24H",
+    "iceBinCapacity": 470,
+    "powerSupply": "1P/220V/50HZ",
+    "power": 2500,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "1250×940×1880",
+    "description": "Large-capacity 700 kg split commercial ice maker featuring a 470 kg bin. Designed for institutional food service, large hotels, and centralized ice production facilities requiring maximum storage.",
+    "features": [
+      "700 kg daily ice production capacity",
+      "470 kg extra-large storage bin",
+      "2500 W power for high-volume ice production",
+      "Split configuration for commercial installation",
+      "Dual cooling mode: air cooling or water cooling",
+      "1P/220V/50HZ power supply"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-1000kg-commercial-ice-maker",
+    "name": "1000Kg Commercial Ice Maker",
+    "capacity": 1000,
+    "unit": "KG/24H",
+    "iceBinCapacity": 470,
+    "powerSupply": "3P/380V/50HZ",
+    "power": 3700,
+    "type": "Split",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "1250×940×1880",
+    "description": "Flagship 1000 kg split commercial ice maker with 470 kg bin — the largest in the Icesnow commercial range. Features 3700 W refrigeration power and 3-phase electrical supply for high-volume industrial food service and central ice stations.",
+    "features": [
+      "1000 kg daily ice production capacity — our largest commercial model",
+      "470 kg maximum ice storage bin",
+      "3700 W powerful refrigeration for fastest ice production",
+      "3P/380V/50HZ three-phase power supply",
+      "Split design for maximum installation flexibility",
+      "Dual cooling: air cooling or water cooling"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Hotel & Hospitality",
+      "Supermarket & Retail",
+      "Catering",
+      "Food Processing"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+import type { Metadata } from "next"
+import { notFound } from "next/navigation"
+import { getAllMachines } from "@/lib/machines"
+import { SITE_URL } from "@/lib/constants"
+import MachineDetailContent from "@/components/MachineDetailContent"
+
+type Props = { params: Promise<{ slug: string }> }
+
+export async function generateStaticParams() {
+  const machines = getAllMachines().filter(m => !m.name.toLowerCase().includes("seawater"))
+  return machines.map(m => ({ slug: m.slug }))
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params
+  const machines = getAllMachines().filter(m => !m.name.toLowerCase().includes("seawater"))
+  const machine = machines.find(m => m.slug === slug)
+  if (!machine) return {}
+  return {
+    title: `${machine.name} | Specifications & Price | Industrial Ice Machine Hub`,
+    description: machine.description,
+    keywords: [`${machine.name}`, `industrial ice machine`, `${machine.type.toLowerCase()} ice maker`, ...machine.industry],
+    alternates: { canonical: `${SITE_URL}/machines/flake-ice-machine/${slug}` },
+    openGraph: {
+      title: `${machine.name} - Full Specifications`,
+      description: machine.description,
+    }
+  }
+}
+
+export default async function FlakeIceMachinePage({ params }: Props) {
+  const { slug } = await params
+  const machines = getAllMachines().filter(m => !m.name.toLowerCase().includes("seawater"))
+  const machine = machines.find(m => m.slug === slug)
+  if (!machine) notFound()
+
+  return (
+    <main className="p-10 max-w-6xl mx-auto">
+      <MachineDetailContent machine={machine} />
+    </main>
+  )
+}

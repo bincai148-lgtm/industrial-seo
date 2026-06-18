@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "icesnow-2-ton-cube-ice-machine",
+    "name": "2 Ton Cube Ice Machine",
+    "capacity": 2,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 17,
+    "totalPower": 8.9,
+    "compressorBrand": "Bitzer/RefComp",
+    "compressorPower": 8,
+    "waterPumpPower": 0.37,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "1960×1500×1900",
+    "weight": 500,
+    "description": "Compact 2 ton cube ice machine with 17 kW refrigeration capacity and Bitzer/RefComp 8 HP compressor. Ideal for small to medium commercial ice production for beverage, hospitality, and food service applications.",
+    "features": [
+      "2 ton daily cube ice production capacity",
+      "17 kW refrigeration capacity for reliable ice making",
+      "Bitzer/RefComp 8 HP compressor for efficient operation",
+      "8.9 kW total power consumption for energy savings",
+      "Dual cooling mode: air cooling or water cooling compatible",
+      "Compact 1960×1500×1900 mm footprint for easy installation",
+      "R404A/R22/R507 refrigerant compatible"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-3-ton-cube-ice-machine",
+    "name": "3 Ton Cube Ice Machine",
+    "capacity": 3,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 35,
+    "totalPower": 13,
+    "compressorBrand": "Bitzer/RefComp",
+    "compressorPower": 15,
+    "waterPumpPower": 0.55,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "2100×1960×1900",
+    "weight": 1100,
+    "description": "Medium-capacity 3 ton cube ice machine delivering 35 kW refrigeration capacity. Built with a Bitzer/RefComp 15 HP compressor for consistent, high-quality cube ice production in commercial and industrial settings.",
+    "features": [
+      "3 ton daily cube ice production capacity",
+      "35 kW refrigeration capacity for efficient ice making",
+      "Bitzer/RefComp 15 HP compressor for reliable performance",
+      "13 kW total power consumption for balanced efficiency",
+      "Dual cooling mode: air cooling or water cooling",
+      "1100 kg robust construction for continuous operation",
+      "Clear, hard cube ice suitable for beverage and food processing"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-5-ton-cube-ice-machine",
+    "name": "5 Ton Cube Ice Machine",
+    "capacity": 5,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 49,
+    "totalPower": 21.3,
+    "compressorBrand": "Bitzer/RefComp",
+    "compressorPower": 25,
+    "waterPumpPower": 0.75,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "3100×2110×2000",
+    "weight": 1500,
+    "description": "High-output 5 ton cube ice machine with 49 kW refrigeration capacity. Features a Bitzer/RefComp 25 HP compressor for industrial-scale cube ice production demanding reliability and efficiency.",
+    "features": [
+      "5 ton daily cube ice production capacity",
+      "49 kW refrigeration capacity for industrial output",
+      "Bitzer/RefComp 25 HP compressor for heavy-duty ice making",
+      "21.3 kW total power for efficient operation",
+      "Dual cooling mode: air cooling or water cooling",
+      "1500 kg industrial construction for long service life",
+      "Suitable for food processing, concrete cooling, and cold chain"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-10-ton-cube-ice-machine",
+    "name": "10 Ton Cube Ice Machine",
+    "capacity": 10,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 127,
+    "totalPower": 53.8,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 50,
+    "waterPumpPower": 1.5,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Air Cooling/Water Cooling",
+    "dimensions": "5880×2110×2000",
+    "weight": 3250,
+    "description": "Large-scale 10 ton cube ice machine with 127 kW refrigeration capacity and Bitzer/Hanbell 50 HP compressor. Designed for high-volume industrial cube ice production in large facilities.",
+    "features": [
+      "10 ton daily cube ice production capacity",
+      "127 kW refrigeration capacity for maximum productivity",
+      "Bitzer/Hanbell 50 HP compressor for industrial duty",
+      "53.8 kW total power consumption",
+      "Dual cooling mode: air cooling or water cooling",
+      "3250 kg heavy-duty construction for 24/7 operation",
+      "Advanced control system for automatic ice making and harvesting"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-20-ton-cube-ice-machine",
+    "name": "20 Ton Cube Ice Machine",
+    "capacity": 20,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 220,
+    "totalPower": 84.5,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 100,
+    "waterPumpPower": 2.2,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "12200×2438×2896",
+    "weight": 8500,
+    "description": "Industrial 20 ton cube ice machine featuring 220 kW refrigeration capacity and Bitzer/Hanbell 100 HP compressor. Water-cooled design for maximum efficiency in large-scale ice production plants.",
+    "features": [
+      "20 ton daily cube ice production capacity",
+      "220 kW refrigeration capacity for high-volume output",
+      "Bitzer/Hanbell 100 HP compressor for maximum power",
+      "84.5 kW total power consumption",
+      "Water cooling mode for optimal efficiency",
+      "8500 kg heavy industrial construction",
+      "Ideal for central ice plants, concrete cooling, and cold chain logistics"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  },
+  {
+    "slug": "icesnow-30-ton-cube-ice-machine",
+    "name": "30 Ton Cube Ice Machine",
+    "capacity": 30,
+    "unit": "Ton/24H",
+    "refrigerationCapacity": 347,
+    "totalPower": 132,
+    "compressorBrand": "Bitzer/Hanbell",
+    "compressorPower": 150,
+    "waterPumpPower": 4.4,
+    "refrigerant": "R404A/R22/R507",
+    "coolingMode": "Water Cooling",
+    "dimensions": "12200×2438×2896",
+    "weight": 13500,
+    "description": "Flagship 30 ton cube ice machine — the largest in the Icesnow cube ice range. Generates 347 kW refrigeration capacity with Bitzer/Hanbell 150 HP compressor for mega-scale industrial ice production.",
+    "features": [
+      "30 ton daily cube ice production capacity — our largest cube model",
+      "347 kW refrigeration capacity for maximum industrial output",
+      "Bitzer/Hanbell 150 HP compressor for extreme ice production",
+      "132 kW total power consumption",
+      "Water cooling mode for peak efficiency",
+      "13500 kg maximum-duty construction for permanent installation",
+      "Designed for large-scale ammonia and freon refrigeration plants"
+    ],
+    "brand": "Icesnow",
+    "industry": [
+      "Beverage Industry",
+      "Food Processing",
+      "Concrete Cooling",
+      "Cold Chain Logistics"
+    ],
+    "popularRegions": [
+      "Asia Pacific",
+      "Middle East & Africa",
+      "Europe",
+      "North America"
+    ]
+  }
+]
