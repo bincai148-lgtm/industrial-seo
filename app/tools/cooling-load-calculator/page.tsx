@@ -4,8 +4,6 @@ import { useState } from "react"
 import Link from "next/link"
 import Breadcrumb from "@/components/Breadcrumb"
 
-export const revalidate = 86400
-
 type Result = {
   totalLoadkW: number
   totalLoadWithSafety: number
