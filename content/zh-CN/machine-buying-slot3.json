@@ -1,0 +1,8 @@
+[
+  "总拥有成本：评估长期运行成本时，考虑${machine.warranty}保修范围、${machine.cooling.toLowerCase()}系统维护要求以及${kwPerTon(machine)} kW/吨的能效。",
+  "长期价值计算机器使用寿命内的总拥有成本时，应计入${machine.warranty}保修、${machine.cooling.toLowerCase()}系统的持续维护以及${kwPerTon(machine)} kW/吨的能效。",
+  "成本分析：除购买价格外，需考虑${machine.cooling.toLowerCase()}系统的维护、${kwPerTon(machine)} kW/吨的能源成本以及${machine.warranty}保修提供的保障。这些因素共同决定了机器的长期价值。",
+  "投资视角：将${machine.warranty}保修条款、${machine.cooling.toLowerCase()}系统的定期维护计划以及${kwPerTon(machine)} kW/吨的能效作为总拥有成本方程的关键组成部分，纳入您的预算规划。",
+  "运营经济性：${kwPerTon(machine)} kW/吨的能效评级，结合${machine.warranty}保修和${machine.cooling.toLowerCase()}系统维护要求，全面反映了${machine.name}的长期运营成本和预期投资回报。",
+  "投资回报考量：评估${machine.name}的投资回报时，需考虑${machine.warranty}保修范围、${machine.cooling.toLowerCase()}系统定期维护以及在其预期使用寿命内${kwPerTon(machine)} kW/吨能效带来的节能效果。"
+]

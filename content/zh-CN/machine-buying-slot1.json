@@ -1,0 +1,8 @@
+[
+  "安装要求：本机需要${machine.dimensions}占地面积和${machine.voltage}电源。${machine.cooling === \"Water Cooling\" ? \"水冷冷凝器需要足够流量的供水和排水管道。\" : \"确保机组周围通风良好，以保证风冷冷凝器正常运行。\"}",
+  "现场准备：${machine.name} 占地${machine.dimensions}，需要${machine.voltage}电气连接。${machine.cooling === \"Water Cooling\" ? \"规划供水和排水管路以支持水冷冷凝器系统。\" : \"确保风冷冷凝器周围有足够气流以实现最佳排热。\"}",
+  "安装考量：确认您的设施能否容纳${machine.dimensions}的占地面积和${machine.voltage}电源要求。${machine.cooling === \"Water Cooling\" ? \"水冷设计需要接入可靠水源和排水系统。\" : \"风冷系统需要无阻碍的气流和充足的通风空间。\"}",
+  "空间与公用设施：购买前确认${machine.dimensions}占地面积和${machine.voltage}电源可用性。${machine.cooling === \"Water Cooling\" ? \"水冷运行需要供水和排水基础设施。\" : \"风冷冷凝器周围需要适当的通风间隙以确保高效运行。\"}",
+  "设施就绪情况：${machine.name} 需要${machine.dimensions}占地面积和${machine.voltage}电源。${machine.cooling === \"Water Cooling\" ? \"考虑水冷冷凝器的水管安装和排水系统。\" : \"为风冷冷凝器机组留出足够的空气循环间隙。\"}",
+  "安装前检查清单：确保您的设施有${machine.dimensions}可用空间和${machine.voltage}电源。${machine.cooling === \"Water Cooling\" ? \"水冷系统需要供水和回水管道的管道连接。\" : \"风冷设计需要适当的通风间隙，且环境温度在规定范围内。\"}"
+]

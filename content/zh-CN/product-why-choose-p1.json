@@ -1,0 +1,14 @@
+[
+  "${p.name} 每24小时生产${p.capacity} ${p.unit}高品质${p.productType.toLowerCase()}，功耗${kwLabel}。对于需要稳定可靠制冰且能耗不高的企业而言，这是一款${label}解决方案。",
+  "${kwPerTon ? \"${p.name} 日产量${p.capacity} ${p.unit}，功耗${p.power} kW（${kwPerTon} kW/单位），是${label}解决方案，适合需要可靠${p.productType.toLowerCase()}生产且能耗可控的企业。\" : \"${p.name} 每天提供${p.capacity} ${p.unit}的${p.productType.toLowerCase()}产量，功耗${kwLabel}，是注重稳定性能的运营单位的${label}选择。\"}",
+  "${p.name} 每天使用${kwLabel}生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}。这款${label}设计非常适合需要稳定产量且能耗不过高的企业。",
+  "${p.name} 是一款${label}${p.productType.toLowerCase()}机器，每天以${kwLabel}生产${p.capacity} ${p.unit}。它为希望在产量和运营支出之间取得平衡的${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业提供卓越价值。",
+  "${kwPerTon ? \"${p.name} 每天消耗${p.power} kW电力，生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}（${kwPerTon} kW/单位），是${p.industry[0]?.toLowerCase() || \"工业\"}领域企业的高性价比解决方案。\" : \"${p.name} 每天以${kwLabel}生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}，是${p.industry[0]?.toLowerCase() || \"工业\"}领域企业的高性价比解决方案。\"}",
+  "说到可靠的${p.productType.toLowerCase()}生产，${p.name} 每天以${kwLabel}提供${p.capacity} ${p.unit}的产量。${kwPerTon ? \"${kwPerTon} kW/单位的能效比使这款${label}制冰机成为\" : \"高效的设计使这款${label}制冰机成为\"}${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用中同产能等级的顶级选择之一。",
+  "${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业可以信赖${p.name} 提供稳定的${p.productType.toLowerCase()}生产。日产能${p.capacity} ${p.unit}，这款${label}制冰机在产量与运行效率之间实现了良好平衡。",
+  "${p.name} 每24小时以${kwLabel}生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}。这一性能使其成为能源成本直接影响盈利能力和运营预算的运营单位的明智投资。",
+  "${p.name} 以${kwLabel}生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}，是注重总拥有成本和长期价值的${p.industry[0]?.toLowerCase() || \"工业\"}企业的理想选择。",
+  "${p.name} 设计为每天消耗${kwLabel}生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}。作为${label}解决方案，它可无缝融入空间和效率至上的${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施。",
+  "${kwPerTon ? \"${p.name} 的能效比达${kwPerTon} kW/单位产量，为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}专业人士提供了所需的性能表现。\" : \"${p.name} 为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}专业人士提供了以可靠性和稳定产量为核心所需性能表现。\"}",
+  "${p.name} 每天生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}。这款${label}制冰机专为需要在能效和运营成本方面不打折扣、获得稳定产量的${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业而设计。"
+]

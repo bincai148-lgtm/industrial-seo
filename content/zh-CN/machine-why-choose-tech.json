@@ -1,0 +1,14 @@
+[
+  "配备${machine.compressor}压缩机和${machine.cooling.toLowerCase()}系统，这款${type}制冰机专为${isSW ? \"腐蚀性海洋\" : \"严苛工业\"}环境而设计。${machine.evaporator}蒸发器确保${isSW ? \"在海水应用中具有优异的耐腐蚀性和长使用寿命\" : \"食品级冰品质量和可靠的性能\"}，而${machine.refrigerant}制冷剂则提供高效换热并符合环保法规。",
+  "${machine.cooling.toLowerCase()}设计意味着即使在环境温度较高的情况下，本机也能保持稳定性能。结合${machine.compressor}压缩机，与传统设计相比，用户可享受更低的维护频率和更长的设备寿命。",
+  "围绕${machine.compressor}压缩机和${machine.cooling.toLowerCase()}冷凝器构建，本机型在广泛运行条件下均能提供稳定的冰产量。${machine.evaporator}蒸发器经过特别选型，可在保持冰品质量标准的同时最大化传热效率。",
+  "采用${machine.compressor}压缩机配合${machine.cooling.toLowerCase()}冷凝器，这款${type}制冰机将可靠性和效率置于首位。${machine.evaporator}蒸发器和${machine.refrigerant}制冷剂协同工作，在控制能耗的同时提供稳定的冰品质量。",
+  "${isSW ? \"专为海水应用设计\" : \"为连续工业运行而设计\"}，这款${type}制冰机利用${machine.compressor}压缩机和${machine.cooling.toLowerCase()}系统保持最佳性能。${machine.refrigerant}制冷剂确保高效热交换，并在全球市场上具有良好的通用可维护性。",
+  "以${machine.cooling.toLowerCase()}技术和${machine.compressor}压缩机为核心，这款${type}制冰机在${isSW ? \"海洋\" : \"工业\"}环境中提供可靠性能。${machine.evaporator}蒸发器专为${isSW ? \"盐水环境中的耐腐蚀\" : \"卫生食品级冰生产\"}而打造，是严苛操作的多功能选择。",
+  "${machine.compressor}压缩机构成了这款${type}制冰机制冷回路的核心。配合${machine.cooling.toLowerCase()}冷凝器和${machine.evaporator}蒸发器，即使在变化的负荷条件下也能稳定产出${machine.capacity}吨冰。${machine.refrigerant}制冷剂完善了整个系统，针对${isSW ? \"海洋耐久性\" : \"工业可靠性\"}进行了优化。",
+  "可靠性融入了这款${type}制冰机的每一个部件。${machine.compressor}压缩机配合${machine.cooling.toLowerCase()}系统维持最佳运行压力，而${machine.evaporator}蒸发器与${machine.refrigerant}制冷剂精密匹配，在${isSW ? \"盐水环境\" : \"严苛生产环境\"}中实现最大传热效率。",
+  "这款${type}制冰机采用${machine.cooling.toLowerCase()}冷凝系统配合${machine.compressor}压缩机，实现高效制冰。${machine.evaporator}蒸发器设计与${machine.refrigerant}制冷剂相结合，确保在整个运行范围内${isSW ? \"卓越的耐腐蚀性\" : \"稳定的冰品质量和快速冻结循环\"}。",
+  "从${machine.compressor}压缩机到${machine.evaporator}蒸发器，这款${type}制冰机的每个部件都经过精心选型以确保长寿命和高性能。${machine.cooling.toLowerCase()}系统专为应对${isSW ? \"海水暴露的腐蚀影响\" : \"连续重负荷运行\"}而设计，同时${machine.refrigerant}制冷剂符合当前环保标准。",
+  "${machine.cooling.toLowerCase()}冷凝器与${machine.compressor}压缩机协同工作，维持这款${type}制冰机的高效制冷循环。${machine.evaporator}蒸发器使用${machine.refrigerant}制冷剂，生产出${isSW ? \"耐腐蚀的片冰，适合直接与海水接触\" : \"厚度均匀、温度稳定的食品级片冰\"}。",
+  "采用${machine.compressor}压缩机和${machine.cooling.toLowerCase()}排热系统设计，这款${type}制冰机在广泛的环境条件下均能高效运行。${machine.evaporator}蒸发器和${machine.refrigerant}制冷剂的组合确保了${isSW ? \"海洋环境中可靠的冰生产\" : \"工业应用中稳定的冰品质量和产冰量\"}。"
+]

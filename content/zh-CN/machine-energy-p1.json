@@ -1,0 +1,14 @@
+[
+  "${machine.name} 功耗${machine.power} kW，在24小时运行周期内耗电约${dailyKwh} kWh。按日产量${machine.capacity}吨计算，相当于每吨冰${kwPerTon} kW — 这是工业制冰机的一个关键能效指标。",
+  "${machine.name} 额定功率${machine.power} kW，日产量${machine.capacity}吨，能效为${kwPerTon} kW/吨。连续运行一整天约耗电${dailyKwh} kWh，在同产能级别中颇具竞争力。",
+  "${machine.name} 功耗${machine.power} kW，连续运行时每日耗电约${dailyKwh} kWh。按日产量${machine.capacity}吨计算，能效为${kwPerTon} kW/吨 — 这一指标直接影响您设施的能源预算。",
+  "能效是${machine.name} 的一个突出特点。功耗${machine.power} kW，日产量${machine.capacity}吨，能效达${kwPerTon} kW/吨。每24小时周期耗电约${dailyKwh} kWh，是注重能耗的运营单位的竞争优势之选。",
+  "评估${machine.name} 的能耗表现时，关键指标是${kwPerTon} kW/吨 — 来自${machine.power} kW功率和${machine.capacity}吨日产量。连续24小时运行，本机将消耗约${dailyKwh} kWh，这应纳入您的运营成本预测。",
+  "${machine.name} 消耗${machine.power} kW电力，每天生产${machine.capacity}吨${type}冰。能效比为${kwPerTon} kW/吨。连续运行时，预计日能耗约${dailyKwh} kWh，实际数值会随环境和运行条件变化。",
+  "${machine.name} 全天候运行需要${machine.power} kW功率，每天约${dailyKwh} kWh。对于生产的${machine.capacity}吨冰，能效为${kwPerTon} kW/吨 — 这是服务于${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}设施的${label}${type}制冰机的坚实基准。",
+  "在能源性能方面，${machine.name} 以${machine.power} kW电力输入实现${machine.capacity}吨冰产量。由此产生的${kwPerTon} kW/吨能效比使其在${label}制冰机类别中具有竞争力。满载条件下，预计日能耗为${dailyKwh} kWh。",
+  "${machine.name} 额定功率${machine.power} kW，日产能${machine.capacity}吨。能效为${kwPerTon} kW/吨。连续运行每天耗电约${dailyKwh} kWh，这是长期运营规划中的重要考量因素。",
+  "${machine.name} 额定功率${machine.power} kW，日产冰${machine.capacity}吨，能效比为${kwPerTon} kW/吨。预计日能耗${dailyKwh} kWh，使其与市场上其他${label}${type}制冰机相比具有竞争力。",
+  "从能源角度来看，${machine.name} 需要${machine.power} kW以维持其每天${machine.capacity}吨的产量。以${kwPerTon} kW/吨的能效，这款${label}${type}制冰机帮助${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}企业在保持生产目标的同时管理电费支出。",
+  "${machine.name} 结合${machine.power} kW功耗和${machine.capacity}吨日产量，实现了${kwPerTon} kW/吨的良好能效指标。连续运行一整天，能耗约${dailyKwh} kWh，该数值值得与该类别的其他${type}制冰机进行比较。"
+]

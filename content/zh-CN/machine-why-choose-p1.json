@@ -1,0 +1,14 @@
+[
+  "${machine.name} 每24小时生产${machine.capacity}吨高品质${type}冰，功耗仅${machine.power} kW — 每吨冰的能效为${kwPerTon} kW/吨。对于需要持续稳定制冰且不希望能耗过高的企业而言，这是一款${label}解决方案。",
+  "${machine.name} 每天生产${machine.capacity}吨${type}冰，仅需${machine.power} kW电力（${kwPerTon} kW/吨），为需要可靠产冰且能耗较低的运营提供${label}方案。",
+  "日产量${machine.capacity}吨，功耗仅${machine.power} kW，${machine.name} 的能效比达到${kwPerTon} kW/吨。这款${label}制冰机专为重视稳定生产和可控运营成本的企业设计。",
+  "${machine.name} 是一款${label}${type}制冰机，每天仅需${machine.power} kW电力即可生产${machine.capacity}吨冰。凭借${kwPerTon} kW/吨的能效，它为希望在产量和运营支出之间取得平衡的${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}企业提供了卓越价值。",
+  "${machine.name} 每天产冰${machine.capacity}吨，功耗仅${machine.power} kW（${kwPerTon} kW/吨），为${machine.industry[0]?.toLowerCase() || \"工业\"}领域的企业提供高性价比解决方案。其${label}设计使安装简便，运行经济。",
+  "在可靠的${type}冰生产方面，${machine.name} 每天产冰${machine.capacity}吨，功耗仅${machine.power} kW。${kwPerTon} kW/吨的能效比使这款${label}制冰机成为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}应用中同产能等级中最高效的选择之一。",
+  "${machine.name} 将坚固结构与高效性能相结合：仅需${machine.power} kW电力即可每天生产${machine.capacity}吨${type}冰。以${kwPerTon} kW/吨的能效，这款${label}制冰机帮助企业在保持稳定冰供应的同时维持有竞争力的运营成本。",
+  "${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}企业可以信赖${machine.name} 提供稳定的${type}冰生产。凭借${machine.capacity}吨日产量和${machine.power} kW功耗（${kwPerTon} kW/吨），这款${label}制冰机在产量与能效之间实现了良好平衡。",
+  "${machine.name} 每24小时生产${machine.capacity}吨${type}冰，仅需${machine.power} kW电力。其${kwPerTon} kW/吨的性能使这款${label}制冰机成为能源成本直接影响盈利能力的运营单位的明智投资。",
+  "${machine.name} 仅需${machine.power} kW装机功率即可生产${machine.capacity}吨${type}冰，以${kwPerTon} kW/吨实现行业领先能效。这款${label}制冰机是注重总拥有成本的${machine.industry[0]?.toLowerCase() || \"工业\"}企业的理想选择。",
+  "${machine.name} 设计为每天消耗${machine.power} kW电力生产${machine.capacity}吨${type}冰 — 能效比达${kwPerTon} kW/吨。作为${label}解决方案，它可无缝融入空间和电力资源宝贵的${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}场所。",
+  "${machine.name} 的核心是一台${machine.compressor}压缩机，每天可生产${machine.capacity}吨${type}冰。凭借${machine.power} kW功耗和${kwPerTon} kW/吨能效，这款${label}制冰机提供了${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}专业人士所需的性能表现。"
+]

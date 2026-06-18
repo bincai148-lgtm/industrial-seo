@@ -1,0 +1,7 @@
+[
+  "安装位置：${p.dimensions ? \"尺寸为${p.dimensions}${p.weight ? \"，重${p.weight} kg\" : \"\"}，\" : \"\"}选择便于操作和日常维护的位置。",
+  "设施布局规划：${p.dimensions ? \"${p.name} 尺寸为${p.dimensions}${p.weight ? \"，重${p.weight} kg\" : \"\"}。\" : \"\"}规划位置时应便于操作和维护。",
+  "空间规划：${p.dimensions ? \"除${p.dimensions}的基本尺寸外\" : \"除机器的基本尺寸外\"}，还需留出日常维护和检修的额外空间。合理规划可确保安装顺利。",
+  "运行占地面积：${p.dimensions ? \"${p.name} 占地${p.dimensions}\" : \"${p.name} 设计紧凑\"}，应放置在通风良好且便于日常操作和定期维护的位置。",
+  "定位考量：选择能够${p.weight ? \"承受${p.weight} kg设备重量\" : \"提供足够支撑\"}并便于日常维护的位置。${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"系统的\" : \"系统的\"}要求应指导最终定位。"
+]

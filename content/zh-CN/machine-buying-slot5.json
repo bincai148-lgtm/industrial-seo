@@ -1,0 +1,7 @@
+[
+  "噪音与工作环境影响：${machine.compressor}压缩机和${machine.cooling.toLowerCase()}系统的运行噪音水平适合${machine.industry[0]?.toLowerCase() || \"工业\"}环境。考虑在设施内相对于工作区域和噪音敏感区域的放置位置，以获得最佳工作条件。",
+  "工作场所集成：${machine.name} 占地${machine.dimensions}，采用${machine.cooling.toLowerCase()}运行方式，可方便地定位在现有生产区域内。${machine.cooling === \"Water Cooling\" ? \"水冷机组通常比风冷替代方案更安静，因为没有冷凝器风扇噪音，更适合靠近工作区域的室内安装。\" : \"确保安装区域提供足够气流，并在布局规划中考虑风冷冷凝器的风扇噪音，以保障操作人员舒适度。\"}",
+  "设施布局规划：${machine.name} 尺寸为${machine.dimensions}，重${machine.weight} kg，规划其位置时应考虑操作、维护和${isSW ? \"海水\" : \"淡水\"}供应连接的便利性。留出额外的维修空间。",
+  "安装位置：选择能够承受${machine.weight} kg设备重量并便于日常维护的位置。${machine.cooling.toLowerCase()}系统的要求应指导最终安装地点的选择和准备。",
+  "运行占地面积：除${machine.dimensions}的基本尺寸外，还需留出冷凝器检修、蒸发器维护和电气连接的额外空间。在场地准备阶段进行合理规划可确保安装顺利，并在机器整个使用寿命期间提供维修通道。"
+]

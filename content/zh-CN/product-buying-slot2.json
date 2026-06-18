@@ -1,0 +1,8 @@
+[
+  "运行环境：专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}环境设计。规划安装时请考虑您设施的具体条件。",
+  "环境适应性：这款${p.productType.toLowerCase()}机器专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而设计，在典型的商业和工业运行条件下可靠运行。",
+  "应用环境：非常适合${p.industry.slice(0, 2).join(\"和\").toLowerCase()}环境，这款${p.productType.toLowerCase()}机器在标准运行条件下提供一致性能。",
+  "现场条件：这款${p.productType.toLowerCase()}机器专为具有标准环境条件和通风要求的${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施而设计。",
+  "工作场所集成：${p.name} 可融入${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，在标准商业和工业环境中提供可靠服务。",
+  "运行条件：专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用设计，本机在正常运行条件下以高效制冰保持稳定性能。"
+]

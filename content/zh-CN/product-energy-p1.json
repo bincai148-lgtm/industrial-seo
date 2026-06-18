@@ -1,0 +1,14 @@
+[
+  "${kwPerTon ? \"${p.name} 功耗${p.power} kW，在24小时运行周期内耗电约${dailyKwh} kWh。按日产量${p.capacity} ${p.unit}计算，相当于每单位${kwPerTon} kW — 这是工业制冰机的关键能效指标。\" : \"${p.name} 设计注重节能运行，帮助企业在保持可靠制冰的同时最大程度降低电费。\"}",
+  "${kwPerTon ? \"${p.name} 额定功率${p.power} kW，每天约耗${dailyKwh} kWh，生产${p.capacity} ${p.unit}冰。相当于每单位产量${kwPerTon} kW，是注重能耗的运营单位的竞争优势之选。\" : \"能效是${p.name} 设计中的核心考量，帮助企业在实现制冰目标的同时控制电费支出。\"}",
+  "${kwPerTon ? \"${p.name} 功耗${p.power} kW，连续运行时每日耗电约${dailyKwh} kWh。按日产量${p.capacity} ${p.unit}计算，能效为${kwPerTon} kW/单位。\" : \"${p.name} 以能效为优先设计理念，帮助设施在满足日常制冰需求的同时维持合理的运营成本。\"}",
+  "${kwPerTon ? \"能效是${p.name} 的一个突出特点。功耗${p.power} kW，日产量${p.capacity} ${p.unit}，能效达${kwPerTon} kW/单位。每24小时周期耗电约${dailyKwh} kWh。\" : \"${p.name} 将节能运行放在首位，帮助${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业控制电费支出，同时确保持续稳定的制冰生产。\"}",
+  "${kwPerTon ? \"评估${p.name} 的能耗表现时，关键指标是${kwPerTon} kW/单位 — 来自${p.power} kW功率和${p.capacity} ${p.unit}日产能。连续24小时运行，本机将消耗约${dailyKwh} kWh。\" : \"评估${p.name} 的能耗表现时，其高效设计有助于最大程度降低电耗，同时全天保持稳定的${p.productType.toLowerCase()}生产。\"}",
+  "${kwPerTon ? \"${p.name} 消耗${p.power} kW电力，每天生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}。能效比为${kwPerTon} kW/单位。连续运行时，预计日能耗约${dailyKwh} kWh。\" : \"${p.name} 专为高效运行而设计，在为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施每天生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}时功耗极低。\"}",
+  "${kwPerTon ? \"${p.name} 连续运行需要${p.power} kW功率，每天约${dailyKwh} kWh。对于生产的${p.capacity} ${p.unit}冰，能效为${kwPerTon} kW/单位。\" : \"${p.name} 专为节能运行而设计，每天生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}，同时将功耗控制在合理范围内。\"}",
+  "${kwPerTon ? \"在能源性能方面，${p.name} 以${p.power} kW电力输入实现${p.capacity} ${p.unit}冰产量。${kwPerTon} kW/单位的能效比使其在同类别中具有竞争力。\" : \"${p.name} 提供高效的${p.productType.toLowerCase()}生产，设计最大程度减少能源浪费，在其使用寿命内帮助降低运营成本。\"}",
+  "${kwPerTon ? \"${p.name} 额定功率${p.power} kW，日产冰${p.capacity} ${p.unit}，能效比为${kwPerTon} kW/单位。预计日能耗${dailyKwh} kWh，使其具有竞争力。\" : \"${p.name} 的高效设计帮助${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施管理能源成本，同时确保可靠的${p.productType.toLowerCase()}生产。\"}",
+  "${kwPerTon ? \"从能源角度看，${p.name} 需要${p.power} kW以维持其每天${p.capacity} ${p.unit}的产量。以${kwPerTon} kW/单位的能效为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业提供高效运行。\" : \"从能源角度看，${p.name} 设计旨在最小化功耗，同时每天提供${p.capacity} ${p.unit}的${p.productType.toLowerCase()}产量。\"}",
+  "${kwPerTon ? \"${p.name} 结合${p.power} kW功耗和${p.capacity} ${p.unit}日产能，实现了${kwPerTon} kW/单位的良好能效指标。\" : \"${p.name} 采用节能特性，有助于在保持稳定的${p.productType.toLowerCase()}产量的同时降低总体功耗。\"}",
+  "${kwPerTon ? \"${p.name} 额定功率${p.power} kW，日产能${p.capacity} ${p.unit}。能效为${kwPerTon} kW/单位 — 这是评估长期运营成本的重要指标。\" : \"${p.name} 提供高效的${p.productType.toLowerCase()}生产，在满足${p.industry.slice(0, 2).join(\"和\").toLowerCase()}运营日产能需求的同时，注重最小化能耗。\"}"
+]

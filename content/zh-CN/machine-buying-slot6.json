@@ -1,0 +1,7 @@
+[
+  "售后支持：${machine.warranty}保修涵盖制造缺陷。考虑延长保修范围并与供应商制定预防性维护计划，以最大化${machine.name}的使用寿命和运行可靠性。",
+  "保修与服务：除标准${machine.warranty}保修外，请咨询延长服务计划以及${machine.compressor}压缩机和${machine.evaporator}蒸发器备件的供应情况，以确保长期支持。",
+  "支持基础设施：确认${machine.compressor}压缩机、${machine.evaporator}蒸发器和${machine.cooling.toLowerCase()}系统的更换部件可通过当地经销商随时获得。${machine.warranty}保修提供了长期支持和安心的坚实基础。",
+  "维护规划：制定与${machine.warranty}保修要求一致的维护计划。定期维护${machine.compressor}压缩机和${machine.cooling.toLowerCase()}系统将确保您投资的最佳性能和最长寿命。",
+  "服务网络：确认您的供应商为${machine.name}提供技术支持和备件。${machine.warranty}保修范围以及您所在地区认证技术人员的可用性是采购决策和持续运营信心的重要因素。"
+]

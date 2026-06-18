@@ -1,0 +1,14 @@
+[
+  "这款${label}制冰机适用于${p.industry.slice(0, 2).join(\"和\").toLowerCase()}运营。${p.dimensions ? \"尺寸为${p.dimensions}${p.weight ? \"，重${p.weight} kg\" : \"\"}，可高效融入现有设施。\" : \"\"}以Icesnow品质为后盾，是您制冰需求的可靠投资。",
+  "专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而设计，这款${label}${p.productType.toLowerCase()}机器日复一日提供稳定性能。",
+  "非常适合${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，这款${label}${p.productType.toLowerCase()}机器为多年可靠服务提供稳定耐用的平台。",
+  "对于${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业，这款${label}${p.productType.toLowerCase()}机器在产能、占地和可靠性方面提供了实用平衡。它可无缝融入现有工作流程，安装复杂度最低。",
+  "这款${label}${p.productType.toLowerCase()}非常适合${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施的需求，提供稳定的冰产量，安装和操作简便。",
+  "${p.name} 专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而打造${p.dimensions ? \"，占地${p.dimensions}\" : \"\"}${p.weight ? \"，运行重量${p.weight} kg\" : \"\"}。它以Icesnow品质和耐用性为后盾，提供可靠性能。",
+  "对于${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，${p.name} 提供实用的解决方案${p.dimensions ? \"，尺寸为${p.dimensions}\" : \"\"}${p.weight ? \"，重${p.weight} kg\" : \"\"}。这款${label}${p.productType.toLowerCase()}机器可在对现有运营影响最小的情况下完成部署。",
+  "${p.name} 专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}环境而设计${p.dimensions ? \"，占地${p.dimensions}\" : \"\"}${p.weight ? \"，重${p.weight} kg\" : \"\"}。这款${label}${p.productType.toLowerCase()}机器提供一致性能，安装要求简单。",
+  "这款${label}${p.productType.toLowerCase()}机器专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而设计${p.dimensions ? \"，占用${p.dimensions}占地面积\" : \"\"}。为多年可靠服务提供耐用平台，维护需求低。",
+  "${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业会发现${p.name} 为其运营带来重要价值。这款${label}${p.productType.toLowerCase()}机器${p.dimensions ? \"占地${p.dimensions}\" : \"\"}，为日常生产需求提供稳定产量。",
+  "${p.name} 专为${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施设计安装${p.dimensions ? \"：机组占地${p.dimensions}\" : \"\"}${p.weight ? \"，重${p.weight} kg\" : \"\"}。这款${label}${p.productType.toLowerCase()}机器可顺利融入现有生产流程。",
+  "${p.name} 满足${p.industry.slice(0, 2).join(\"和\").toLowerCase()}企业的运营需求${p.dimensions ? \"，其${p.dimensions}占地面积\" : \"\"}${p.weight ? \"和${p.weight} kg重量\" : \"\"}。这款${label}${p.productType.toLowerCase()}机器日复一日提供一致性能。"
+]

@@ -1,0 +1,14 @@
+[
+  "配备${p.compressorBrand ? \"${p.compressorBrand}压缩机和\" : \"\"}${p.cooling !== \"-\" ? \"${p.cooling.toLowerCase()}系统\" : \"一套坚固的制冷系统\"}，这款${p.productType.toLowerCase()}机器专为严苛的商业和工业环境设计。${p.refrigerant !== \"-\" ? \"${p.refrigerant}制冷剂提供高效换热\" : \"制冷系统设计可靠\"}并符合环保标准。",
+  "${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"设计\" : \"坚固的设计\"}意味着本机即使在挑战性运行条件下也能保持稳定性能。用户可享受更低的维护频率和更长的设备寿命。",
+  "本机型在广泛运行条件下均能提供稳定的冰产量。每个部件都经过精心选型以最大化效率，同时保持冰品质量标准。",
+  "采用${p.compressorBrand ? \"${p.compressorBrand}压缩机和\" : \"\"}${p.cooling !== \"-\" ? \"${p.cooling.toLowerCase()}配置\" : \"成熟可靠的制冷技术\"}打造，这款${p.productType.toLowerCase()}机器专为商业环境中耐用和稳定运行而设计。",
+  "这款${p.productType.toLowerCase()}机器中的${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"系统\" : \"制冷系统\"}确保在任何环境条件下稳定制冰，同时${p.compressorBrand || \"精心选配\"}压缩机提供可靠的长期性能。",
+  "${p.compressorBrand || \"重型\"}压缩机和${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"技术\" : \"先进制冷回路\"}在这款${p.productType.toLowerCase()}机器中协同工作，提供一致性能。${p.refrigerant !== \"-\" ? \"${p.refrigerant}制冷剂确保在广泛温度范围内高效传热。\" : \"制冷系统针对稳定的冰品质量进行了优化。\"}",
+  "这款${p.productType.toLowerCase()}机器采用${p.compressorBrand ? \"${p.compressorBrand}压缩机\" : \"高效压缩机\"}和${p.cooling !== \"-\" ? \"${p.cooling.toLowerCase()}排热系统\" : \"优化制冷回路\"}打造，即使在持续重负荷使用下也能确保可靠制冰。",
+  "可靠性融入了这款${p.productType.toLowerCase()}机器的每一个部件。${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"系统\" : \"制冷系统\"}维持最佳运行条件，${p.compressorBrand || \"优质\"}压缩机日复一日提供稳定性能。",
+  "专为连续运行而设计，这款${p.productType.toLowerCase()}机器配备${p.compressorBrand ? \"${p.compressorBrand}压缩机\" : \"高效压缩机\"}和${p.cooling !== \"-\" ? \"${p.cooling.toLowerCase()}冷凝器\" : \"高性能制冷系统\"}，无论环境温度或负荷如何波动，都能保持冰品质量稳定。",
+  "这款${p.productType.toLowerCase()}机器融合了${p.cooling !== \"-\" ? \"${p.cooling.toLowerCase()}技术\" : \"先进制冷技术\"}和${p.compressorBrand ? \"${p.compressorBrand}压缩机\" : \"耐用的压缩机\"}，实现高效可靠的制冰生产。每个部件都经过精心选型，兼顾性能、耐用性和易维护性。",
+  "从${p.compressorBrand || \"重型\"}压缩机到${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"系统\" : \"制冷系统\"}，这款${p.productType.toLowerCase()}机器专为长寿命和稳定产量而打造。${p.refrigerant !== \"-\" ? \"${p.refrigerant}制冷剂提供优异的热力学性能。\" : \"系统针对可靠运行进行了优化。\"}",
+  "这款${p.productType.toLowerCase()}机器中的${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \"系统\" : \"制冷系统\"}专为应对严苛的商业环境而设计。配合${p.compressorBrand ? \"${p.compressorBrand}压缩机\" : \"高品质压缩机\"}，提供可靠性能和稳定的${p.productType.toLowerCase()}质量。"
+]

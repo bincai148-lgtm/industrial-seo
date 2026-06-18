@@ -1,0 +1,14 @@
+[
+  "${machine.name} 占地面积仅${machine.dimensions}，重${machine.weight} kg，适用于${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}领域。${machine.voltage}电源要求使其兼容大多数市场的标准工业电气装置。享有${machine.warranty}保修，是您制冰需求的可靠投资。",
+  "这款${label}制冰机占地${machine.dimensions}，重${machine.weight} kg，可轻松融入现有生产线。专为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而设计，使用${machine.voltage}电源，并提供${machine.warranty}保修，让您高枕无忧。",
+  "非常适合${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，这款${label}${type}制冰机需要${machine.voltage}电源，占地${machine.dimensions}。${machine.weight} kg的重量提供了稳定耐用的运行平台，享有${machine.warranty}保修，可多年可靠运行。",
+  "${machine.name} 专为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而打造，占地${machine.dimensions}，运行重量${machine.weight} kg。其${machine.voltage}电源与标准工业电力基础设施兼容，${machine.warranty}保修提供长期信心。",
+  "${machine.name} 安装简便：需要${machine.dimensions}占地面积、${machine.voltage}电源，重${machine.weight} kg。主要面向${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}领域设计，这款${label}制冰机以${machine.warranty}保修提供可靠性能保障。",
+  "得益于${machine.dimensions}的占地面积和${machine.weight} kg的重量，${machine.name} 可轻松融入${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，几乎无需现场准备工作。使用${machine.voltage}电源，享有${machine.warranty}保修，这款${label}制冰机已准备好为您提供多年可靠服务。",
+  "${machine.name} 专为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}环境而设计，占地${machine.dimensions}，运输重量${machine.weight} kg。其${machine.voltage}电源配置符合常见电气标准，${machine.warranty}保修彰显了我们对长期耐用性的信心。",
+  "对于${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}设施，${machine.name} 提供占地${machine.dimensions}、重${machine.weight} kg的空间节约型解决方案。需要${machine.voltage}电源，这款${label}${type}制冰机可快速部署，并享有全面的${machine.warranty}保修。",
+  "${machine.name} 的空间和电源要求明确：占地${machine.dimensions}、重${machine.weight} kg、${machine.voltage}电源。专为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}应用而设计，这款${label}制冰机从第一天起即提供投资回报，并有${machine.warranty}保修支持。",
+  "${machine.name} 是一款专为${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}领域打造的${label}${type}制冰机。尺寸为${machine.dimensions}，净重${machine.weight} kg，需要${machine.voltage}电源，享有${machine.warranty}保修 — 为精明的买家提供完整方案。",
+  "${machine.name} 安装简便：机组占地${machine.dimensions}，重${machine.weight} kg，使用${machine.voltage}电源。非常适合${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}运营，这款${label}制冰机享有${machine.warranty}保修，让您完全安心。",
+  "${machine.name} 以其${machine.dimensions}的占地面积和${machine.weight} kg的重量，满足${machine.industry.slice(0, 2).join(\"和\").toLowerCase()}企业的运营需求。使用${machine.voltage}电源，享有${machine.warranty}保修，这款${label}${type}制冰机以最少的维护需求提供一致性能。"
+]

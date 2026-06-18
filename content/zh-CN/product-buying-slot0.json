@@ -1,0 +1,8 @@
+[
+  "每日冰需求：凭借${p.capacity} ${p.unit}日产能，本机适合需要可靠日常冰供应的${p.industry[0]?.toLowerCase() || \"工业\"}应用。",
+  "产能：${p.name} 每天生产${p.capacity} ${p.unit}的${p.productType.toLowerCase()}，非常适合有持续需求的${p.industry[0]?.toLowerCase() || \"工业\"}运营。",
+  "产能评估：日产${p.capacity} ${p.unit}，这款${p.productType.toLowerCase()}机器满足${p.industry.slice(0, 2).join(\"和\").toLowerCase()}设施对稳定可靠冰供应的需求。",
+  "产量评估：评估${p.capacity} ${p.unit}日产量是否与您的峰值和平均需求相符。本机可处理${p.industry[0]?.toLowerCase() || \"工业\"}应用的连续运行。",
+  "日产量规划：评估您设施的用冰模式与这款${p.productType.toLowerCase()}机器${p.capacity} ${p.unit}日产能的匹配度，专为稳定生产需求而设计。",
+  "产能与需求匹配：${p.name} 提供${p.capacity} ${p.unit}日产能。对于${p.industry.slice(0, 2).join(\"和\").toLowerCase()}运营，这为高峰时期提供了充足缓冲。"
+]
