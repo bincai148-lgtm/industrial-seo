@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "machines": "制冰机",
+    "industries": "行业应用",
+    "brands": "品牌",
+    "regions": "地区",
+    "calculators": "计算工具",
+    "blog": "博客"
+  },
+  "home": {
+    "title": "Icesnow 工业制冰机 | 片冰机、管冰机、块冰机、方冰机制造商",
+    "subtitle": "日产量 0.3 至 50 吨的全系列片冰机、管冰机、块冰机、方冰机和商用制冰机。可靠、节能，服务于全球渔业、食品加工和冷链物流行业。",
+    "browse_all": "浏览全部制冰机 ({count})",
+    "about": "关于 Icesnow",
+    "contact_sales": "联系销售",
+    "product_range": "片冰机产品系列",
+    "evaporators": "片冰蒸发器",
+    "industries_served": "服务行业",
+    "tools": "工具与计算器",
+    "custom_solution": "需要定制方案？",
+    "custom_solution_text": "Icesnow 可根据特定行业需求提供定制片冰方案。请联系我们获取报价。"
+  },
+  "common": {
+    "loading": "加载中...",
+    "not_found": "页面未找到",
+    "try_again": "重试",
+    "go_home": "返回首页",
+    "contact_email": "sales@icesnow.cn",
+    "machines_found": "找到 {count} 台设备",
+    "no_machines": "未找到匹配的制冰机。",
+    "view_all": "查看全部",
+    "all_machines": "全部制冰机",
+    "popular": "热门："
+  },
+  "breadcrumb": {
+    "home": "首页",
+    "machines": "制冰机",
+    "industries": "行业应用",
+    "brands": "品牌",
+    "regions": "地区",
+    "blog": "博客",
+    "compare": "对比",
+    "tools": "工具"
+  },
+  "quote": {
+    "title": "获取报价",
+    "name_label": "姓名 *",
+    "email_label": "邮箱 *",
+    "message_label": "留言",
+    "name_placeholder": "您的姓名",
+    "email_placeholder": "your@email.com",
+    "message_placeholder": "请描述您的制冰需求...",
+    "submit": "提交询价",
+    "sending": "发送中...",
+    "success_title": "感谢您的询价！",
+    "success_message": "我们会在最短时间内与您联系。",
+    "error_message": "发送失败，请直接发送邮件至 sales@icesnow.cn",
+    "or_email": "或发送邮件至："
+  },
+  "footer": {
+    "copyright": "© 2026 Icesnow 制冰机。所有规格仅供参考。联系方式："
+  },
+  "blog": {
+    "title": "Icesnow 制冰机博客与选购指南",
+    "subtitle": "关于工业制冰机、应用场景、维护保养和选购建议的专业见解。",
+    "all": "全部",
+    "min_read": "{minutes} 分钟阅读"
+  },
+  "not_found": {
+    "title": "404",
+    "heading": "页面未找到",
+    "message": "抱歉，您访问的页面不存在。请浏览我们的制冰机产品或使用下面的链接。",
+    "popular_pages": "热门页面"
+  },
+  "error_page": {
+    "heading": "出错了",
+    "message": "发生了意外错误。请重试或联系我们。"
+  }
+}

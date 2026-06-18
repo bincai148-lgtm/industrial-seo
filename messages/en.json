@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "machines": "Machines",
+    "industries": "Industries",
+    "brands": "Brands",
+    "regions": "Regions",
+    "calculators": "Calculators",
+    "blog": "Blog"
+  },
+  "home": {
+    "title": "Icesnow Industrial Ice Machines",
+    "subtitle": "Complete range of flake, tube, block, cube, and commercial ice machines from 0.3 to 50 tons daily capacity.",
+    "browse_all": "Browse All Machines ({count})",
+    "about": "About Icesnow",
+    "contact_sales": "Contact Sales",
+    "product_range": "Flake Ice Machine Range",
+    "evaporators": "Flake Ice Evaporators",
+    "industries_served": "Industries Served",
+    "tools": "Tools & Calculators",
+    "custom_solution": "Need a Custom Solution?",
+    "custom_solution_text": "Icesnow provides custom flake ice solutions for specific industry requirements. Contact our team for a quote."
+  },
+  "common": {
+    "loading": "Loading...",
+    "not_found": "Page Not Found",
+    "try_again": "Try Again",
+    "go_home": "Go Home",
+    "contact_email": "sales@icesnow.cn",
+    "machines_found": "{count} machine(s) found",
+    "no_machines": "No machines found for this selection.",
+    "view_all": "View All",
+    "all_machines": "All Machines",
+    "popular": "Popular:"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "machines": "Machines",
+    "industries": "Industries",
+    "brands": "Brands",
+    "regions": "Regions",
+    "blog": "Blog",
+    "compare": "Compare",
+    "tools": "Tools"
+  },
+  "quote": {
+    "title": "Request a Quote",
+    "name_label": "Name *",
+    "email_label": "Email *",
+    "message_label": "Message",
+    "name_placeholder": "Your name",
+    "email_placeholder": "your@email.com",
+    "message_placeholder": "Tell us about your ice production needs...",
+    "submit": "Request Quote",
+    "sending": "Sending...",
+    "success_title": "Thank you!",
+    "success_message": "We will get back to you shortly.",
+    "error_message": "Failed to send. Please email us directly.",
+    "or_email": "Or email:"
+  },
+  "footer": {
+    "copyright": "© 2026 Icesnow Ice Machines. All specifications for reference only. Contact:"
+  },
+  "blog": {
+    "title": "Icesnow Ice Machine Blog & Buying Guides",
+    "subtitle": "Expert insights on industrial ice machines, applications, maintenance, and buying advice.",
+    "all": "All",
+    "min_read": "{minutes} min read"
+  },
+  "not_found": {
+    "title": "404",
+    "heading": "Page Not Found",
+    "message": "Sorry, the page you are looking for does not exist. Browse our ice machines or use the links below.",
+    "popular_pages": "Popular Pages"
+  },
+  "error_page": {
+    "heading": "Something Went Wrong",
+    "message": "An unexpected error occurred. Please try again or contact us if the problem persists."
+  }
+}
