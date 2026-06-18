@@ -1,0 +1,14 @@
+[
+  "${p.capacity} ${p.productType} 的购买考量",
+  "购买指南：${p.capacity} ${p.productType}",
+  "购买 ${p.capacity} ${p.productType} 时需要考虑什么",
+  "${p.capacity} ${p.productType}：完整购买指南",
+  "如何选择合适的 ${p.capacity} ${p.productType}",
+  "购买 ${p.name} 时的关键因素",
+  "${p.name} 购买指南：您需要了解什么",
+  "购买 ${p.capacity} ${p.productType} 的基本考量",
+  "${p.capacity} ${p.productType}：投资分析",
+  "选择合适的 ${p.capacity} ${p.productType}：买家视角",
+  "${p.capacity} ${p.productType} 选购要点",
+  "${p.name} 实用购买指南"
+]

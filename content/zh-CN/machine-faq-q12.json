@@ -1,0 +1,5 @@
+[
+  "${machine.name} 的预期寿命是多少？",
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机通常能使用多久？",
+  "通过适当维护，${machine.name} 的使用寿命是多少？"
+]

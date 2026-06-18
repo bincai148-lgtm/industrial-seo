@@ -1,0 +1,5 @@
+[
+  "What cooling method does the ${p.name} use?",
+  "How is the ${p.name} cooled?",
+  "What type of cooling system does the ${p.name} use?"
+]

@@ -1,0 +1,5 @@
+[
+  "${p.name} 使用什么类型的压缩机？",
+  "${p.name} 安装的是哪种压缩机？",
+  "${p.capacity} ${p.productType.toLowerCase()} 使用什么压缩机？"
+]

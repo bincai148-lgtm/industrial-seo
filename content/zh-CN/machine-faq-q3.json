@@ -1,0 +1,5 @@
+[
+  "这台 ${machine.type.toLowerCase()} 制冰机使用什么制冷剂？",
+  "${machine.name} 使用哪种类型的制冷剂？",
+  "${machine.capacity} 吨制冰机需要哪种制冷剂？"
+]

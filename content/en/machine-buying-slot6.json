@@ -1,0 +1,7 @@
+[
+  "After-sales support: The ${machine.warranty} warranty provides coverage for manufacturing defects. Consider extending the coverage and establishing a preventive maintenance schedule with your supplier to maximize the ${machine.name}'s service life and operational reliability.",
+  "Warranty and service: Beyond the standard ${machine.warranty} warranty, inquire about extended service plans and availability of spare parts for the ${machine.compressor} compressor and ${machine.evaporator} evaporator to ensure long-term support.",
+  "Support infrastructure: Verify that replacement components for the ${machine.compressor} compressor, ${machine.evaporator} evaporator, and ${machine.cooling.toLowerCase()} system are readily available through local distributors. The ${machine.warranty} warranty provides a solid foundation for long-term support and peace of mind.",
+  "Maintenance planning: Develop a maintenance schedule aligned with the ${machine.warranty} warranty requirements. Regular servicing of the ${machine.compressor} compressor and ${machine.cooling.toLowerCase()} system will ensure optimal performance and longevity for your investment.",
+  "Service network: Confirm that your supplier offers technical support and spare parts for the ${machine.name}. The ${machine.warranty} warranty coverage and availability of certified technicians in your region are important factors in your purchasing decision and ongoing operational confidence."
+]

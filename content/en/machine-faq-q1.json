@@ -1,0 +1,5 @@
+[
+  "What is the power consumption of the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?",
+  "How much electricity does the ${machine.name} use?",
+  "What are the power requirements for the ${machine.name}?"
+]

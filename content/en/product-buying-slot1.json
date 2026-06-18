@@ -1,0 +1,8 @@
+[
+  "Installation requirements: ${p.dimensions ? \"This unit requires ${p.dimensions} of floor space. \" : \"\"}Ensure adequate ventilation and proper electrical supply for the refrigeration system.",
+  "Site preparation: ${p.dimensions ? \"The ${p.name} occupies ${p.dimensions} of floor space. \" : \"\"}Plan for proper electrical connections and ventilation for the ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"}.",
+  "Installation considerations: ${p.dimensions ? \"Verify that your facility can accommodate the ${p.dimensions} footprint. \" : \"\"}${p.cooling !== \"-\" && p.cooling.toLowerCase().includes(\"water\") ? \"The water-cooled design needs access to a reliable water source and drainage.\" : \"Ensure adequate airflow around the unit for proper operation.\"}",
+  "Space and utilities: ${p.dimensions ? \"Confirm the ${p.dimensions} footprint fits your allocated space. \" : \"\"}Check that your electrical supply matches the machine's requirements before installation.",
+  "Facility readiness: ${p.dimensions ? \"The ${p.name} requires ${p.dimensions} of floor area. \" : \"\"}${p.cooling !== \"-\" && p.cooling.toLowerCase().includes(\"water\") ? \"Factor in water line installation and drainage for the cooling system.\" : \"Allow adequate clearance for air circulation around the unit.\"}",
+  "Pre-installation checklist: ${p.dimensions ? \"Ensure your facility has ${p.dimensions} of available space. \" : \"\"}Verify power supply compatibility and plan for ${p.cooling !== \"-\" && p.cooling.toLowerCase().includes(\"water\") ? \"water supply connections\" : \"proper ventilation clearance\"}."
+]

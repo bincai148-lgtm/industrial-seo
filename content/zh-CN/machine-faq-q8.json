@@ -1,0 +1,5 @@
+[
+  "${machine.name} 需要什么电源？",
+  "${machine.name} 需要多少电压？",
+  "操作 ${machine.name} 需要什么电气规格？"
+]

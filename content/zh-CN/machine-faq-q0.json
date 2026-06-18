@@ -1,0 +1,5 @@
+[
+  "${machine.name} 每天能生产多少冰？",
+  "${machine.name} 的日产量是多少？",
+  "${machine.name} 在24小时内能生产多少吨冰？"
+]

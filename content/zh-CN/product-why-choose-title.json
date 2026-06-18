@@ -1,0 +1,14 @@
+[
+  "为什么选择 ${p.name}？",
+  "${p.capacity} ${p.productType} 的优势",
+  "${p.capacity} ${p.productType}：关键优势",
+  "是什么让 ${p.name} 成为明智之选？",
+  "投资 ${p.name} 的首要理由",
+  "${p.name}：理想的 ${p.capacity} ${p.productType}",
+  "为什么 ${p.name} 在 ${p.industry[0] || \"工业\"} 制冰领域脱颖而出",
+  "选择 ${p.name} 的主要好处",
+  "${p.name} 适合您的业务吗？",
+  "${p.name} 评测：性能、效率与价值",
+  "${p.name} 与其他 ${p.productType} 有何不同？",
+  "${p.capacity} ${p.productType}：为何是首选"
+]

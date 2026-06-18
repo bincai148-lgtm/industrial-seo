@@ -1,0 +1,5 @@
+[
+  "Can the ${machine.name} make ice directly from seawater?",
+  "Does the ${machine.name} require fresh water or can it use seawater?",
+  "How does the ${machine.name} handle saltwater ice production?"
+]

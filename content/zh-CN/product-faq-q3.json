@@ -1,0 +1,5 @@
+[
+  "这台 ${p.productType.toLowerCase()} 使用什么制冷剂？",
+  "${p.name} 使用哪种类型的制冷剂？",
+  "${p.capacity} ${p.productType.toLowerCase()} 需要哪种制冷剂？"
+]

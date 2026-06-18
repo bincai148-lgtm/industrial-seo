@@ -1,0 +1,8 @@
+[
+  "Total cost of ownership: Evaluate the ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} maintenance requirements and overall efficiency when assessing long-term operating costs.",
+  "Long-term value: Factor in the ongoing maintenance of the ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} and overall efficiency when calculating the total cost of ownership.",
+  "Cost analysis: Account for ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} upkeep and energy costs. These factors collectively determine the machine's long-term value.",
+  "Investment perspective: Evaluate the routine maintenance schedule for the ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} and overall efficiency as key components of the total ownership cost.",
+  "Operating economics: The overall efficiency and ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} maintenance requirements give a comprehensive picture of this machine's long-term operating costs.",
+  "ROI considerations: When assessing the ${p.name}'s return on investment, factor in periodic ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system\" : \"refrigeration system\"} servicing and overall energy efficiency."
+]

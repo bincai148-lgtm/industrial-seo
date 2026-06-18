@@ -1,0 +1,5 @@
+[
+  "${machine.name} 生产的冰质量如何？",
+  "${machine.name} 生产的冰适合直接接触食品吗？",
+  "${machine.name} 生产的冰温度是多少？"
+]

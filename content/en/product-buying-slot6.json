@@ -1,0 +1,7 @@
+[
+  "After-sales support: Consider establishing a preventive maintenance schedule with your supplier to maximize the ${p.name}'s service life and operational reliability.",
+  "Warranty and service: Inquire about service plans and availability of spare parts${p.compressorBrand ? \" for the ${p.compressorBrand} compressor\" : \"\"} to ensure long-term support for your investment.",
+  "Support infrastructure: Verify that replacement components are readily available through local distributors, and confirm technical support availability in your region.",
+  "Maintenance planning: Develop a preventive maintenance schedule aligned with the manufacturer's recommendations. Regular servicing will ensure optimal performance and longevity.",
+  "Service network: Confirm that your supplier offers technical support and spare parts. The availability of certified technicians in your region is an important factor in your purchasing decision."
+]

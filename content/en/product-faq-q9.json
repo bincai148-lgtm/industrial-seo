@@ -1,0 +1,5 @@
+[
+  "What is the expected lifespan of the ${p.name}?",
+  "How long does this ${p.productType.toLowerCase()} machine typically last?",
+  "What is the service life of the ${p.name} with proper maintenance?"
+]

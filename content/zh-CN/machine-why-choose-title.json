@@ -1,0 +1,14 @@
+[
+  "为什么选择 ${machine.name}？",
+  "${machine.capacity} 吨 ${machine.type} 制冰机的优势",
+  "${machine.capacity} 吨 ${machine.type} 制冰机：关键优势",
+  "是什么让 ${machine.name} 成为明智之选？",
+  "投资 ${machine.name} 的首要理由",
+  "${machine.name}：理想的 ${machine.capacity} 吨 ${machine.type} 制冰机",
+  "为什么 ${machine.name} 在 ${machine.industry[0] || \"工业\"} 制冰领域脱颖而出",
+  "选择 ${machine.name} 的主要好处",
+  "${machine.name} 适合您的业务吗？",
+  "${machine.name} 评测：性能、效率与价值",
+  "${machine.name} 与其他 ${machine.type} 制冰机有何不同？",
+  "${machine.capacity} 吨 ${machine.type} 制冰机：为何是首选"
+]

@@ -1,0 +1,5 @@
+[
+  "Are spare parts readily available for the ${machine.name}?",
+  "Where can I get replacement parts for the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?",
+  "How easy is it to find spare parts for the ${machine.name}?"
+]

@@ -1,0 +1,5 @@
+[
+  "What type of compressor does the ${machine.name} use?",
+  "Which compressor is installed in the ${machine.name}?",
+  "What compressor brand and type does the ${machine.capacity} ton ice machine use?"
+]

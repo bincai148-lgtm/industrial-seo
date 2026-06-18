@@ -1,0 +1,5 @@
+[
+  "${machine.name} 适用于哪些行业？",
+  "${machine.name} 最适合哪些应用？",
+  "哪些类型的企业使用 ${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机？"
+]

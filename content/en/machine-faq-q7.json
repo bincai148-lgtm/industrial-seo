@@ -1,0 +1,5 @@
+[
+  "What is the warranty period for this ${machine.type.toLowerCase()} ice machine?",
+  "What warranty coverage comes with the ${machine.name}?",
+  "How long is the ${machine.name} warranted for?"
+]

@@ -1,0 +1,5 @@
+[
+  "How much ice does the ${machine.name} produce per day?",
+  "What is the daily ice output of the ${machine.name}?",
+  "How many tons of ice can the ${machine.name} make in 24 hours?"
+]

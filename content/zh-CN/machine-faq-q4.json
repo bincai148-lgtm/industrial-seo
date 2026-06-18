@@ -1,0 +1,5 @@
+[
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机使用什么冷却方式？",
+  "${machine.name} 是如何冷却的？",
+  "${machine.name} 使用什么类型的冷凝器？"
+]

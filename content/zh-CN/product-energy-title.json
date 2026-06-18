@@ -1,0 +1,14 @@
+[
+  "${p.name} 能效分析",
+  "${p.name} 的功耗与能效",
+  "${p.name} 能耗分析：效率详解",
+  "了解 ${p.name} 的能源成本",
+  "能效概况：${p.capacity} ${p.productType}",
+  "${p.name} 的效率如何？详细分析",
+  "${p.capacity} ${p.name} 的运行成本分析",
+  "${p.name} 的电力消耗与能效指标",
+  "${p.name}：平衡产量与能源使用",
+  "运行 ${p.name} 需要多少成本？能耗洞察",
+  "能效评测：${p.capacity} ${p.productType}",
+  "深入解析 ${p.name} 的功率效率"
+]

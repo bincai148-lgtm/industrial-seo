@@ -1,14 +1,6 @@
 import type { Machine } from "./types"
-
-function hash(s: string): number {
-  let h = 0
-  for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0
-  return Math.abs(h)
-}
-
-function pick<T>(arr: T[], slug: string, offset = 0): T {
-  return arr[(hash(slug) + offset) % arr.length]
-}
+import type { Locale } from './i18n/locales'
+import { pick, pickLocale } from './i18n/content-templates'
 
 function capacityLabel(cap: number): string {
   if (cap < 1) return "compact"
@@ -25,7 +17,7 @@ function machineType(m: Machine): string {
 
 // ---- Why Choose section ----
 
-export function getWhyChooseTitle(machine: Machine): string {
+export function getWhyChooseTitle(machine: Machine, locale: Locale = 'en'): string {
   const titles = [
     `Why Choose the ${machine.name}?`,
     `Benefits of the ${machine.capacity} Ton ${machine.type} Ice Machine`,
@@ -40,10 +32,10 @@ export function getWhyChooseTitle(machine: Machine): string {
     `What Sets the ${machine.name} Apart from Other ${machine.type} Ice Machines?`,
     `${machine.capacity} Ton ${machine.type} Ice Machine: Why It's a Top Choice`,
   ]
-  return pick(titles, machine.slug, 0)
+  return pickLocale(locale, 'machine-why-choose-title', titles, machine.slug, 0)
 }
 
-export function getWhyChooseContent(machine: Machine): string[] {
+export function getWhyChooseContent(machine: Machine, locale: Locale = 'en'): string[] {
   const isSW = machine.name.toLowerCase().includes("seawater")
   const label = capacityLabel(machine.capacity)
   const type = machineType(machine)
@@ -63,7 +55,7 @@ export function getWhyChooseContent(machine: Machine): string[] {
     `The ${machine.name} is designed to produce ${machine.capacity} tons of ${type} ice per day while consuming ${machine.power} kW — an efficiency rating of ${kwPerTon} kW per ton. As a ${label} solution, it fits seamlessly into ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} facilities where space and power are at a premium.`,
     `At the heart of the ${machine.name} is a ${machine.compressor} compressor that delivers ${machine.capacity} tons of ${type} ice daily. With ${machine.power} kW power consumption and ${kwPerTon} kW per ton efficiency, this ${label} machine offers the performance profile that ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} professionals demand.`,
   ]
-  const paragraphs = [pick(firstParas, machine.slug, 0)]
+  const paragraphs = [pickLocale(locale, 'machine-why-choose-p1', firstParas, machine.slug, 0)]
 
   // Second paragraph - cooling/technology specific
   const techParas = [
@@ -80,7 +72,7 @@ export function getWhyChooseContent(machine: Machine): string[] {
     `The ${machine.cooling.toLowerCase()} condenser works in tandem with the ${machine.compressor} compressor to maintain efficient refrigeration cycles in this ${type} ice machine. The ${machine.evaporator} evaporator, using ${machine.refrigerant} refrigerant, produces ${isSW ? "corrosion-resistant flake ice suitable for direct seawater contact" : "food-grade flake ice with consistent thickness and temperature"}.`,
     `Engineered with a ${machine.compressor} compressor and ${machine.cooling.toLowerCase()} heat rejection system, this ${type} ice machine operates efficiently across a broad range of ambient conditions. The ${machine.evaporator} evaporator and ${machine.refrigerant} refrigerant combination ensures ${isSW ? "dependable ice production in marine environments" : "reliable ice quality and production rates in industrial applications"}.`,
   ]
-  paragraphs.push(pick(techParas, machine.slug, 1))
+  paragraphs.push(pickLocale(locale, 'machine-why-choose-tech', techParas, machine.slug, 1))
 
   // Third paragraph - application
   const appParas = [
@@ -97,14 +89,14 @@ export function getWhyChooseContent(machine: Machine): string[] {
     `Installation of the ${machine.name} is straightforward: the unit occupies ${machine.dimensions}, weighs ${machine.weight} kg, and operates on ${machine.voltage}. Ideal for ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} operations, this ${label} ice machine is backed by a ${machine.warranty} warranty for complete peace of mind.`,
     `The ${machine.name} fits the operational needs of ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} businesses with its ${machine.dimensions} footprint and ${machine.weight} kg weight. Running on ${machine.voltage} power and protected by a ${machine.warranty} warranty, this ${label} ${type} ice machine delivers consistent performance with minimal maintenance concerns.`,
   ]
-  paragraphs.push(pick(appParas, machine.slug, 2))
+  paragraphs.push(pickLocale(locale, 'machine-why-choose-app', appParas, machine.slug, 2))
 
   return paragraphs
 }
 
 // ---- Energy Analysis ----
 
-export function getEnergyAnalysisTitle(machine: Machine): string {
+export function getEnergyAnalysisTitle(machine: Machine, locale: Locale = 'en'): string {
   const titles = [
     `Energy Efficiency Analysis: ${machine.name}`,
     `Power Consumption and Efficiency: ${machine.name}`,
@@ -119,10 +111,10 @@ export function getEnergyAnalysisTitle(machine: Machine): string {
     `Energy Performance Review: ${machine.capacity} Ton ${machine.type} Ice Machine`,
     `A Close Look at the ${machine.name}'s Power Efficiency`,
   ]
-  return pick(titles, machine.slug, 6)
+  return pickLocale(locale, 'machine-energy-title', titles, machine.slug, 6)
 }
 
-export function getEnergyAnalysisContent(machine: Machine): string[] {
+export function getEnergyAnalysisContent(machine: Machine, locale: Locale = 'en'): string[] {
   const dailyKwh = machine.power * 24
   const kwPerTon = (machine.power / machine.capacity).toFixed(1)
   const isSW = machine.name.toLowerCase().includes("seawater")
@@ -162,12 +154,12 @@ export function getEnergyAnalysisContent(machine: Machine): string[] {
     `The ${machine.compressor} compressor's part-load capability means the ${machine.name} adjusts its power draw to match ice demand. This intelligent operation typically results in lower average energy consumption than the full-load rating of ${machine.power} kW would suggest, delivering savings over the machine's service life.`,
   ]
 
-  return [pick(energyFirst, machine.slug, 3), pick(coolingParas, machine.slug, 4), pick(operatingParas, machine.slug, 5)]
+  return [pickLocale(locale, 'machine-energy-p1', energyFirst, machine.slug, 3), pickLocale(locale, 'machine-energy-cooling', coolingParas, machine.slug, 4), pickLocale(locale, 'machine-energy-operating', operatingParas, machine.slug, 5)]
 }
 
 // ---- Purchasing Advice ----
 
-export function getBuyingAdviceTitle(machine: Machine): string {
+export function getBuyingAdviceTitle(machine: Machine, locale: Locale = 'en'): string {
   const titles = [
     `Purchasing Considerations for a ${machine.capacity} Ton ${machine.type} Ice Machine`,
     `Buying Guide: ${machine.capacity} Ton ${machine.type} Ice Machine`,
@@ -182,10 +174,10 @@ export function getBuyingAdviceTitle(machine: Machine): string {
     `What to Look for in a ${machine.capacity} Ton ${machine.type} Ice Machine`,
     `A Practical Buying Guide for the ${machine.name}`,
   ]
-  return pick(titles, machine.slug, 7)
+  return pickLocale(locale, 'machine-buying-title', titles, machine.slug, 7)
 }
 
-export function getBuyingAdviceContent(machine: Machine): string[] {
+export function getBuyingAdviceContent(machine: Machine, locale: Locale = 'en'): string[] {
   const isSW = machine.name.toLowerCase().includes("seawater")
   const label = capacityLabel(machine.capacity)
   const type = machineType(machine)
@@ -200,7 +192,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Daily output planning: Evaluate your facility's ice consumption patterns against the ${machine.capacity}-ton-per-day capacity of this ${type} ice machine. It is designed for ${machine.industry[0]?.toLowerCase() || "industrial"} environments with steady production requirements and occasional peak loads.`,
     `Matching capacity to demand: The ${machine.name} offers ${machine.capacity} tons of daily production capacity. For ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} operations, this level of output provides a comfortable buffer for peak demand periods while maintaining efficiency during normal operation.`,
   ]
-  items.push(pick(slot0, machine.slug, 8))
+  items.push(pickLocale(locale, 'machine-buying-slot0', slot0, machine.slug, 8))
 
   // Slot 1 - Installation requirements
   const slot1 = [
@@ -211,7 +203,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Facility readiness: The ${machine.name} requires ${machine.dimensions} of floor area and a ${machine.voltage} power supply. ${machine.cooling === "Water Cooling" ? "Factor in water line installation and drainage for the water-cooled condenser." : "Allow adequate clearance for air circulation around the air-cooled condenser unit."}`,
     `Pre-installation checklist: Ensure your facility has ${machine.dimensions} of available space and a ${machine.voltage} power source. ${machine.cooling === "Water Cooling" ? "The water-cooled system requires plumbing connections for supply and return water lines." : "The air-cooled design needs proper ventilation clearance and ambient temperatures within specified limits."}`,
   ]
-  items.push(pick(slot1, machine.slug, 9))
+  items.push(pickLocale(locale, 'machine-buying-slot1', slot1, machine.slug, 9))
 
   // Slot 2 - Operating environment
   const slot2 = [
@@ -222,7 +214,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Workspace integration: ${isSW ? `Designed from the ground up for seawater ice making, the corrosion-resistant construction ensures years of reliable service in challenging marine environments where freshwater is scarce.` : `The ${machine.name} integrates into ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} facilities, providing reliable service in standard industrial environments with straightforward installation requirements.`}`,
     `Operating conditions: ${isSW ? `This seawater ice machine is built to withstand corrosive saltwater exposure, making it the go-to choice for fishing vessels, seafood processors, and coastal cold storage facilities that operate in marine environments.` : `Designed for ${machine.industry.slice(0, 2).join(" and ").toLowerCase()} applications, this machine maintains consistent performance under normal industrial operating conditions with efficient ice production.`}`,
   ]
-  items.push(pick(slot2, machine.slug, 10))
+  items.push(pickLocale(locale, 'machine-buying-slot2', slot2, machine.slug, 10))
 
   // Slot 3 - Total cost of ownership
   const slot3 = [
@@ -233,7 +225,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Operating economics: The ${kwPerTon(machine)} kW per ton efficiency rating, combined with the ${machine.warranty} warranty and ${machine.cooling.toLowerCase()} system maintenance requirements, gives a comprehensive picture of the ${machine.name}'s long-term operating costs and expected return on investment.`,
     `ROI considerations: When assessing the ${machine.name}'s return on investment, factor in the ${machine.warranty} warranty coverage, periodic ${machine.cooling.toLowerCase()} system servicing, and the energy savings from its ${kwPerTon(machine)} kW per ton efficiency over the machine's anticipated lifespan.`,
   ]
-  items.push(pick(slot3, machine.slug, 11))
+  items.push(pickLocale(locale, 'machine-buying-slot3', slot3, machine.slug, 11))
 
   // Slot 4 - Water quality and treatment (new)
   const slot4 = [
@@ -243,7 +235,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Water supply factors: ${isSW ? "Direct seawater utilization eliminates freshwater costs and logistics, a significant advantage for fishing vessels and coastal processing plants that operate far from municipal water supplies." : "Water hardness and purity affect ice production efficiency. Pre-filtration is recommended to minimize evaporator cleaning frequency and maintain peak performance over the long term."}`,
     `Water management: ${isSW ? `This seawater ice machine automatically handles salinity levels, producing ice suitable for fishery preservation without the need for freshwater blending or desalination equipment.` : `Regular water quality monitoring and periodic descaling help maintain the ${machine.evaporator} evaporator's heat transfer efficiency and extend equipment life, reducing total operating costs.`}`,
   ]
-  items.push(pick(slot4, machine.slug, 12))
+  items.push(pickLocale(locale, 'machine-buying-slot4', slot4, machine.slug, 12))
 
   // Slot 5 - Noise and workplace integration (new)
   const slot5 = [
@@ -253,7 +245,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Installation location: Choose a location that provides adequate support for the ${machine.weight} kg unit weight and access for routine maintenance. The ${machine.cooling.toLowerCase()} system's requirements should guide your final site selection and preparation.`,
     `Operational footprint: Beyond the ${machine.dimensions} base dimensions, allow additional clearance for condenser access, evaporator maintenance, and electrical connections. Proper planning during the site preparation phase ensures smooth installation and service access throughout the machine's life.`,
   ]
-  items.push(pick(slot5, machine.slug, 13))
+  items.push(pickLocale(locale, 'machine-buying-slot5', slot5, machine.slug, 13))
 
   // Slot 6 - After-sales support (new)
   const slot6 = [
@@ -263,7 +255,7 @@ export function getBuyingAdviceContent(machine: Machine): string[] {
     `Maintenance planning: Develop a maintenance schedule aligned with the ${machine.warranty} warranty requirements. Regular servicing of the ${machine.compressor} compressor and ${machine.cooling.toLowerCase()} system will ensure optimal performance and longevity for your investment.`,
     `Service network: Confirm that your supplier offers technical support and spare parts for the ${machine.name}. The ${machine.warranty} warranty coverage and availability of certified technicians in your region are important factors in your purchasing decision and ongoing operational confidence.`,
   ]
-  items.push(pick(slot6, machine.slug, 14))
+  items.push(pickLocale(locale, 'machine-buying-slot6', slot6, machine.slug, 14))
 
   return items
 }
@@ -279,7 +271,7 @@ export interface FAQ {
   answer: string
 }
 
-export function getFAQs(machine: Machine): FAQ[] {
+export function getFAQs(machine: Machine, locale: Locale = 'en'): FAQ[] {
   const faqs: FAQ[] = []
 
   // FAQ 1 - Production capacity
@@ -289,7 +281,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `How many tons of ice can the ${machine.name} make in 24 hours?`,
   ]
   faqs.push({
-    question: pick(q1, machine.slug, 20),
+    question: pickLocale(locale, 'machine-faq-q0', q1, machine.slug, 20),
     answer: `The ${machine.name} produces ${machine.capacity} tons of ${machineType(machine)} ice per 24-hour period. This is based on standard operating conditions with ${machine.cooling.toLowerCase()} system at ambient temperatures up to 35°C.`,
   })
 
@@ -300,7 +292,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What are the power requirements for the ${machine.name}?`,
   ]
   faqs.push({
-    question: pick(q2, machine.slug, 21),
+    question: pickLocale(locale, 'machine-faq-q1', q2, machine.slug, 21),
     answer: `This ${machine.type.toLowerCase()} ice machine has a rated power consumption of ${machine.power} kW. Under typical continuous operation, daily electricity usage is approximately ${(machine.power * 24).toFixed(0)} kWh. The actual consumption may vary depending on ambient temperature, water temperature, and operating conditions.`,
   })
 
@@ -311,7 +303,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What compressor brand and type does the ${machine.capacity} ton ice machine use?`,
   ]
   faqs.push({
-    question: pick(q3, machine.slug, 22),
+    question: pickLocale(locale, 'machine-faq-q2', q3, machine.slug, 22),
     answer: `The ${machine.name} is equipped with a ${machine.compressor} compressor. This compressor is selected for its reliability and efficiency in ${machineType(machine)} ice production applications.`,
   })
 
@@ -322,7 +314,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `Which refrigerant does the ${machine.capacity} ton ice machine require?`,
   ]
   faqs.push({
-    question: pick(q4, machine.slug, 23),
+    question: pickLocale(locale, 'machine-faq-q3', q4, machine.slug, 23),
     answer: `This ice machine uses ${machine.refrigerant} refrigerant, which provides efficient heat transfer and is widely available for service and maintenance worldwide.`,
   })
 
@@ -333,7 +325,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What type of condenser does the ${machine.name} use?`,
   ]
   faqs.push({
-    question: pick(q5, machine.slug, 24),
+    question: pickLocale(locale, 'machine-faq-q4', q5, machine.slug, 24),
     answer: `This model features a ${machine.cooling.toLowerCase()} condenser. ${machine.cooling === "Water Cooling" ? "Water-cooled systems provide stable performance in high-temperature environments and are ideal for continuous operation in warm climates." : "Air-cooled systems are simpler to install and maintain, with no need for a separate water supply or water treatment."}`,
   })
 
@@ -344,7 +336,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What types of businesses use the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?`,
   ]
   faqs.push({
-    question: pick(q6, machine.slug, 25),
+    question: pickLocale(locale, 'machine-faq-q5', q6, machine.slug, 25),
     answer: `This ice machine is designed for use in ${machine.industry.join(", ")}. Its ${machine.capacity} ton daily capacity and ${machineType(machine)} output make it particularly well-suited for these applications.`,
   })
 
@@ -355,7 +347,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What is the physical size and weight of this ${machine.type.toLowerCase()} ice machine?`,
   ]
   faqs.push({
-    question: pick(q7, machine.slug, 26),
+    question: pickLocale(locale, 'machine-faq-q6', q7, machine.slug, 26),
     answer: `The dimensions are ${machine.dimensions} and the net weight is ${machine.weight} kg. Please verify clearances for installation and maintenance access before ordering.`,
   })
 
@@ -366,7 +358,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `How long is the ${machine.name} warranted for?`,
   ]
   faqs.push({
-    question: pick(q8, machine.slug, 27),
+    question: pickLocale(locale, 'machine-faq-q7', q8, machine.slug, 27),
     answer: `This ${machine.type.toLowerCase()} ice machine comes with a ${machine.warranty} warranty covering manufacturing defects. Extended warranty options may be available upon request.`,
   })
 
@@ -377,7 +369,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What electrical specifications are needed to operate the ${machine.name}?`,
   ]
   faqs.push({
-    question: pick(q9, machine.slug, 28),
+    question: pickLocale(locale, 'machine-faq-q8', q9, machine.slug, 28),
     answer: `This ice machine requires a ${machine.voltage} power supply. Please confirm your local electrical specifications match these requirements before installation.`,
   })
 
@@ -388,7 +380,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `Why choose a ${machine.cooling.toLowerCase()} ice machine for ${machine.industry[0]?.toLowerCase() || "industrial"} applications?`,
   ]
   faqs.push({
-    question: pick(q10, machine.slug, 29),
+    question: pickLocale(locale, 'machine-faq-q9', q10, machine.slug, 29),
     answer: `The ${machine.cooling.toLowerCase()} system ${machine.cooling === "Water Cooling" ? "maintains lower condensing temperatures, which reduces compressor energy consumption and extends equipment life. It is particularly effective in warm climates where air-cooled systems may struggle." : "eliminates the need for a continuous water supply, reducing installation complexity and operating costs. It is well-suited for moderate climate conditions."}`,
   })
 
@@ -400,7 +392,7 @@ export function getFAQs(machine: Machine): FAQ[] {
       `How does the ${machine.name} handle saltwater ice production?`,
     ]
     faqs.push({
-      question: pick(qSea, machine.slug, 30),
+      question: pickLocale(locale, 'machine-faq-sea', qSea, machine.slug, 30),
       answer: `Yes, this seawater flake ice machine is specifically designed with a ${machine.evaporator} evaporator to resist corrosion when making ice directly from seawater. It includes automatic salinity management and anti-corrosion protection for reliable marine operation.`,
     })
   }
@@ -413,7 +405,7 @@ export function getFAQs(machine: Machine): FAQ[] {
       `How does the ${machine.compressorBrand} compressor benefit the ${machine.name}'s performance?`,
     ]
     faqs.push({
-      question: pick(qComp, machine.slug, 31),
+      question: pickLocale(locale, 'machine-faq-comp', qComp, machine.slug, 31),
       answer: `${machine.compressorBrand} compressors are selected for this capacity range because they offer proven reliability and efficiency for ${machine.type.toLowerCase()} ice production at the ${machine.capacity} ton level. The compressor brand is matched to the specific refrigeration load and operating conditions of this model.`,
     })
   }
@@ -427,7 +419,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What temperature is the ice produced by the ${machine.name}?`,
   ]
   faqs.push({
-    question: pick(q11, machine.slug, 32),
+    question: pickLocale(locale, 'machine-faq-q10', q11, machine.slug, 32),
     answer: `The ${machine.name} produces ${machineType(machine)} ice at approximately -5°C to -8°C. The flake ice is dry, non-clumping, and provides rapid cooling without damaging the products it contacts. The ${machine.evaporator} evaporator ensures consistent ice thickness and quality.`,
   })
 
@@ -438,7 +430,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What routine maintenance is needed for the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?`,
   ]
   faqs.push({
-    question: pick(q12, machine.slug, 33),
+    question: pickLocale(locale, 'machine-faq-q11', q12, machine.slug, 33),
     answer: `Routine maintenance for the ${machine.name} includes periodic inspection of the ${machine.compressor} compressor, cleaning of the ${machine.cooling.toLowerCase()} condenser, and monitoring of the ${machine.evaporator} evaporator for scale buildup. A preventive maintenance schedule every 3-6 months is recommended for optimal performance.`,
   })
 
@@ -449,7 +441,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What is the service life of the ${machine.name} with proper maintenance?`,
   ]
   faqs.push({
-    question: pick(q13, machine.slug, 34),
+    question: pickLocale(locale, 'machine-faq-q12', q13, machine.slug, 34),
     answer: `With proper maintenance, the ${machine.name} has an expected service life of 10-15 years. Key factors affecting longevity include the ${machine.compressor} compressor maintenance, ${machine.cooling.toLowerCase()} system care, water quality management, and adherence to the ${machine.warranty} warranty guidelines.`,
   })
 
@@ -460,7 +452,7 @@ export function getFAQs(machine: Machine): FAQ[] {
     `How easy is it to find spare parts for the ${machine.name}?`,
   ]
   faqs.push({
-    question: pick(q14, machine.slug, 35),
+    question: pickLocale(locale, 'machine-faq-q13', q14, machine.slug, 35),
     answer: `Spare parts for the ${machine.name} are available through our global distribution network. Commonly requested components include the ${machine.evaporator} evaporator, filters for the ${machine.cooling.toLowerCase()} system, and consumable parts. Most orders are fulfilled within 5-10 business days.`,
   })
 
@@ -471,14 +463,14 @@ export function getFAQs(machine: Machine): FAQ[] {
     `What ice storage options are recommended for the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?`,
   ]
   faqs.push({
-    question: pick(q15, machine.slug, 36),
+    question: pickLocale(locale, 'machine-faq-q14', q15, machine.slug, 36),
     answer: `The ${machine.name} produces ice continuously and requires a separate ice storage bin or conveying system for collection. We recommend insulated storage bins sized to hold at least 30-50% of the daily production capacity of ${machine.capacity} tons. Proper drainage and cleaning access should be considered in the storage design.`,
   })
 
   return faqs
 }
 
-export function getFAQPageJsonLd(machine: Machine): object {
+export function getFAQPageJsonLd(machine: Machine, locale: Locale = 'en'): object {
   const faqs = getFAQs(machine)
   return {
     "@context": "https://schema.org",
@@ -496,7 +488,7 @@ export function getFAQPageJsonLd(machine: Machine): object {
 
 // ---- Use Scenarios ----
 
-export function getUseScenarios(machine: Machine): string[] {
+export function getUseScenarios(machine: Machine, locale: Locale = 'en'): string[] {
   const scenarios = machine.industry.map((ind, idx) => {
     const map: Record<string, string[]> = {
       "Seafood Processing": [
@@ -544,7 +536,7 @@ export function getUseScenarios(machine: Machine): string[] {
     }
     const variants = map[ind]
     return variants
-      ? pick(variants, machine.slug, idx + 40)
+      ? pickLocale(locale, 'machine-use-scenarios', variants, machine.slug, idx + 40)
       : `In ${ind.toLowerCase()} applications, this ${machine.capacity}-ton ${machineType(machine)} ice machine provides reliable ice production for daily operational needs.`
   })
   return scenarios

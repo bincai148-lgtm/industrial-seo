@@ -1,0 +1,5 @@
+[
+  "${p.name} 需要什么维护？",
+  "${p.name} 应该多久保养一次？",
+  "这台 ${p.productType.toLowerCase()} 需要哪些日常维护？"
+]

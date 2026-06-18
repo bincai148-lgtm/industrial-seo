@@ -1,0 +1,8 @@
+[
+  "Total cost of ownership: Consider the ${machine.warranty} warranty coverage, ${machine.cooling.toLowerCase()} system maintenance requirements, and the ${kwPerTon(machine)} kW/ton efficiency when evaluating long-term operating costs.",
+  "Long-term value: Factor in the ${machine.warranty} warranty, ongoing maintenance of the ${machine.cooling.toLowerCase()} system, and the ${kwPerTon(machine)} kW per ton efficiency when calculating the total cost of ownership over the machine's service life.",
+  "Cost analysis: Beyond the purchase price, account for ${machine.cooling.toLowerCase()} system upkeep, energy costs at ${kwPerTon(machine)} kW per ton, and the protection offered by the ${machine.warranty} warranty. These factors collectively determine the machine's long-term value proposition.",
+  "Investment perspective: Evaluate the ${machine.warranty} warranty terms, routine maintenance schedule for the ${machine.cooling.toLowerCase()} system, and the ${kwPerTon(machine)} kW per ton energy efficiency as key components of the total ownership cost equation for your budget planning.",
+  "Operating economics: The ${kwPerTon(machine)} kW per ton efficiency rating, combined with the ${machine.warranty} warranty and ${machine.cooling.toLowerCase()} system maintenance requirements, gives a comprehensive picture of the ${machine.name}'s long-term operating costs and expected return on investment.",
+  "ROI considerations: When assessing the ${machine.name}'s return on investment, factor in the ${machine.warranty} warranty coverage, periodic ${machine.cooling.toLowerCase()} system servicing, and the energy savings from its ${kwPerTon(machine)} kW per ton efficiency over the machine's anticipated lifespan."
+]

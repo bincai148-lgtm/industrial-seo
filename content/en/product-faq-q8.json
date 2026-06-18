@@ -1,0 +1,5 @@
+[
+  "What maintenance does the ${p.name} require?",
+  "How often should the ${p.name} be serviced?",
+  "What routine maintenance is needed for this ${p.productType.toLowerCase()} machine?"
+]

@@ -1,0 +1,5 @@
+[
+  "${machine.name} 需要什么维护？",
+  "${machine.name} 应该多久保养一次？",
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机需要哪些日常维护？"
+]

@@ -1,0 +1,8 @@
+[
+  "Daily ice requirement: With ${p.capacity} ${p.unit} per day capacity, this machine suits operations that need reliable daily ice supply for ${p.industry[0]?.toLowerCase() || \"industrial\"} applications.",
+  "Production capacity: The ${p.name} produces ${p.capacity} ${p.unit} of ${p.productType.toLowerCase()} daily, making it an ideal fit for ${p.industry[0]?.toLowerCase() || \"industrial\"} operations with sustained demand.",
+  "Capacity assessment: At ${p.capacity} ${p.unit} per day, this ${p.productType.toLowerCase()} machine meets the needs of ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} facilities requiring a consistent and dependable ice supply.",
+  "Output evaluation: Consider whether ${p.capacity} ${p.unit} of daily ice production aligns with your peak and average demand. This machine handles continuous operation for ${p.industry[0]?.toLowerCase() || \"industrial\"} applications.",
+  "Daily output planning: Evaluate your facility's ice consumption patterns against the ${p.capacity} ${p.unit} per day capacity of this ${p.productType.toLowerCase()} machine, designed for steady production requirements.",
+  "Matching capacity to demand: The ${p.name} offers ${p.capacity} ${p.unit} of daily production capacity. For ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} operations, this provides a comfortable buffer for peak periods."
+]

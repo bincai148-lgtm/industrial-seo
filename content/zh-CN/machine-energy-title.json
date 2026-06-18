@@ -1,0 +1,14 @@
+[
+  "${machine.name} 能效分析",
+  "${machine.name} 的功耗与能效",
+  "${machine.name} 能耗分析：每吨 kW 详解",
+  "了解 ${machine.name} 的能源成本",
+  "能效概况：${machine.capacity} 吨 ${machine.type} 制冰机",
+  "${machine.name} 的效率如何？详细分析",
+  "${machine.capacity} 吨 ${machine.name} 的运行成本分析",
+  "${machine.name} 的电力消耗与能效指标",
+  "${machine.name}：平衡制冰产量与能源使用",
+  "运行 ${machine.name} 需要多少成本？能耗洞察",
+  "能效评测：${machine.capacity} 吨 ${machine.type} 制冰机",
+  "深入解析 ${machine.name} 的功率效率"
+]

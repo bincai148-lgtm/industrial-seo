@@ -1,0 +1,8 @@
+[
+  "Operating environment: Designed for ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} environments. Consider the specific conditions of your facility when planning installation.",
+  "Environmental suitability: This ${p.productType.toLowerCase()} machine is designed for ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} applications, performing reliably in typical commercial and industrial operating conditions.",
+  "Application environment: Well-suited for ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} environments, this ${p.productType.toLowerCase()} machine delivers consistent performance in standard operating conditions.",
+  "Site conditions: This ${p.productType.toLowerCase()} machine is engineered for ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} facilities with standard ambient conditions and ventilation requirements.",
+  "Workspace integration: The ${p.name} integrates into ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} facilities, providing reliable service in standard commercial and industrial environments.",
+  "Operating conditions: Designed for ${p.industry.slice(0, 2).join(\" and \").toLowerCase()} applications, this machine maintains consistent performance under normal operating conditions with efficient ice production."
+]

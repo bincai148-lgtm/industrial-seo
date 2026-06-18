@@ -1,0 +1,5 @@
+[
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机的功耗是多少？",
+  "${machine.name} 的用电量是多少？",
+  "${machine.name} 的电源要求是什么？"
+]

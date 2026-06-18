@@ -1,0 +1,14 @@
+[
+  "Purchasing Considerations for a ${p.capacity} ${p.productType}",
+  "Buying Guide: ${p.capacity} ${p.productType}",
+  "What to Consider When Buying a ${p.capacity} ${p.productType}",
+  "${p.capacity} ${p.productType}: A Complete Buying Guide",
+  "How to Choose the Right ${p.capacity} ${p.productType}",
+  "Key Factors When Purchasing the ${p.name}",
+  "${p.name} Buying Guide: What You Need to Know",
+  "Essential Considerations for Your ${p.capacity} ${p.productType} Purchase",
+  "${p.capacity} ${p.productType}: Investment Analysis",
+  "Selecting the Perfect ${p.capacity} ${p.productType}: A Buyer's Perspective",
+  "What to Look for in a ${p.capacity} ${p.productType}",
+  "A Practical Buying Guide for the ${p.name}"
+]

@@ -1,0 +1,5 @@
+[
+  "Are spare parts readily available for the ${p.name}?",
+  "Where can I get replacement parts for this ${p.productType.toLowerCase()} machine?",
+  "How easy is it to find spare parts for the ${p.name}?"
+]

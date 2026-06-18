@@ -1,0 +1,5 @@
+[
+  "为什么这台 ${machine.type.toLowerCase()} 制冰机使用 ${machine.compressorBrand} 压缩机？",
+  "${machine.compressorBrand} 压缩机在 ${machine.name} 中有何特别之处？",
+  "${machine.compressorBrand} 压缩机如何提升 ${machine.name} 的性能？"
+]

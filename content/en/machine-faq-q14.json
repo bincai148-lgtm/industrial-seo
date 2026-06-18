@@ -1,0 +1,5 @@
+[
+  "Does the ${machine.name} include ice storage?",
+  "How should I store ice from the ${machine.name}?",
+  "What ice storage options are recommended for the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?"
+]

@@ -1,0 +1,5 @@
+[
+  "${machine.name} 是否包含储冰功能？",
+  "应该如何储存来自 ${machine.name} 的冰？",
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机推荐使用什么储冰方案？"
+]

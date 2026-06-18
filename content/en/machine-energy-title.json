@@ -1,0 +1,14 @@
+[
+  "Energy Efficiency Analysis: ${machine.name}",
+  "Power Consumption and Efficiency: ${machine.name}",
+  "${machine.name} Energy Analysis: kW per Ton Breakdown",
+  "Understanding the Energy Costs of the ${machine.name}",
+  "Energy Efficiency Profile: ${machine.capacity} Ton ${machine.type} Ice Machine",
+  "How Efficient Is the ${machine.name}? A Detailed Look",
+  "Operating Cost Analysis for the ${machine.capacity} Ton ${machine.name}",
+  "Electrical Consumption and Efficiency Metrics: ${machine.name}",
+  "${machine.name}: Balancing Ice Production with Energy Use",
+  "What Does It Cost to Run the ${machine.name}? Energy Insights",
+  "Energy Performance Review: ${machine.capacity} Ton ${machine.type} Ice Machine",
+  "A Close Look at the ${machine.name}'s Power Efficiency"
+]

@@ -1,0 +1,5 @@
+[
+  "Does the ${p.name} include ice storage?",
+  "How should I store ice from the ${p.name}?",
+  "What ice storage options are recommended for this machine?"
+]

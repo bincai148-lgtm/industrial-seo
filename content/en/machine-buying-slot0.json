@@ -1,0 +1,8 @@
+[
+  "Daily ice requirement: With ${machine.capacity} tons per day capacity, this machine suits operations that need ${machine.capacity >= 10 ? \"large-scale continuous\" : \"reliable daily\"} ice supply for ${machine.industry[0]?.toLowerCase() || \"industrial\"} applications.",
+  "Production capacity: The ${machine.name} produces ${machine.capacity} tons of ${type} ice daily, making it an ideal fit for ${machine.industry[0]?.toLowerCase() || \"industrial\"} operations with sustained ice demand throughout the day.",
+  "Capacity assessment: At ${machine.capacity} tons per day, this ${type} ice machine meets the needs of ${machine.industry.slice(0, 2).join(\" and \").toLowerCase()} facilities requiring a consistent and dependable ice supply for their daily processes.",
+  "Output evaluation: Consider whether ${machine.capacity} tons of daily ice production aligns with your peak and average demand. This ${label} machine handles continuous operation for ${machine.industry[0]?.toLowerCase() || \"industrial\"} applications with room to spare during high-demand periods.",
+  "Daily output planning: Evaluate your facility's ice consumption patterns against the ${machine.capacity}-ton-per-day capacity of this ${type} ice machine. It is designed for ${machine.industry[0]?.toLowerCase() || \"industrial\"} environments with steady production requirements and occasional peak loads.",
+  "Matching capacity to demand: The ${machine.name} offers ${machine.capacity} tons of daily production capacity. For ${machine.industry.slice(0, 2).join(\" and \").toLowerCase()} operations, this level of output provides a comfortable buffer for peak demand periods while maintaining efficiency during normal operation."
+]

@@ -1,0 +1,5 @@
+[
+  "${machine.name} 的备件容易获得吗？",
+  "在哪里可以购买 ${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机的替换零件？",
+  "为 ${machine.name} 寻找备件有多容易？"
+]

@@ -1,0 +1,5 @@
+[
+  "What industries is the ${p.name} suitable for?",
+  "Which applications is the ${p.name} best suited for?",
+  "What types of businesses use the ${p.capacity} ${p.productType.toLowerCase()}?"
+]

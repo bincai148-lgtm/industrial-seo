@@ -1,3 +1,4 @@
+import type { Locale } from './i18n/locales'
 import { getAllProducts, type ProductSummary } from "./all-products"
 import { getAllIndustries, getAllRegions } from "./machines"
 
@@ -290,35 +291,54 @@ export function getAllLandingSlugs(): string[] {
     .map(x => x.def.slug)
 }
 
-export function getLandingPageData(slug: string): LandingPageData | null {
+function loadLandingPageLocale(slug: string, locale: Locale): Partial<Pick<LandingPageData, 'title' | 'description' | 'heading' | 'subheading'>> | null {
+  if (locale === 'en') return null
+  try {
+    const data = require(`../content/${locale}/landing-pages.json`)
+    if (data && data[slug]) {
+      return {
+        title: data[slug].title,
+        description: data[slug].description,
+        heading: data[slug].heading,
+        subheading: data[slug].subheading,
+      }
+    }
+  } catch {
+    // File not found, fall through
+  }
+  return null
+}
+
+export function getLandingPageData(slug: string, locale: Locale = 'en'): LandingPageData | null {
   const def = uniqueDefinitions.find(d => d.slug === slug)
   if (!def) return null
   const matched = allProducts.filter(def.filter)
   if (matched.length === 0) return null
+  const localeOverrides = loadLandingPageLocale(slug, locale)
   return {
     slug: def.slug,
-    title: def.title,
-    description: def.description,
-    heading: def.heading,
-    subheading: def.subheading,
+    title: localeOverrides?.title ?? def.title,
+    description: localeOverrides?.description ?? def.description,
+    heading: localeOverrides?.heading ?? def.heading,
+    subheading: localeOverrides?.subheading ?? def.subheading,
     products: matched,
     type: def.group,
     value: def.value,
   }
 }
 
-export function getRelatedLandingPages(currentSlug: string, max = 6): LandingPageData[] {
+export function getRelatedLandingPages(currentSlug: string, max = 6, locale: Locale = 'en'): LandingPageData[] {
   const current = uniqueDefinitions.find(d => d.slug === currentSlug)
   if (!current) return []
   return uniqueDefinitions
     .filter(d => d.slug !== currentSlug && d.group !== current.group)
-    .map(d => getLandingPageData(d.slug))
+    .map(d => getLandingPageData(d.slug, locale))
     .filter((p): p is LandingPageData => p !== null)
     .slice(0, max)
 }
 
-export function getAllLandingPageData(): LandingPageData[] {
+export function getAllLandingPageData(locale: Locale = 'en'): LandingPageData[] {
   return uniqueDefinitions
-    .map(d => getLandingPageData(d.slug))
+    .map(d => getLandingPageData(d.slug, locale))
     .filter((p): p is LandingPageData => p !== null)
 }

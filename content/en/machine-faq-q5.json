@@ -1,0 +1,5 @@
+[
+  "What industries is the ${machine.name} suitable for?",
+  "Which applications is the ${machine.name} best suited for?",
+  "What types of businesses use the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?"
+]

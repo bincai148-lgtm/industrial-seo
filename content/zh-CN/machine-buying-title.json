@@ -1,0 +1,14 @@
+[
+  "${machine.capacity} 吨 ${machine.type} 制冰机的购买考量",
+  "购买指南：${machine.capacity} 吨 ${machine.type} 制冰机",
+  "购买 ${machine.capacity} 吨 ${machine.type} 制冰机时需要考虑什么",
+  "${machine.capacity} 吨 ${machine.type} 制冰机：完整购买指南",
+  "如何选择合适的 ${machine.capacity} 吨 ${machine.type} 制冰机",
+  "购买 ${machine.name} 时的关键因素",
+  "${machine.name} 购买指南：您需要了解什么",
+  "购买 ${machine.capacity} 吨制冰机的基本考量",
+  "${machine.capacity} 吨 ${machine.type} 制冰机：投资分析",
+  "选择合适的 ${machine.capacity} 吨 ${machine.type} 制冰机：买家视角",
+  "${machine.capacity} 吨 ${machine.type} 制冰机选购要点",
+  "${machine.name} 实用购买指南"
+]

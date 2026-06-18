@@ -1,0 +1,7 @@
+[
+  "Installation location: ${p.dimensions ? \"With dimensions of ${p.dimensions}${p.weight ? \" and weighing ${p.weight} kg\" : \"\"}, \" : \"\"}choose a location that allows convenient access for operation and routine maintenance.",
+  "Facility layout planning: ${p.dimensions ? \"The ${p.name} measures ${p.dimensions}${p.weight ? \" and weighs ${p.weight} kg\" : \"\"}. \" : \"\"}Plan the location to allow convenient access for operation and maintenance.",
+  "Space planning: ${p.dimensions ? \"Beyond the ${p.dimensions} base dimensions\" : \"Beyond the machine's base dimensions\"}, allow additional clearance for routine maintenance and service access. Proper planning ensures smooth installation.",
+  "Operational footprint: ${p.dimensions ? \"The ${p.name} occupies ${p.dimensions}\" : \"The ${p.name} has a compact design\"} and should be placed in a well-ventilated area with easy access for daily operation and periodic maintenance.",
+  "Positioning considerations: Choose a location that provides adequate support${p.weight ? \" for the ${p.weight} kg unit weight\" : \"\"} and access for routine maintenance. The ${p.cooling !== \"-\" ? p.cooling.toLowerCase() + \" system's\" : \"system's\"} requirements should guide final placement."
+]

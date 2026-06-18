@@ -1,0 +1,5 @@
+[
+  "${machine.cooling.toLowerCase()} 系统如何有益于制冰生产？",
+  "${machine.name} 上的 ${machine.cooling.toLowerCase()} 系统有什么优势？",
+  "为什么在 ${machine.industry[0]?.toLowerCase() || \"工业\"} 应用中选择 ${machine.cooling.toLowerCase()} 制冰机？"
+]

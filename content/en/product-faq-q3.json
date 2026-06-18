@@ -1,0 +1,5 @@
+[
+  "What refrigerant does this ${p.productType.toLowerCase()} use?",
+  "What type of refrigerant is used in the ${p.name}?",
+  "Which refrigerant does the ${p.capacity} ${p.productType.toLowerCase()} require?"
+]

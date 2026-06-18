@@ -1,0 +1,14 @@
+[
+  "Why Choose the ${machine.name}?",
+  "Benefits of the ${machine.capacity} Ton ${machine.type} Ice Machine",
+  "${machine.capacity} Ton ${machine.type} Ice Machine: Key Advantages",
+  "What Makes the ${machine.name} a Smart Choice?",
+  "Top Reasons to Invest in the ${machine.name}",
+  "${machine.name}: The Ideal ${machine.capacity} Ton ${machine.type} Ice Machine",
+  "Why the ${machine.name} Stands Out in ${machine.industry[0] || \"Industrial\"} Ice Production",
+  "Key Benefits of Choosing the ${machine.name}",
+  "Is the ${machine.name} Right for Your Business?",
+  "${machine.name} Review: Performance, Efficiency, and Value",
+  "What Sets the ${machine.name} Apart from Other ${machine.type} Ice Machines?",
+  "${machine.capacity} Ton ${machine.type} Ice Machine: Why It's a Top Choice"
+]

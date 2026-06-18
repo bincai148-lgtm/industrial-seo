@@ -1,0 +1,14 @@
+[
+  "Energy Efficiency Analysis: ${p.name}",
+  "Power Consumption and Efficiency: ${p.name}",
+  "${p.name} Energy Analysis: Efficiency Breakdown",
+  "Understanding the Energy Costs of the ${p.name}",
+  "Energy Efficiency Profile: ${p.capacity} ${p.productType}",
+  "How Efficient Is the ${p.name}? A Detailed Look",
+  "Operating Cost Analysis for the ${p.capacity} ${p.name}",
+  "Electrical Consumption and Efficiency Metrics: ${p.name}",
+  "${p.name}: Balancing Production with Energy Use",
+  "What Does It Cost to Run the ${p.name}? Energy Insights",
+  "Energy Performance Review: ${p.capacity} ${p.productType}",
+  "A Close Look at the ${p.name}'s Power Efficiency"
+]

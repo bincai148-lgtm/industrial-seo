@@ -1,0 +1,5 @@
+[
+  "What refrigerant does this ${machine.type.toLowerCase()} ice machine use?",
+  "What type of refrigerant is used in the ${machine.name}?",
+  "Which refrigerant does the ${machine.capacity} ton ice machine require?"
+]

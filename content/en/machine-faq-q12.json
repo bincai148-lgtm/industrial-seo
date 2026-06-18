@@ -1,0 +1,5 @@
+[
+  "What is the expected lifespan of the ${machine.name}?",
+  "How long does the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine typically last?",
+  "What is the service life of the ${machine.name} with proper maintenance?"
+]

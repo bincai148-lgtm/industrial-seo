@@ -1,0 +1,5 @@
+[
+  "What are the dimensions and weight of the ${machine.capacity} ton ${machine.type.toLowerCase()} ice machine?",
+  "How big is the ${machine.name} and how much does it weigh?",
+  "What is the physical size and weight of this ${machine.type.toLowerCase()} ice machine?"
+]

@@ -1,0 +1,5 @@
+[
+  "What is the power consumption of the ${p.name}?",
+  "How much electricity does the ${p.name} use?",
+  "What are the power requirements for the ${p.name}?"
+]

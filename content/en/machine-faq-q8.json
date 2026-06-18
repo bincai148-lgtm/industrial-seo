@@ -1,0 +1,5 @@
+[
+  "What power supply is required for the ${machine.name}?",
+  "What voltage does the ${machine.name} require?",
+  "What electrical specifications are needed to operate the ${machine.name}?"
+]

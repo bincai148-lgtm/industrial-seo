@@ -1,0 +1,5 @@
+[
+  "${p.name} 的尺寸和重量是多少？",
+  "${p.name} 有多大，重量是多少？",
+  "这台 ${p.productType.toLowerCase()} 的物理尺寸是多少？"
+]

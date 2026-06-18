@@ -1,0 +1,5 @@
+[
+  "Why does this ${machine.type.toLowerCase()} ice machine use a ${machine.compressorBrand} compressor?",
+  "What is special about the ${machine.compressorBrand} compressor in the ${machine.name}?",
+  "How does the ${machine.compressorBrand} compressor benefit the ${machine.name}'s performance?"
+]

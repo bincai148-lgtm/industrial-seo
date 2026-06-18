@@ -1,0 +1,5 @@
+[
+  "${machine.capacity} 吨 ${machine.type.toLowerCase()} 制冰机的尺寸和重量是多少？",
+  "${machine.name} 有多大，重量是多少？",
+  "这台 ${machine.type.toLowerCase()} 制冰机的物理尺寸和重量是多少？"
+]

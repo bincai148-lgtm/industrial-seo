@@ -1,0 +1,5 @@
+[
+  "What type of compressor does the ${p.name} use?",
+  "Which compressor is installed in the ${p.name}?",
+  "What compressor does the ${p.capacity} ${p.productType.toLowerCase()} use?"
+]

@@ -1,8 +1,26 @@
+import type { Locale } from './i18n/locales'
+
 export function getIndustryContent(
   industryName: string,
   industrySlug: string,
   machineCount: number,
+  locale: Locale = 'en',
 ): { intro: string[]; faqs: { question: string; answer: string }[] } {
+  // Try to load locale-specific content
+  if (locale !== 'en') {
+    try {
+      const localeContent = require(`../content/${locale}/industry-content.json`)
+      if (localeContent[industrySlug]) {
+        const entry = localeContent[industrySlug]
+        return {
+          intro: entry.intro || [],
+          faqs: entry.faqs || [],
+        }
+      }
+    } catch {
+      // Fall through to hardcoded content
+    }
+  }
   const advice: Record<string, { intro: string[]; faqs: { question: string; answer: string }[] }> = {
     seafood: {
       intro: [

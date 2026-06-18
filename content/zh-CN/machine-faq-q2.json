@@ -1,0 +1,5 @@
+[
+  "${machine.name} 使用什么类型的压缩机？",
+  "${machine.name} 安装的是哪种压缩机？",
+  "${machine.capacity} 吨制冰机使用什么压缩机品牌和类型？"
+]

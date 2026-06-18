@@ -1,0 +1,5 @@
+[
+  "What are the dimensions and weight of the ${p.name}?",
+  "How big is the ${p.name} and how much does it weigh?",
+  "What is the physical size of this ${p.productType.toLowerCase()}?"
+]

@@ -1,0 +1,5 @@
+[
+  "这台 ${machine.type.toLowerCase()} 制冰机的保修期是多久？",
+  "${machine.name} 提供什么保修服务？",
+  "${machine.name} 的保修期多长？"
+]

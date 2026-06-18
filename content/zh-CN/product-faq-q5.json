@@ -1,0 +1,5 @@
+[
+  "${p.name} 适用于哪些行业？",
+  "${p.name} 最适合哪些应用？",
+  "哪些类型的企业使用 ${p.capacity} ${p.productType.toLowerCase()}？"
+]

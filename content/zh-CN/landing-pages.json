@@ -1,0 +1,38 @@
+{
+  "flake-ice-machine-for-seafood": {
+    "title": "海鲜加工用片冰机 | Icesnow",
+    "description": "Icesnow 海鲜加工用片冰机。专为满足海鲜行业特定需求而设计的可靠制冰解决方案。",
+    "heading": "海鲜加工用片冰机",
+    "subheading": "专为海鲜行业定制的制冰解决方案"
+  },
+  "flake-ice-machine-for-fishery": {
+    "title": "渔业用片冰机 | Icesnow",
+    "description": "Icesnow 渔业用片冰机。专为满足渔业特定需求而设计的可靠制冰解决方案。",
+    "heading": "渔业用片冰机",
+    "subheading": "专为渔业行业定制的制冰解决方案"
+  },
+  "seawater-flake-ice-machine": {
+    "title": "海水片冰机 | Icesnow",
+    "description": "Icesnow 海水片冰机，采用钛合金蒸发器，可直接使用海水制冰，耐腐蚀。适用于渔船、渔港和海洋应用。",
+    "heading": "海水片冰机",
+    "subheading": "钛合金蒸发器海水制冰机，适用于海洋应用"
+  },
+  "fresh-water-flake-ice-machine": {
+    "title": "淡水片冰机 | Icesnow",
+    "description": "Icesnow 淡水片冰机，适用于标准商业和工业制冰。适用于食品加工、冷链物流和一般工业冷却。",
+    "heading": "淡水片冰机",
+    "subheading": "多用途淡水制冰机，适用于商业和工业用途"
+  },
+  "air-cooled-flake-ice-machine": {
+    "title": "风冷式片冰机 | Icesnow",
+    "description": "浏览 Icesnow 风冷式片冰机。节能紧凑设计，适用于海鲜、渔业和冷链应用的中等气候条件。",
+    "heading": "风冷式片冰机",
+    "subheading": "节能风冷设计，适用于中等气候条件"
+  },
+  "water-cooled-flake-ice-machine": {
+    "title": "水冷式片冰机 | Icesnow",
+    "description": "浏览 Icesnow 水冷式片冰机。在高温环境下性能稳定，适用于工业渔业、食品加工和冷库应用。",
+    "heading": "水冷式片冰机",
+    "subheading": "适用于苛刻环境的大容量水冷系统"
+  }
+}

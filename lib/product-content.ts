@@ -1,3 +1,6 @@
+import type { Locale } from './i18n/locales'
+import { pick, pickLocale } from './i18n/content-templates'
+
 export interface ProductContent {
   name: string
   capacity: number
@@ -13,16 +16,6 @@ export interface ProductContent {
   categoryName: string
 }
 
-function hash(s: string): number {
-  let h = 0
-  for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0
-  return Math.abs(h)
-}
-
-function pick<T>(arr: T[], slug: string, offset = 0): T {
-  return arr[(hash(slug) + offset) % arr.length]
-}
-
 function capacityLabel(cap: number): string {
   if (cap < 1) return "compact"
   if (cap < 3) return "small"
@@ -32,7 +25,7 @@ function capacityLabel(cap: number): string {
 }
 
 // ---- Why Choose ----
-export function getWhyChooseTitle(p: ProductContent): string {
+export function getWhyChooseTitle(p: ProductContent, locale: Locale = 'en'): string {
   const titles = [
     `Why Choose the ${p.name}?`,
     `Benefits of the ${p.capacity} ${p.productType} Machine`,
@@ -47,10 +40,10 @@ export function getWhyChooseTitle(p: ProductContent): string {
     `What Sets the ${p.name} Apart from Other ${p.productType} Machines?`,
     `${p.capacity} ${p.productType}: Why It's a Top Choice`,
   ]
-  return pick(titles, p.name, 0)
+  return pickLocale(locale, 'product-why-choose-title', titles, p.name, 0)
 }
 
-export function getWhyChooseContent(p: ProductContent): string[] {
+export function getWhyChooseContent(p: ProductContent, locale: Locale = 'en'): string[] {
   const label = capacityLabel(p.capacity)
   const kwLabel = Number(p.power) > 0 ? `${p.power} kW of power` : "efficient power consumption"
   const kwPerTon = Number(p.power) > 0 && Number(p.capacity) > 0
@@ -77,7 +70,7 @@ export function getWhyChooseContent(p: ProductContent): string[] {
       : `The ${p.name} offers the performance profile that ${p.industry.slice(0, 2).join(" and ").toLowerCase()} professionals demand, with a focus on reliability and consistent output.`}`,
     `The ${p.name} produces ${p.capacity} ${p.unit} of ${p.productType.toLowerCase()} per day. This ${label} machine is designed for ${p.industry.slice(0, 2).join(" and ").toLowerCase()} businesses that need consistent output without compromising on energy efficiency and operating costs.`,
   ]
-  const paragraphs = [pick(firstParas, p.name, 0)]
+  const paragraphs = [pickLocale(locale, 'product-why-choose-p1', firstParas, p.name, 0)]
 
   const techParas = [
     `Equipped with ${p.compressorBrand ? `a ${p.compressorBrand} compressor and ` : ""}${p.cooling !== "-" ? `a ${p.cooling.toLowerCase()} system` : "a robust refrigeration system"}, this ${p.productType.toLowerCase()} machine is engineered for demanding commercial and industrial environments. The ${p.refrigerant !== "-" ? `${p.refrigerant} refrigerant provides efficient heat transfer` : "refrigeration system is designed for reliable performance"} and meets environmental standards.`,
@@ -93,7 +86,7 @@ export function getWhyChooseContent(p: ProductContent): string[] {
     `From the ${p.compressorBrand || "heavy-duty"} compressor to the ${p.cooling !== "-" ? p.cooling.toLowerCase() + " system" : "refrigeration system"}, this ${p.productType.toLowerCase()} machine is built for longevity and consistent output. ${p.refrigerant !== "-" ? `The ${p.refrigerant} refrigerant provides excellent thermodynamic properties.` : "The system is optimized for reliable operation."}`,
     `The ${p.cooling !== "-" ? p.cooling.toLowerCase() + " system" : "refrigeration system"} in this ${p.productType.toLowerCase()} machine is engineered to handle demanding commercial environments. Paired with ${p.compressorBrand ? `a ${p.compressorBrand} compressor` : "a high-quality compressor"}, it delivers dependable performance and consistent ${p.productType.toLowerCase()} quality.`,
   ]
-  paragraphs.push(pick(techParas, p.name, 1))
+  paragraphs.push(pickLocale(locale, 'product-why-choose-tech', techParas, p.name, 1))
 
   const appParas = [
     `This ${label} ice machine is suitable for ${p.industry.slice(0, 2).join(" and ").toLowerCase()} operations. ${p.dimensions ? `With dimensions of ${p.dimensions} ${p.weight ? `and weighing ${p.weight} kg` : ""}, it fits efficiently into existing facilities.` : ""} Backed by Icesnow quality, it represents a reliable investment for your ice production needs.`,
@@ -109,13 +102,13 @@ export function getWhyChooseContent(p: ProductContent): string[] {
     `Installation of the ${p.name} is designed for ${p.industry.slice(0, 2).join(" and ").toLowerCase()} facilities${p.dimensions ? `: the unit occupies ${p.dimensions}` : ""}${p.weight ? ` and weighs ${p.weight} kg` : ""}. This ${label} ${p.productType.toLowerCase()} machine integrates smoothly into existing production workflows.`,
     `The ${p.name} fits the operational needs of ${p.industry.slice(0, 2).join(" and ").toLowerCase()} businesses${p.dimensions ? ` with its ${p.dimensions} footprint` : ""}${p.weight ? ` and ${p.weight} kg weight` : ""}. This ${label} ${p.productType.toLowerCase()} machine delivers consistent performance day after day.`,
   ]
-  paragraphs.push(pick(appParas, p.name, 2))
+  paragraphs.push(pickLocale(locale, 'product-why-choose-app', appParas, p.name, 2))
 
   return paragraphs
 }
 
 // ---- Energy Analysis ----
-export function getEnergyAnalysisTitle(p: ProductContent): string {
+export function getEnergyAnalysisTitle(p: ProductContent, locale: Locale = 'en'): string {
   const titles = [
     `Energy Efficiency Analysis: ${p.name}`,
     `Power Consumption and Efficiency: ${p.name}`,
@@ -130,10 +123,10 @@ export function getEnergyAnalysisTitle(p: ProductContent): string {
     `Energy Performance Review: ${p.capacity} ${p.productType}`,
     `A Close Look at the ${p.name}'s Power Efficiency`,
   ]
-  return pick(titles, p.name, 5)
+  return pickLocale(locale, 'product-energy-title', titles, p.name, 5)
 }
 
-export function getEnergyAnalysisContent(p: ProductContent): string[] {
+export function getEnergyAnalysisContent(p: ProductContent, locale: Locale = 'en'): string[] {
   const dailyKwh = Number(p.power) > 0 ? Math.round(Number(p.power) * 24) : 0
   const kwPerTon = Number(p.power) > 0 && Number(p.capacity) > 0
     ? (Number(p.power) / Number(p.capacity)).toFixed(1)
@@ -208,11 +201,11 @@ export function getEnergyAnalysisContent(p: ProductContent): string[] {
     `The ${p.compressorBrand || "efficient"} compressor's part-load capability means the ${p.name} adjusts its power draw to match ice demand. This intelligent operation typically results in lower average energy consumption than the full-load rating would suggest, delivering savings over the machine's service life.`,
   ]
 
-  return [pick(energyFirst, p.name, 0), pick(coolingParas, p.name, 3), pick(operatingParas, p.name, 4)]
+  return [pickLocale(locale, 'product-energy-p1', energyFirst, p.name, 0), pickLocale(locale, 'product-energy-cooling', coolingParas, p.name, 3), pickLocale(locale, 'product-energy-operating', operatingParas, p.name, 4)]
 }
 
 // ---- Buying Advice ----
-export function getBuyingAdviceTitle(p: ProductContent): string {
+export function getBuyingAdviceTitle(p: ProductContent, locale: Locale = 'en'): string {
   const titles = [
     `Purchasing Considerations for a ${p.capacity} ${p.productType}`,
     `Buying Guide: ${p.capacity} ${p.productType}`,
@@ -227,10 +220,10 @@ export function getBuyingAdviceTitle(p: ProductContent): string {
     `What to Look for in a ${p.capacity} ${p.productType}`,
     `A Practical Buying Guide for the ${p.name}`,
   ]
-  return pick(titles, p.name, 6)
+  return pickLocale(locale, 'product-buying-title', titles, p.name, 6)
 }
 
-export function getBuyingAdviceContent(p: ProductContent): string[] {
+export function getBuyingAdviceContent(p: ProductContent, locale: Locale = 'en'): string[] {
   const items: string[] = []
 
   // Slot 0 - Daily ice requirement
@@ -242,7 +235,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Daily output planning: Evaluate your facility's ice consumption patterns against the ${p.capacity} ${p.unit} per day capacity of this ${p.productType.toLowerCase()} machine, designed for steady production requirements.`,
     `Matching capacity to demand: The ${p.name} offers ${p.capacity} ${p.unit} of daily production capacity. For ${p.industry.slice(0, 2).join(" and ").toLowerCase()} operations, this provides a comfortable buffer for peak periods.`,
   ]
-  items.push(pick(slot0, p.name, 7))
+  items.push(pickLocale(locale, 'product-buying-slot0', slot0, p.name, 7))
 
   // Slot 1 - Installation requirements
   const slot1 = [
@@ -253,7 +246,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Facility readiness: ${p.dimensions ? `The ${p.name} requires ${p.dimensions} of floor area. ` : ""}${p.cooling !== "-" && p.cooling.toLowerCase().includes("water") ? "Factor in water line installation and drainage for the cooling system." : "Allow adequate clearance for air circulation around the unit."}`,
     `Pre-installation checklist: ${p.dimensions ? `Ensure your facility has ${p.dimensions} of available space. ` : ""}Verify power supply compatibility and plan for ${p.cooling !== "-" && p.cooling.toLowerCase().includes("water") ? "water supply connections" : "proper ventilation clearance"}.`,
   ]
-  items.push(pick(slot1, p.name, 8))
+  items.push(pickLocale(locale, 'product-buying-slot1', slot1, p.name, 8))
 
   // Slot 2 - Operating environment
   const slot2 = [
@@ -264,7 +257,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Workspace integration: The ${p.name} integrates into ${p.industry.slice(0, 2).join(" and ").toLowerCase()} facilities, providing reliable service in standard commercial and industrial environments.`,
     `Operating conditions: Designed for ${p.industry.slice(0, 2).join(" and ").toLowerCase()} applications, this machine maintains consistent performance under normal operating conditions with efficient ice production.`,
   ]
-  items.push(pick(slot2, p.name, 9))
+  items.push(pickLocale(locale, 'product-buying-slot2', slot2, p.name, 9))
 
   // Slot 3 - Total cost of ownership
   const slot3 = [
@@ -275,7 +268,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Operating economics: The overall efficiency and ${p.cooling !== "-" ? p.cooling.toLowerCase() + " system" : "refrigeration system"} maintenance requirements give a comprehensive picture of this machine's long-term operating costs.`,
     `ROI considerations: When assessing the ${p.name}'s return on investment, factor in periodic ${p.cooling !== "-" ? p.cooling.toLowerCase() + " system" : "refrigeration system"} servicing and overall energy efficiency.`,
   ]
-  items.push(pick(slot3, p.name, 10))
+  items.push(pickLocale(locale, 'product-buying-slot3', slot3, p.name, 10))
 
   // Slot 4 - Water quality and treatment (new)
   const slot4 = [
@@ -285,7 +278,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Water supply factors: Water hardness and purity affect ice production efficiency. Pre-filtration is recommended to minimize cleaning frequency and maintain peak performance.`,
     `Water management: Regular water quality monitoring and periodic descaling help maintain heat transfer efficiency and extend equipment life, reducing total operating costs.`,
   ]
-  items.push(pick(slot4, p.name, 11))
+  items.push(pickLocale(locale, 'product-buying-slot4', slot4, p.name, 11))
 
   // Slot 5 - Installation location and layout (new)
   const slot5 = [
@@ -295,7 +288,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Operational footprint: ${p.dimensions ? `The ${p.name} occupies ${p.dimensions}` : `The ${p.name} has a compact design`} and should be placed in a well-ventilated area with easy access for daily operation and periodic maintenance.`,
     `Positioning considerations: Choose a location that provides adequate support${p.weight ? ` for the ${p.weight} kg unit weight` : ""} and access for routine maintenance. The ${p.cooling !== "-" ? p.cooling.toLowerCase() + " system's" : "system's"} requirements should guide final placement.`,
   ]
-  items.push(pick(slot5, p.name, 12))
+  items.push(pickLocale(locale, 'product-buying-slot5', slot5, p.name, 12))
 
   // Slot 6 - After-sales support (new)
   const slot6 = [
@@ -305,7 +298,7 @@ export function getBuyingAdviceContent(p: ProductContent): string[] {
     `Maintenance planning: Develop a preventive maintenance schedule aligned with the manufacturer's recommendations. Regular servicing will ensure optimal performance and longevity.`,
     `Service network: Confirm that your supplier offers technical support and spare parts. The availability of certified technicians in your region is an important factor in your purchasing decision.`,
   ]
-  items.push(pick(slot6, p.name, 13))
+  items.push(pickLocale(locale, 'product-buying-slot6', slot6, p.name, 13))
 
   return items
 }
@@ -316,7 +309,7 @@ export interface FAQ {
   answer: string
 }
 
-export function getFAQs(p: ProductContent): FAQ[] {
+export function getFAQs(p: ProductContent, locale: Locale = 'en'): FAQ[] {
   const faqs: FAQ[] = []
 
   // FAQ 1 - Production capacity
@@ -326,7 +319,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `How many ${p.unit} of ice can the ${p.name} make in 24 hours?`,
   ]
   faqs.push({
-    question: pick(q1, p.name, 20),
+    question: pickLocale(locale, 'product-faq-q0', q1, p.name, 20),
     answer: `The ${p.name} produces ${p.capacity} ${p.unit} of ${p.productType.toLowerCase()} per 24-hour period under standard operating conditions.`,
   })
 
@@ -337,7 +330,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
       `What are the power requirements for the ${p.name}?`,
     ]
     faqs.push({
-      question: pick(q2, p.name, 21),
+      question: pickLocale(locale, 'product-faq-q1', q2, p.name, 21),
       answer: `This ${p.productType.toLowerCase()} machine has a rated power consumption of ${p.power} kW. Under typical continuous operation, daily electricity usage is approximately ${Math.round(Number(p.power) * 24)} kWh. Actual consumption may vary depending on operating conditions.`,
     })
   }
@@ -349,7 +342,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
       `What compressor does the ${p.capacity} ${p.productType.toLowerCase()} use?`,
     ]
     faqs.push({
-      question: pick(q3, p.name, 22),
+      question: pickLocale(locale, 'product-faq-q2', q3, p.name, 22),
       answer: `The ${p.name} is equipped with a ${p.compressorBrand} compressor, selected for its reliability and efficiency in ${p.productType.toLowerCase()} production.`,
     })
   }
@@ -361,7 +354,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
       `Which refrigerant does the ${p.capacity} ${p.productType.toLowerCase()} require?`,
     ]
     faqs.push({
-      question: pick(q4, p.name, 23),
+      question: pickLocale(locale, 'product-faq-q3', q4, p.name, 23),
       answer: `This machine uses ${p.refrigerant} refrigerant, which provides efficient heat transfer and is widely available for service and maintenance worldwide.`,
     })
   }
@@ -373,7 +366,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
       `What type of cooling system does the ${p.name} use?`,
     ]
     faqs.push({
-      question: pick(q5, p.name, 24),
+      question: pickLocale(locale, 'product-faq-q4', q5, p.name, 24),
       answer: `This model features a ${p.cooling.toLowerCase()} system. ${p.cooling.toLowerCase().includes("water") ? "Water-cooled systems provide stable performance in high-temperature environments." : "Air-cooled systems are simpler to install and maintain, with no need for a separate water supply."}`,
     })
   }
@@ -385,7 +378,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `What types of businesses use the ${p.capacity} ${p.productType.toLowerCase()}?`,
   ]
   faqs.push({
-    question: pick(q6, p.name, 25),
+    question: pickLocale(locale, 'product-faq-q5', q6, p.name, 25),
     answer: `This ${p.productType.toLowerCase()} is designed for use in ${p.industry.join(", ")}. Its ${p.capacity} ${p.unit} daily capacity makes it particularly well-suited for these applications.`,
   })
 
@@ -396,7 +389,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
       `What is the physical size of this ${p.productType.toLowerCase()}?`,
     ]
     faqs.push({
-      question: pick(q7, p.name, 26),
+      question: pickLocale(locale, 'product-faq-q6', q7, p.name, 26),
       answer: `The dimensions are ${p.dimensions}${p.weight ? ` and the net weight is ${p.weight} kg` : ""}. Please verify clearances for installation and maintenance access before ordering.`,
     })
   }
@@ -410,7 +403,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `How consistent is the ice quality from the ${p.name}?`,
   ]
   faqs.push({
-    question: pick(q8, p.name, 32),
+    question: pickLocale(locale, 'product-faq-q7', q8, p.name, 32),
     answer: `The ${p.name} produces ${p.productType.toLowerCase()} ice that is suitable for a wide range of commercial applications. The ice is dry, non-clumping, and provides rapid cooling without damaging the products it contacts.`,
   })
 
@@ -421,7 +414,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `What routine maintenance is needed for this ${p.productType.toLowerCase()} machine?`,
   ]
   faqs.push({
-    question: pick(q9, p.name, 33),
+    question: pickLocale(locale, 'product-faq-q8', q9, p.name, 33),
     answer: `Routine maintenance for the ${p.name} includes periodic inspection of the compressor, cleaning of the ${p.cooling !== "-" ? p.cooling.toLowerCase() + " condenser" : "condenser"}, and monitoring for scale buildup. A preventive maintenance schedule every 3-6 months is recommended.`,
   })
 
@@ -432,7 +425,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `What is the service life of the ${p.name} with proper maintenance?`,
   ]
   faqs.push({
-    question: pick(q10, p.name, 34),
+    question: pickLocale(locale, 'product-faq-q9', q10, p.name, 34),
     answer: `With proper maintenance, this ${p.productType.toLowerCase()} machine has an expected service life of 10-15 years. Key factors affecting longevity include regular maintenance, water quality management, and adherence to operating guidelines.`,
   })
 
@@ -443,7 +436,7 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `What ice storage options are recommended for this machine?`,
   ]
   faqs.push({
-    question: pick(q11, p.name, 35),
+    question: pickLocale(locale, 'product-faq-q10', q11, p.name, 35),
     answer: `The ${p.name} produces ice continuously and requires a separate ice storage bin or conveying system for collection. We recommend insulated storage bins sized to hold a significant portion of the daily production capacity. Proper drainage and cleaning access should be considered in the storage design.`,
   })
 
@@ -454,14 +447,14 @@ export function getFAQs(p: ProductContent): FAQ[] {
     `How easy is it to find spare parts for the ${p.name}?`,
   ]
   faqs.push({
-    question: pick(q12, p.name, 36),
+    question: pickLocale(locale, 'product-faq-q11', q12, p.name, 36),
     answer: `Spare parts for the ${p.name} are available through our global distribution network. Commonly requested components include evaporator parts, filters, and consumable items. Most orders are fulfilled within 5-10 business days.`,
   })
 
   return faqs
 }
 
-export function getFAQPageJsonLd(p: ProductContent): object {
+export function getFAQPageJsonLd(p: ProductContent, locale: Locale = 'en'): object {
   const faqs = getFAQs(p)
   return {
     "@context": "https://schema.org",
@@ -478,7 +471,7 @@ export function getFAQPageJsonLd(p: ProductContent): object {
 }
 
 // ---- Use Scenarios ----
-export function getUseScenarios(p: ProductContent): string[] {
+export function getUseScenarios(p: ProductContent, locale: Locale = 'en'): string[] {
   return p.industry.map((ind, idx) => {
     const map: Record<string, string[]> = {
       "Seafood Processing": [
@@ -544,7 +537,7 @@ export function getUseScenarios(p: ProductContent): string[] {
     }
     const variants = map[ind]
     return variants
-      ? pick(variants, p.name, idx + 40)
+      ? pickLocale(locale, 'product-use-scenarios', variants, p.name, idx + 40)
       : `In ${ind.toLowerCase()} applications, this ${p.capacity} ${p.productType.toLowerCase()} provides reliable ice production for daily operational needs.`
   })
 }

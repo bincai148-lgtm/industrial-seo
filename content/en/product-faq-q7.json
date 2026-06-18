@@ -1,0 +1,5 @@
+[
+  "What is the quality of ice produced by the ${p.name}?",
+  "Is the ice from the ${p.name} suitable for direct contact with food?",
+  "How consistent is the ice quality from the ${p.name}?"
+]
