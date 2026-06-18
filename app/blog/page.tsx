@@ -1,13 +1,8 @@
-import type { Metadata } from "next"
+"use client"
+
+import { useState } from "react"
 import Breadcrumb from "@/components/Breadcrumb"
 import blogPosts from "@/data/blog.json"
-
-export const revalidate = 86400
-
-export const metadata: Metadata = {
-  title: "Icesnow Ice Machine Blog & Buying Guides | Industrial Ice Makers",
-  description: "Expert guides on industrial ice machines, flake ice, tube ice, block ice makers. Learn about ice production, maintenance, applications, and buying tips from Icesnow.",
-}
 
 const categories = ["All", "Buying Guide", "Industry Insight", "Technical", "Application Guide"]
 
@@ -26,6 +21,12 @@ function excerpt(html: string, maxLen = 160): string {
 }
 
 export default function BlogPage() {
+  const [activeCategory, setActiveCategory] = useState("")
+
+  const filtered = activeCategory
+    ? blogPosts.filter((post) => post.category === activeCategory)
+    : blogPosts
+
   return (
     <main className="max-w-6xl mx-auto px-4 py-8">
       <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Blog" }]} />
@@ -36,36 +37,30 @@ export default function BlogPage() {
       </p>
 
       <div className="flex flex-wrap gap-2 mb-8" role="group" aria-label="Category filter">
-        {categories.map((cat) => (
-          <button
-            key={cat}
-            data-category={cat === "All" ? "" : cat}
-            className="category-filter-btn px-4 py-1.5 rounded-full text-sm border border-gray-300 hover:bg-blue-50 hover:border-blue-300 transition-colors data-[active=true]:bg-blue-600 data-[active=true]:text-white data-[active=true]:border-blue-600"
-            data-active={cat === "All" ? "true" : "false"}
-            onClick={(e) => {
-              const buttons = document.querySelectorAll(".category-filter-btn")
-              buttons.forEach((b) => b.setAttribute("data-active", "false"))
-              e.currentTarget.setAttribute("data-active", "true")
-
-              const selected = e.currentTarget.getAttribute("data-category") || ""
-              document.querySelectorAll<HTMLElement>(".blog-card").forEach((card) => {
-                card.style.display =
-                  !selected || card.getAttribute("data-category") === selected ? "" : "none"
-              })
-            }}
-          >
-            {cat}
-          </button>
-        ))}
+        {categories.map((cat) => {
+          const isActive = cat === "All" ? activeCategory === "" : activeCategory === cat
+          return (
+            <button
+              key={cat}
+              onClick={() => setActiveCategory(cat === "All" ? "" : cat)}
+              className={`px-4 py-1.5 rounded-full text-sm border transition-colors cursor-pointer ${
+                isActive
+                  ? "bg-blue-600 text-white border-blue-600"
+                  : "border-gray-300 hover:bg-blue-50 hover:border-blue-300"
+              }`}
+            >
+              {cat}
+            </button>
+          )
+        })}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {blogPosts.map((post) => (
+        {filtered.map((post) => (
           <a
             key={post.slug}
             href={`/blog/${post.slug}`}
-            className="blog-card group border rounded-lg p-6 hover:shadow-md transition-shadow"
-            data-category={post.category}
+            className="group border rounded-lg p-6 hover:shadow-md transition-shadow"
           >
             <span className="inline-block text-xs font-medium text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full mb-3">
               {post.category}
