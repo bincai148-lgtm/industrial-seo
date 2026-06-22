@@ -1,8 +1,9 @@
 import { getTranslations } from 'next-intl/server'
-import Link from 'next/link'
+import { Link } from '@/lib/i18n/navigation'
 import { getAllMachines, getAllIndustries, getMachineCategoryPath } from '@/lib/machines'
 import { SITE_URL } from '@/lib/constants'
 import { locales, localeHreflang, type Locale } from '@/lib/i18n/locales'
+import { getTranslatedIndustry } from '@/lib/translate'
 
 type Props = {
   params: Promise<{ locale: string }>
@@ -148,7 +149,7 @@ export default async function HomePage({ params }: Props) {
               href={`/industries/${industry.slug}`}
               className="border rounded-xl p-4 text-center hover:shadow-md transition-shadow bg-white"
             >
-              <h3 className="font-semibold text-sm">{industry.name}</h3>
+              <h3 className="font-semibold text-sm">{getTranslatedIndustry(locale as Locale, industry.name)}</h3>
             </Link>
           ))}
         </div>

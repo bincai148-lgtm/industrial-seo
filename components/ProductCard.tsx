@@ -1,4 +1,4 @@
-import Link from "next/link"
+import { Link } from '@/lib/i18n/navigation'
 import type { ProductSummary } from "@/lib/all-products"
 import type { Locale } from "@/lib/i18n/locales"
 import { getTranslatedMachineName, getTranslatedMachineDescription, getTranslatedIndustry } from "@/lib/translate"

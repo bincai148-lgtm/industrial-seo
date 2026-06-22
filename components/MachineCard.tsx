@@ -1,4 +1,4 @@
-import Link from "next/link"
+import { Link } from '@/lib/i18n/navigation'
 import { Machine } from "@/lib/types"
 import { getMachineCategoryPath } from "@/lib/machines"
 import type { Locale } from "@/lib/i18n/locales"

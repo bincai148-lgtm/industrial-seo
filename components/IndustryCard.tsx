@@ -1,4 +1,4 @@
-import Link from "next/link"
+import { Link } from '@/lib/i18n/navigation'
 import { Industry } from "@/lib/types"
 import type { Locale } from "@/lib/i18n/locales"
 import { getTranslatedIndustry } from "@/lib/translate"
