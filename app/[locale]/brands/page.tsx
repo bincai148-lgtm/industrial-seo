@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { getAllBrands, getMachinesByBrand } from "@/lib/machines"
 import { SITE_URL } from "@/lib/constants"
@@ -35,12 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BrandsPage({ params }: Props) {
   const { locale } = await params
   const brands = getAllBrands()
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Brands" },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('brands') },
       ]} />
 
       <h1 className="text-4xl font-bold mb-2">Industrial Ice Machine Brands</h1>

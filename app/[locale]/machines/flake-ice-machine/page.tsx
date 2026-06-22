@@ -1,9 +1,11 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { getAllMachines } from "@/lib/machines"
 import { SITE_URL } from "@/lib/constants"
 import MachineCard from "@/components/MachineCard"
 import Breadcrumb from "@/components/Breadcrumb"
+import { getCategoryBySlug } from "@/lib/categories"
 
 export const revalidate = 86400
 
@@ -17,6 +19,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
   const { locales, localeHreflang } = await import('@/lib/i18n/locales')
+  const cat = getCategoryBySlug('flake-ice-machine')
 
   const languages: Record<string, string> = {}
   for (const loc of locales) {
@@ -24,8 +27,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: "Icesnow Flake Ice Machines | Fresh Water | 0.3-50 Ton",
-    description: "Icesnow fresh water flake ice machines from 0.3 to 50 tons daily capacity. Reliable, energy-efficient, built for food processing, cold chain, and industrial applications.",
+    title: cat?.seoTitle || "Icesnow Flake Ice Machines | Fresh Water | 0.3-50 Ton",
+    description: cat?.seoDescription || "Icesnow fresh water flake ice machines from 0.3 to 50 tons daily capacity. Reliable, energy-efficient, built for food processing, cold chain, and industrial applications.",
     alternates: {
       canonical: `${SITE_URL}/${locale}/machines/flake-ice-machine`,
       languages,
@@ -36,23 +39,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FlakeIceMachineListing({ params }: Props) {
   const { locale } = await params
   const machines = getAllMachines().filter(m => !m.name.toLowerCase().includes("seawater"))
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
+  const catT = await getTranslations({ locale, namespace: 'category' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Machines", href: `/${locale}/machines` },
-        { label: "Flake Ice Machine" },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('machines'), href: `/${locale}/machines` },
+        { label: catT('flake-ice-machine') },
       ]} />
 
-      <h1 className="text-4xl font-bold mb-2">Icesnow Flake Ice Machines</h1>
+      <h1 className="text-4xl font-bold mb-2">{catT('flake-ice-machine')}</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
         {machines.length} fresh water flake ice machines from 0.3 to 50 tons. Energy-efficient, food-grade ice production for seafood, food processing, cold chain logistics, and industrial cooling.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {machines.map(machine => (
-          <MachineCard key={machine.slug} machine={machine} />
+          <MachineCard key={machine.slug} machine={machine} locale={locale as any} />
         ))}
       </div>
 

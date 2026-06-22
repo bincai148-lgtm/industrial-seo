@@ -1,6 +1,8 @@
 import Link from "next/link"
 import { getIndustrySlugByName } from "@/lib/machines"
 import type { ProductContent } from "@/lib/product-content"
+import type { Locale } from "@/lib/i18n/locales"
+import { getTranslatedIndustry } from "@/lib/translate"
 import {
   getWhyChooseTitle,
   getWhyChooseContent,
@@ -17,10 +19,14 @@ import MachineFAQ from "@/components/MachineFAQ"
 export default function ProductDetailContent({
   product,
   categorySlug,
+  locale = 'en',
 }: {
   product: ProductContent
   categorySlug: string
+  locale?: string
 }) {
+  const loc = locale as Locale
+
   return (
     <>
       {/* Applications & Industries */}
@@ -40,7 +46,7 @@ export default function ProductDetailContent({
                   href={`/industries/${indSlug}`}
                   className="inline-block border border-blue-200 text-blue-700 px-4 py-2 rounded-lg hover:bg-blue-50 transition-colors"
                 >
-                  {ind} →
+                  {getTranslatedIndustry(loc, ind)} →
                 </Link>
               )
             })}

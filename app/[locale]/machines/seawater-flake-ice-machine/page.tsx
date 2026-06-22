@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { getAllMachines } from "@/lib/machines"
 import { SITE_URL } from "@/lib/constants"
@@ -36,23 +37,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function SeawaterFlakeIceMachineListing({ params }: Props) {
   const { locale } = await params
   const machines = getAllMachines().filter(m => m.name.toLowerCase().includes("seawater"))
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
+  const catT = await getTranslations({ locale, namespace: 'category' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Machines", href: `/${locale}/machines` },
-        { label: "Seawater Flake Ice Machine" },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('machines'), href: `/${locale}/machines` },
+        { label: catT('seawater-flake-ice-machine') },
       ]} />
 
-      <h1 className="text-4xl font-bold mb-2">Icesnow Seawater Flake Ice Machines</h1>
+      <h1 className="text-4xl font-bold mb-2">{catT('seawater-flake-ice-machine')}</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
         {machines.length} seawater flake ice machines from 1 to 50 tons. Built with titanium evaporators and anti-corrosion materials for direct seawater ice production on fishing vessels, fishery ports, and coastal processing facilities.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {machines.map(machine => (
-          <MachineCard key={machine.slug} machine={machine} />
+          <MachineCard key={machine.slug} machine={machine} locale={locale as any} />
         ))}
       </div>
 

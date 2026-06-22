@@ -1,8 +1,10 @@
 import Link from "next/link"
 import { Machine } from "@/lib/types"
+import type { Locale } from "@/lib/i18n/locales"
+import { getTranslatedIndustry } from "@/lib/translate"
 import { getMachineCategoryPath } from "@/lib/machines"
 
-export default function RelatedMachines({ machines, current }: { machines: Machine[], current: string }) {
+export default function RelatedMachines({ machines, current, locale = 'en' as Locale }: { machines: Machine[], current: string; locale?: Locale }) {
   const related = machines.filter(m => m.slug !== current).slice(0, 4)
   if (related.length === 0) return null
 
@@ -23,7 +25,7 @@ export default function RelatedMachines({ machines, current }: { machines: Machi
             <div className="mt-2 flex flex-wrap gap-1">
               {m.industry.slice(0, 2).map(ind => (
                 <span key={ind} className="text-xs bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">
-                  {ind}
+                  {getTranslatedIndustry(locale, ind)}
                 </span>
               ))}
             </div>

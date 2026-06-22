@@ -168,7 +168,7 @@ export default async function CubeIceMachinePage({ params }: Props) {
           weight: machine.weight,
           categoryName: "Cube Ice Machine",
         }
-        return <ProductDetailContent product={productContent} categorySlug="cube-ice-machine" />
+        return <ProductDetailContent product={productContent} categorySlug="cube-ice-machine" locale={locale} />
       })()}
 
       {related.length > 0 && (

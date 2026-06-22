@@ -1,21 +1,26 @@
 import Link from "next/link"
 import type { ProductSummary } from "@/lib/all-products"
+import type { Locale } from "@/lib/i18n/locales"
+import { getTranslatedMachineName, getTranslatedMachineDescription, getTranslatedIndustry } from "@/lib/translate"
 
-export default function ProductCard({ product }: { product: ProductSummary }) {
+export default function ProductCard({ product, locale = 'en' as Locale }: { product: ProductSummary; locale?: Locale }) {
+  const displayName = getTranslatedMachineName(locale, product.slug, product.name)
+  const displayDesc = getTranslatedMachineDescription(locale, product.slug, product.description)
+
   return (
     <Link
       href={`/machines/${product.categorySlug}/${product.slug}`}
       className="block border rounded-xl p-6 hover:shadow-lg transition-shadow bg-white"
     >
       <div className="flex items-start justify-between mb-3">
-        <h2 className="text-lg font-semibold">{product.name}</h2>
+        <h2 className="text-lg font-semibold">{displayName}</h2>
         <span className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full font-medium whitespace-nowrap">
           {product.type}
         </span>
       </div>
 
       <p className="text-sm text-gray-600 mb-4 line-clamp-2">
-        {product.description}
+        {displayDesc}
       </p>
 
       <div className="grid grid-cols-2 gap-2 text-sm">
@@ -43,7 +48,7 @@ export default function ProductCard({ product }: { product: ProductSummary }) {
             key={ind}
             className="text-xs bg-gray-100 text-gray-700 px-2 py-0.5 rounded-full"
           >
-            {ind}
+            {getTranslatedIndustry(locale, ind)}
           </span>
         ))}
       </div>

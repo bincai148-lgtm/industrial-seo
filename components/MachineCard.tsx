@@ -1,22 +1,27 @@
 import Link from "next/link"
 import { Machine } from "@/lib/types"
 import { getMachineCategoryPath } from "@/lib/machines"
+import type { Locale } from "@/lib/i18n/locales"
+import { getTranslatedMachineName, getTranslatedMachineDescription, getTranslatedIndustry } from "@/lib/translate"
 
-export default function MachineCard({ machine }: { machine: Machine }) {
+export default function MachineCard({ machine, locale = 'en' as Locale }: { machine: Machine; locale?: Locale }) {
+  const displayName = getTranslatedMachineName(locale, machine.slug, machine.name)
+  const displayDesc = getTranslatedMachineDescription(locale, machine.slug, machine.description)
+
   return (
     <Link
       href={getMachineCategoryPath(machine)}
       className="block border rounded-xl p-6 hover:shadow-lg transition-shadow bg-white"
     >
       <div className="flex items-start justify-between mb-3">
-        <h2 className="text-lg font-semibold">{machine.name}</h2>
+        <h2 className="text-lg font-semibold">{displayName}</h2>
         <span className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full font-medium whitespace-nowrap">
           {machine.type}
         </span>
       </div>
 
       <p className="text-sm text-gray-600 mb-4 line-clamp-2">
-        {machine.description}
+        {displayDesc}
       </p>
 
       <div className="grid grid-cols-2 gap-2 text-sm">
@@ -44,7 +49,7 @@ export default function MachineCard({ machine }: { machine: Machine }) {
             key={ind}
             className="text-xs bg-gray-100 text-gray-700 px-2 py-0.5 rounded-full"
           >
-            {ind}
+            {getTranslatedIndustry(locale, ind)}
           </span>
         ))}
       </div>

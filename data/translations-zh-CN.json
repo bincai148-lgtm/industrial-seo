@@ -1,0 +1,299 @@
+{
+  "machines": {
+    "icesnow-0.3-ton-flake-ice-machine": {
+      "name": "0.3吨 Icesnow 片冰机",
+      "description": "超紧凑型片冰机，专为小型海鲜零售店和超市设计。生产干燥低温片冰，制冷迅速，功耗低。"
+    },
+    "icesnow-0.5-ton-flake-ice-machine": {
+      "name": "0.5吨 Icesnow 片冰机",
+      "description": "小型商用片冰机，适用于海鲜市场和餐饮企业。占地小，日产冰量稳定可靠。"
+    },
+    "icesnow-1-ton-flake-ice-machine": {
+      "name": "1吨 Icesnow 片冰机",
+      "description": "入门级工业片冰机，适用于小型渔业和食品加工企业。日产1吨冰，满足生鲜保鲜需求。"
+    },
+    "icesnow-1.5-ton-flake-ice-machine": {
+      "name": "1.5吨 Icesnow 片冰机",
+      "description": "中型片冰机，适用于冷链物流和水产品加工。高效风冷设计，适合中等环境温度。"
+    },
+    "icesnow-2-ton-flake-ice-machine": {
+      "name": "2吨 Icesnow 片冰机",
+      "description": "中型片冰机，适用于渔业和海鲜出口企业。性能可靠，满足日常保鲜和运输冷却需求。"
+    },
+    "icesnow-2.5-ton-flake-ice-machine": {
+      "name": "2.5吨 Icesnow 片冰机",
+      "description": "可靠的中端片冰机，适用于冷库和食品保鲜。结构坚固，适合日常商业使用。"
+    },
+    "icesnow-3-ton-flake-ice-machine": {
+      "name": "3吨 Icesnow 片冰机",
+      "description": "热门中容量片冰机，适用于渔港和小型制冰厂。广泛应用于海鲜加工中心，提供稳定日供冰量。"
+    },
+    "icesnow-5-ton-flake-ice-machine": {
+      "name": "5吨 Icesnow 片冰机",
+      "description": "工业级片冰机，适用于海产品加工厂和水产养殖场。水冷系统确保在高温环境下稳定运行。"
+    },
+    "icesnow-8-ton-flake-ice-machine": {
+      "name": "8吨 Icesnow 片冰机",
+      "description": "大型片冰机，适用于渔业冷链物流和工业加工。大容量水冷系统，专为24/7连续运行设计。"
+    },
+    "icesnow-10-ton-flake-ice-machine": {
+      "name": "10吨 Icesnow 片冰机",
+      "description": "高产量片冰机，专为制冰厂和食品加工厂设计。水冷系统，日产10吨冰，稳定可靠。"
+    },
+    "icesnow-12-ton-flake-ice-machine": {
+      "name": "12吨 Icesnow 片冰机",
+      "description": "大型工业片冰机，适用于海产品出口和渔港作业。316不锈钢蒸发器，耐腐蚀性能卓越。"
+    },
+    "icesnow-15-ton-flake-ice-machine": {
+      "name": "15吨 Icesnow 片冰机",
+      "description": "大容量工业片冰机，适用于大型制冰厂和冷库基地。专为高要求的大规模制冰环境设计。"
+    },
+    "icesnow-20-ton-flake-ice-machine": {
+      "name": "20吨 Icesnow 片冰机",
+      "description": "大规模工业片冰系统，适用于工业冷却和渔业应用。双回路配置确保生产连续性。"
+    },
+    "icesnow-25-ton-flake-ice-machine": {
+      "name": "25吨 Icesnow 片冰机",
+      "description": "超大规模片冰设备，适用于大型水产加工厂和制冰厂。工业级系统，生产效率最大化。"
+    },
+    "icesnow-30-ton-flake-ice-machine": {
+      "name": "30吨 Icesnow 片冰机",
+      "description": "超高容量片冰生产系统，适用于工业制冰和冷链项目。专为最苛刻的大型应用场景设计。"
+    },
+    "icesnow-35-ton-flake-ice-machine": {
+      "name": "35吨 Icesnow 片冰机",
+      "description": "大型工业片冰设备，适用于大型渔港和食品工厂。高压系统为超大规模制冰提供高效运行。"
+    },
+    "icesnow-40-ton-flake-ice-machine": {
+      "name": "40吨 Icesnow 片冰机",
+      "description": "超大型工业片冰系统，适用于工业冷却和超市连锁供应。双螺杆技术提供无与伦比的生产能力。"
+    },
+    "icesnow-50-ton-flake-ice-machine": {
+      "name": "50吨 Icesnow 片冰机",
+      "description": "旗舰级大型工业片冰设备，适用于超大型制冰厂和水产行业。Icesnow顶级型号，日产50吨片冰。"
+    },
+    "icesnow-1-ton-seawater-flake-ice-machine": {
+      "name": "1吨 Icesnow 海水片冰机",
+      "description": "紧凑型海水片冰机，专为船上渔业和小型海鲜市场设计。钛合金蒸发器耐海水腐蚀。"
+    },
+    "icesnow-1.5-ton-seawater-flake-ice-machine": {
+      "name": "1.5吨 Icesnow 海水片冰机",
+      "description": "中型海水片冰机，适用于渔船和餐饮企业。直接利用海水生产干燥低温片冰，用于船上保鲜。"
+    },
+    "icesnow-2-ton-seawater-flake-ice-machine": {
+      "name": "2吨 Icesnow 海水片冰机",
+      "description": "可靠的海水片冰机，适用于渔港和食品加工设施。水冷钛合金蒸发器系统，在海洋环境中提供稳定的冰质。"
+    },
+    "icesnow-3-ton-seawater-flake-ice-machine": {
+      "name": "3吨 Icesnow 海水片冰机",
+      "description": "中容量海水片冰机，专为冷链物流和水产品冷却设计。利用海水生产优质片冰，用于海鲜保鲜运输。"
+    },
+    "icesnow-5-ton-seawater-flake-ice-machine": {
+      "name": "5吨 Icesnow 海水片冰机",
+      "description": "工业级海水片冰机，适用于船队和海鲜出口业务。专为恶劣海洋环境中的24/7连续制冰设计。"
+    },
+    "icesnow-10-ton-seawater-flake-ice-machine": {
+      "name": "10吨 Icesnow 海水片冰机",
+      "description": "大容量海水片冰系统，适用于冷库和食品保鲜。日产10吨船用级片冰，满足大规模海鲜保鲜需求。"
+    },
+    "icesnow-12-ton-seawater-flake-ice-machine": {
+      "name": "12吨 Icesnow 海水片冰机",
+      "description": "大型海水片冰机，专为渔港和制冰厂设计。双品牌压缩机选项，适应不同运行条件。"
+    },
+    "icesnow-15-ton-seawater-flake-ice-machine": {
+      "name": "15吨 Icesnow 海水片冰机",
+      "description": "大容量工业海水片冰系统，适用于海产品加工厂和水产养殖场。水冷运行，适应恶劣海洋环境。"
+    },
+    "icesnow-20-ton-seawater-flake-ice-machine": {
+      "name": "20吨 Icesnow 海水片冰机",
+      "description": "大规模工业海水片冰系统，适用于渔业冷链物流。双回路配置为关键作业提供生产冗余。"
+    },
+    "icesnow-25-ton-seawater-flake-ice-machine": {
+      "name": "25吨 Icesnow 海水片冰机",
+      "description": "超大规模海水片冰设备，适用于工业制冰厂和大型食品加工设施。日产25吨船用片冰。"
+    },
+    "icesnow-30-ton-seawater-flake-ice-machine": {
+      "name": "30吨 Icesnow 海水片冰机",
+      "description": "超高容量海水片冰生产系统，适用于海产品出口中心和大型渔港。专为最苛刻的大型海洋应用设计。"
+    },
+    "icesnow-35-ton-seawater-flake-ice-machine": {
+      "name": "35吨 Icesnow 海水片冰机",
+      "description": "大型工业海水片冰设备，适用于大型制冰厂和冷库基地。高效系统专为沿海环境的连续制冰设计。"
+    },
+    "icesnow-40-ton-seawater-flake-ice-machine": {
+      "name": "40吨 Icesnow 海水片冰机",
+      "description": "超大型工业海水片冰系统，适用于工业冷却和大型渔业作业。双螺杆技术为海洋应用提供卓越产能。"
+    },
+    "icesnow-50-ton-seawater-flake-ice-machine": {
+      "name": "50吨 Icesnow 海水片冰机",
+      "description": "旗舰级超大规模海水片冰设备，适用于超大型水产加工设施和工业制冰厂。大规模海上制冰的终极解决方案。"
+    }
+  },
+  "industries": {
+    "Seafood Processing": "海鲜加工",
+    "Fishery & Fishing": "渔业与捕捞",
+    "Food Processing": "食品加工",
+    "Supermarket & Retail": "超市与零售",
+    "Cold Chain Logistics": "冷链物流",
+    "Chemical & Industrial": "化工与工业",
+    "Catering": "餐饮服务",
+    "Hotel & Hospitality": "酒店与餐饮",
+    "Beverage Industry": "饮料行业",
+    "Concrete Cooling": "混凝土冷却"
+  },
+  "features": {
+    "Compact stainless steel design for countertop use": "紧凑型不锈钢设计，适合台面使用",
+    "Low power consumption 1.6kW for economical operation": "1.6kW低功耗，运行经济节能",
+    "Automatic ice harvesting with stainless steel cutter": "不锈钢切刀自动脱冰",
+    "Built-in 30kg ice storage bin": "内置30kg储冰箱",
+    "Simple one-button operation with indicator lights": "一键式操作，指示灯显示运行状态",
+    "Compact floor-standing design with small footprint": "紧凑落地式设计，占地面积小",
+    "Energy-efficient Danfoss MLZ compressor": "高效节能 Danfoss MLZ 压缩机",
+    "Stainless steel 304 ice-making evaporator": "304不锈钢制冰蒸发器",
+    "Automatic water makeup and drain system": "自动补水与排水系统",
+    "Low maintenance design with accessible components": "低维护设计，部件易于检修",
+    "Stainless steel 304 evaporator for food-grade ice": "304不锈钢蒸发器，生产食品级冰",
+    "Microcomputer controller with automatic operation": "微电脑控制器，全自动运行",
+    "R404A refrigerant with eco-friendly design": "R404A环保制冷剂",
+    "Automatic ice level sensor for storage bin": "储冰箱自动冰位感应",
+    "Compact design with integrated control panel": "紧凑设计，集成控制面板",
+    "High-efficiency air-cooled condenser for moderate climates": "高效风冷冷凝器，适合温和气候",
+    "Danfoss MLZ compressor with overload protection": "Danfoss MLZ压缩机，带过载保护",
+    "Automated ice production with full-cycle control": "全流程自动化制冰控制",
+    "Marine-grade stainless steel water tank": "船用级不锈钢水箱",
+    "CE-certified electrical components": "CE认证电气元件",
+    "Direct-drive ice cutter for consistent flake size": "直驱式切冰器，片冰尺寸均匀",
+    "Digital temperature display with monitoring": "数字温度显示与监控",
+    "Air-cooled condenser with copper tubes and aluminum fins": "铜管铝箔风冷冷凝器",
+    "Automatic low water and high pressure protection": "自动低水位和高压保护",
+    "Stainless steel frame for corrosion resistance": "不锈钢框架，耐腐蚀",
+    "High-output ice production for cold storage applications": "高产量制冰，适合冷库应用",
+    "Energy-efficient operation with sleep mode function": "节能运行，带休眠模式",
+    "Automatic ice level control for bin management": "自动冰位控制，管理储冰量",
+    "Hot gas defrost for reliable ice harvesting": "热气除霜，脱冰可靠",
+    "Durable cabinetry with corrosion-resistant coating": "耐用柜体，防腐蚀涂层",
+    "Medium capacity ideal for fishery port operations": "中容量设计，适合渔港作业",
+    "Bitzer 4HE compressor with CFC-free refrigerant": "Bitzer 4HE压缩机，无CFC制冷剂",
+    "Direct-drive ice breaking system": "直驱式碎冰系统",
+    "Automatic water makeup with float valve control": "浮球阀控制自动补水",
+    "Full polyurethane foam insulation for efficiency": "全聚氨酯发泡保温，高效节能",
+    "Water-cooled condenser for consistent output in hot climates": "水冷冷凝器，炎热气候下输出稳定",
+    "Bitzer 4HE compressor with industrial rating": "Bitzer 4HE工业级压缩机",
+    "PLC control system with automatic diagnostics": "PLC控制系统，自动诊断",
+    "High ambient temperature design up to 45°C": "高环境温度设计，可承受45°C",
+    "Marine-grade piping for saltwater environments": "船用级管道，适合盐水环境",
+    "High-capacity water-cooled condenser for peak efficiency": "大容量水冷冷凝器，效率卓越",
+    "Bitzer semi-hermetic compressor for long service life": "Bitzer半封闭压缩机，使用寿命长",
+    "Dual ice discharge ports for flexible installation": "双出冰口，安装灵活",
+    "Automatic load management system": "自动负载管理系统",
+    "Corrosion-resistant stainless steel construction": "防腐蚀不锈钢结构",
+    "Heavy-duty water-cooled refrigeration system": "重型水冷制冷系统",
+    "Hanbell RG compressor with capacity control": "Hanbell RG压缩机，带容量控制",
+    "Touchscreen PLC with remote monitoring capability": "触摸屏PLC，支持远程监控",
+    "Automatic ice thickness control for consistent quality": "自动冰厚控制，品质稳定",
+    "Comprehensive safety system with alarms": "全面安全系统，带报警功能",
+    "316 stainless steel evaporator for maximum corrosion resistance": "316不锈钢蒸发器，最佳耐腐蚀性",
+    "Hanbell RG compressor for heavy industrial use": "Hanbell RG压缩机，适合重工业使用",
+    "Automated ice production and storage management": "自动化制冰与储冰管理",
+    "Hot gas defrost with heat recovery option": "热气除霜，可选热回收",
+    "Dual refrigeration circuit for 24/7 reliability": "双制冷回路，24/7可靠运行",
+    "High-capacity 316 stainless steel evaporator bank": "大容量316不锈钢蒸发器组",
+    "Hanbell RG series compressor with slide valve": "Hanbell RG系列压缩机，带滑阀",
+    "PLC touchscreen control with full automation": "PLC触摸屏控制，全自动化",
+    "Energy-efficient operation with variable speed control": "节能运行，变频控制",
+    "Remote IoT monitoring and diagnostics": "远程IoT监控与诊断",
+    "Twin independent refrigeration circuits for redundancy": "双独立制冷回路，互为冗余",
+    "Hanbell RG heavy-duty compressor": "Hanbell RG重型压缩机",
+    "Full SCADA integration capability": "完整SCADA集成能力",
+    "Automated ice weighing and packaging interface": "自动称重与包装接口",
+    "Comprehensive energy consumption monitoring": "综合能耗监控",
+    "Mega-capacity multi-evaporator bank design": "超大容量多蒸发器组设计",
+    "Hanbell RG compressor with energy optimization": "Hanbell RG压缩机，能量优化",
+    "Automated CIP cleaning system": "自动CIP清洗系统",
+    "Heat recovery for process water preheating": "热回收用于工艺水预热",
+    "Complete production reporting and analytics": "完整生产报告与数据分析",
+    "Ultra-high output with modular evaporator expansion": "超高产量，蒸发器模块化扩展",
+    "Hanbell RG twin compressor configuration": "Hanbell RG双压缩机配置",
+    "SCADA-ready control system with full automation": "SCADA就绪控制系统，全自动化",
+    "Evaporative condenser option for desert climates": "可选蒸发式冷凝器，适应沙漠气候",
+    "Compliance with international CE and ISO standards": "符合国际CE和ISO标准",
+    "High-voltage 6000V motor for maximum energy efficiency": "6000V高压电机，能效最大化",
+    "Hanbell RG industrial screw compressor": "Hanbell RG工业螺杆压缩机",
+    "Full hot-gas defrost with heat recovery": "全热气除霜，带热回收",
+    "Automated ice storage and retrieval system": "自动化储冰与取冰系统",
+    "Remote expert support with IoT connectivity": "IoT远程专家支持",
+    "Twin screw compressor configuration for N+1 redundancy": "双螺杆压缩机配置，N+1冗余",
+    "Hanbell RG with variable frequency drive": "Hanbell RG压缩机，变频驱动",
+    "Evaporative condenser for extreme climate operation": "蒸发式冷凝器，适应极端气候",
+    "SCADA with full production analytics and reporting": "SCADA完整生产分析与报告",
+    "Ammonia-free R404A system for safety compliance": "无氨R404A系统，安全合规",
+    "Flagship 50-ton daily production capacity": "旗舰级日产50吨制冰能力",
+    "Hanbell RG dual screw compressor system": "Hanbell RG双螺杆压缩机系统",
+    "Full turnkey ice plant design with storage and packaging": "全套交钥匙制冰厂设计，含储冰和包装",
+    "Advanced energy management system": "先进能源管理系统",
+    "Worldwide service and installation support": "全球服务与安装支持",
+    "Titanium plate evaporator for seawater corrosion resistance": "钛板蒸发器，耐海水腐蚀",
+    "Bitzer 4HE compressor for reliable operation": "Bitzer 4HE压缩机，运行可靠",
+    "Water-cooled condenser optimized for tropical waters": "水冷冷凝器，针对热带水域优化",
+    "Compact footprint suitable for vessel installation": "紧凑占地，适合船舶安装",
+    "Automatic fresh water flushing system after each cycle": "每次循环后自动淡水冲洗系统",
+    "Titanium plate evaporator with anti-corrosion coating": "钛板蒸发器，带防腐蚀涂层",
+    "Bitzer compressor with seawater-duty sealing": "Bitzer压缩机，带海水工况密封",
+    "Direct seawater ice making capability": "直接海水制冰能力",
+    "Automatic salinity control system": "自动盐度控制系统",
+    "Compact marine-grade design for limited spaces": "紧凑船用级设计，适合有限空间",
+    "Seawater-grade titanium plate evaporator": "海水级钛板蒸发器",
+    "Bitzer compressor with high ambient kit": "Bitzer压缩机，带高温环境套件",
+    "Water-cooled condenser with marine water pump": "水冷冷凝器，配船用海水泵",
+    "Automatic ice thickness monitoring": "自动冰厚监测",
+    "Anti-corrosion treated frame and panels": "防腐蚀处理框架和面板",
+    "High-output titanium evaporator for seawater ice making": "高产量钛蒸发器，用于海水制冰",
+    "Bitzer 4HE compressor with capacity control": "Bitzer 4HE压缩机，带容量控制",
+    "Water-cooled system for stable tropical operation": "水冷系统，热带地区运行稳定",
+    "Automatic desalination cycle for ice quality": "自动脱盐循环，保证冰质",
+    "PLC controller with marine monitoring interface": "PLC控制器，带船用监控界面",
+    "Industrial-grade titanium evaporator bank": "工业级钛蒸发器组",
+    "Seawater-cooled condenser with titanium tubes": "海水冷却冷凝器，钛管材质",
+    "Automated ice production with remote monitoring": "自动化制冰，远程监控",
+    "Heavy-duty anti-corrosion protection system": "重型防腐蚀保护系统",
+    "Large titanium evaporator for high-volume seawater ice": "大型钛蒸发器，用于高产量海水制冰",
+    "Bitzer compressor with energy optimization": "Bitzer压缩机，能量优化",
+    "Touchscreen PLC with marine monitoring system": "触摸屏PLC，配船用监控系统",
+    "Automatic ice storage and retrieval interface": "自动储冰与取冰接口",
+    "Comprehensive anti-corrosion package for coastal installation": "全面防腐蚀方案，适合沿海安装",
+    "Large titanium evaporator for continuous seawater operation": "大型钛蒸发器，适合连续海水运行",
+    "Bitzer or Hanbell compressor options available": "可选Bitzer或Hanbell压缩机",
+    "Water-cooled system with marine heat exchanger": "水冷系统，配船用换热器",
+    "Automated ice production with remote diagnostics": "自动化制冰，远程诊断",
+    "Marine-grade electrical and control system": "船用级电气和控制系统",
+    "High-capacity titanium evaporator with anti-fouling coating": "大容量钛蒸发器，带防污涂层",
+    "Bitzer or Hanbell screw compressor option": "可选Bitzer或Hanbell螺杆压缩机",
+    "PLC touchscreen with full automation and reporting": "PLC触摸屏，全自动化和报告",
+    "Seawater-duty pump and piping system": "海水工况泵和管道系统",
+    "Twin-circuit titanium evaporator for 24/7 reliability": "双回路钛蒸发器，24/7可靠运行",
+    "Bitzer or Hanbell compressor with slide valve": "Bitzer或Hanbell压缩机，带滑阀",
+    "Full SCADA integration for remote fleet management": "完整SCADA集成，远程机群管理",
+    "Automated ice weighing and packaging system": "自动称重和包装系统",
+    "Seawater-grade titanium condenser tubes": "海水级钛冷凝管",
+    "Mega-capacity multi-evaporator titanium bank": "超大容量多蒸发器钛组",
+    "Bitzer or Hanbell dual compressor configuration": "Bitzer或Hanbell双压缩机配置",
+    "Automated CIP cleaning system for seawater applications": "自动CIP清洗系统，适用于海水应用",
+    "Complete production reporting and analytics suite": "完整生产报告与分析套件",
+    "Ultra-high output titanium evaporator system": "超高产量钛蒸发器系统",
+    "Bitzer or Hanbell twin screw compressor configuration": "Bitzer或Hanbell双螺杆压缩机配置",
+    "SCADA-ready control with full automation": "SCADA就绪控制，全自动化",
+    "Evaporative condenser option for port installations": "可选蒸发式冷凝器，适合港口安装",
+    "Compliance with international marine and CE standards": "符合国际船用和CE标准",
+    "High-voltage motor with titanium evaporator system": "高压电机配钛蒸发器系统",
+    "Bitzer or Hanbell industrial screw compressor": "Bitzer或Hanbell工业螺杆压缩机",
+    "Full hot-gas defrost with seawater heat recovery": "全热气除霜，海水热回收",
+    "Bitzer or Hanbell with variable frequency drive": "Bitzer或Hanbell压缩机，变频驱动",
+    "Titanium evaporative condenser for seawater use": "钛蒸发式冷凝器，适用于海水环境",
+    "Ammonia-free R404A system with marine safety compliance": "无氨R404A系统，符合海洋安全规范",
+    "Flagship 50-ton daily seawater ice production capacity": "旗舰级日产50吨海水制冰能力",
+    "Bitzer or Hanbell dual screw compressor system": "Bitzer或Hanbell双螺杆压缩机系统",
+    "Full turnkey ice plant design with automated packaging": "全套交钥匙制冰厂设计，自动包装",
+    "Advanced energy management with seawater heat recovery": "先进能源管理，海水热回收",
+    "Worldwide service and coastal installation support": "全球服务与沿海安装支持"
+  }
+}

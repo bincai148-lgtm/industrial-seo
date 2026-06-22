@@ -1,7 +1,9 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { getFreshWaterEvaporators } from "@/lib/evaporators"
 import { SITE_URL } from "@/lib/constants"
+import Breadcrumb from "@/components/Breadcrumb"
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -32,18 +34,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FlakeIceEvaporatorsListing({ params }: Props) {
   const { locale } = await params
   const evaporators = getFreshWaterEvaporators()
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
+  const catT = await getTranslations({ locale, namespace: 'category' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
-      <nav className="text-sm text-gray-500 mb-6">
-        <Link href={`/${locale}`} className="hover:text-blue-600">Home</Link>
-        <span className="mx-2">/</span>
-        <Link href={`/${locale}/machines`} className="hover:text-blue-600">Machines</Link>
-        <span className="mx-2">/</span>
-        <span className="text-gray-800">Flake Ice Evaporators</span>
-      </nav>
+      <Breadcrumb items={[
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('machines'), href: `/${locale}/machines` },
+        { label: catT('flake-ice-evaporators') },
+      ]} />
 
-      <h1 className="text-4xl font-bold mb-2">Icesnow Flake Ice Evaporators</h1>
+      <h1 className="text-4xl font-bold mb-2">{catT('flake-ice-evaporators')}</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
         Complete specifications for {evaporators.length} flake ice evaporators — the core freezing component for industrial flake ice machines. From 0.3 to 50 tons daily capacity, each evaporator is engineered for reliable ice production.
       </p>

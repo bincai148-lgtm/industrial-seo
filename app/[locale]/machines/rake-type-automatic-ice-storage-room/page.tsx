@@ -37,7 +37,7 @@ export default async function Page({ params }: Props) {
   const category = getCategoryBySlug("rake-type-automatic-ice-storage-room")
   if (!category) notFound()
   return (
-    <CategoryPage category={category}>
+    <CategoryPage category={category} locale={locale}>
       <div className="mt-12 border-t pt-8">
         <h2 className="text-2xl font-bold mb-4">About Rake Type Automatic Ice Storage Rooms</h2>
         <div className="prose max-w-none text-gray-600 space-y-4">

@@ -162,7 +162,7 @@ export default async function CommercialIceMakerPage({ params }: Props) {
           dimensions: machine.dimensions,
           categoryName: "Commercial Ice Maker",
         }
-        return <ProductDetailContent product={productContent} categorySlug="commercial-ice-maker" />
+        return <ProductDetailContent product={productContent} categorySlug="commercial-ice-maker" locale={locale} />
       })()}
 
       {related.length > 0 && (

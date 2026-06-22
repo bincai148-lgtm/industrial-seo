@@ -159,7 +159,7 @@ export default async function IceBlockMachinePage({ params }: Props) {
           compressorBrand: machine.compressorBrand,
           categoryName: "Ice Block Machine",
         }
-        return <ProductDetailContent product={productContent} categorySlug="ice-block-machine" />
+        return <ProductDetailContent product={productContent} categorySlug="ice-block-machine" locale={locale} />
       })()}
 
       {related.length > 0 && (

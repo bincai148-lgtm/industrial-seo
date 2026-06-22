@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function HomePage({ params }: Props) {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: 'home' })
+  const hp = await getTranslations({ locale, namespace: 'homepage' })
   const common = await getTranslations({ locale, namespace: 'common' })
 
   const machines = getAllMachines()
@@ -114,20 +115,20 @@ export default async function HomePage({ params }: Props) {
       <section className="mb-16">
         <h2 className="text-2xl font-bold mb-6">{t('evaporators')}</h2>
         <p className="text-gray-600 mb-6">
-          Complete range of 18 flake ice evaporators from 0.3 to 50 tons — the core freezing component for industrial flake ice machines. Available with Φ240 to Φ2381 ice falling hole diameters.
+          {hp('evaporator_desc')}
         </p>
         <div className="flex flex-wrap gap-3">
           <Link href="/machines/flake-ice-evaporators" className="bg-green-600 text-white px-6 py-3 rounded-xl font-medium hover:bg-green-700 transition-colors">
-            Browse All Evaporators →
+            {hp('browse_evaporators')} →
           </Link>
           <Link href="/machines/flake-ice-evaporators/icesnow-10-ton-flake-ice-evaporator" className="border border-gray-300 px-6 py-3 rounded-xl font-medium hover:bg-gray-50 transition-colors text-sm">
-            10 Ton Evaporator
+            {hp('ton_evaporator', { capacity: '10' })}
           </Link>
           <Link href="/machines/flake-ice-evaporators/icesnow-20-ton-flake-ice-evaporator" className="border border-gray-300 px-6 py-3 rounded-xl font-medium hover:bg-gray-50 transition-colors text-sm">
-            20 Ton Evaporator
+            {hp('ton_evaporator', { capacity: '20' })}
           </Link>
           <Link href="/machines/flake-ice-evaporators/icesnow-50-ton-flake-ice-evaporator" className="border border-gray-300 px-6 py-3 rounded-xl font-medium hover:bg-gray-50 transition-colors text-sm">
-            50 Ton Evaporator
+            {hp('ton_evaporator', { capacity: '50' })}
           </Link>
         </div>
       </section>
@@ -158,14 +159,14 @@ export default async function HomePage({ params }: Props) {
         <h2 className="text-2xl font-bold mb-6">{t('tools')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <Link href="/tools/ice-production-calculator" className="border rounded-xl p-6 bg-white hover:shadow-md transition-shadow block">
-            <h3 className="font-semibold mb-2">Ice Production Calculator</h3>
-            <p className="text-sm text-gray-600 mb-4">Calculate daily ice production requirements based on your cooling needs.</p>
-            <span className="text-blue-600 text-sm font-medium">{t('browse_all', { count: 0 }).replace('0', '')}→</span>
+            <h3 className="font-semibold mb-2">{hp('tool_calculator_title')}</h3>
+            <p className="text-sm text-gray-600 mb-4">{hp('tool_calculator_desc')}</p>
+            <span className="text-blue-600 text-sm font-medium">{hp('try_now')} →</span>
           </Link>
           <Link href="/tools/cooling-load-calculator" className="border rounded-xl p-6 bg-white hover:shadow-md transition-shadow block">
-            <h3 className="font-semibold mb-2">Cooling Load Calculator</h3>
-            <p className="text-sm text-gray-600 mb-4">Determine the cooling capacity needed for your specific application.</p>
-            <span className="text-blue-600 text-sm font-medium">Try Now →</span>
+            <h3 className="font-semibold mb-2">{hp('tool_cooling_title')}</h3>
+            <p className="text-sm text-gray-600 mb-4">{hp('tool_cooling_desc')}</p>
+            <span className="text-blue-600 text-sm font-medium">{hp('try_now')} →</span>
           </Link>
           <div className="border rounded-xl p-6 bg-white">
             <h3 className="font-semibold mb-2">{t('custom_solution')}</h3>
@@ -196,25 +197,25 @@ export default async function HomePage({ params }: Props) {
           </Link>
         ))}
         <Link href="/machines/flake-ice-evaporators" className="mx-2 text-green-600 hover:underline">
-          Evaporators
+          {t('evaporators')}
         </Link>
       </div>
 
       {/* Category links */}
       <div className="mt-8 border-t pt-8">
-        <h2 className="text-xl font-bold mb-4 text-center">Browse Ice Machines by Category</h2>
+        <h2 className="text-xl font-bold mb-4 text-center">{hp('browse_by_category')}</h2>
         <div className="flex flex-wrap justify-center gap-3">
-          <Link href="/ice-machines/water-cooled-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Water Cooled</Link>
-          <Link href="/ice-machines/air-cooled-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Air Cooled</Link>
-          <Link href="/ice-machines/seawater-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Seawater</Link>
-          <Link href="/ice-machines/fresh-water-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Fresh Water</Link>
-          <Link href="/ice-machines/under-5-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Under 5 Ton</Link>
-          <Link href="/ice-machines/5-to-10-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">5-10 Ton</Link>
-          <Link href="/ice-machines/10-to-20-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">10-20 Ton</Link>
-          <Link href="/ice-machines/20-to-50-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">20-50 Ton</Link>
-          <Link href="/ice-machines/bitzer-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Bitzer Compressor</Link>
-          <Link href="/ice-machines/hanbell-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Hanbell Compressor</Link>
-          <Link href="/ice-machines/danfoss-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">Danfoss Compressor</Link>
+          <Link href="/ice-machines/water-cooled-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('water_cooled')}</Link>
+          <Link href="/ice-machines/air-cooled-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('air_cooled')}</Link>
+          <Link href="/ice-machines/seawater-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('seawater')}</Link>
+          <Link href="/ice-machines/fresh-water-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('fresh_water')}</Link>
+          <Link href="/ice-machines/under-5-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('under_5_ton')}</Link>
+          <Link href="/ice-machines/5-to-10-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('range_5_10_ton')}</Link>
+          <Link href="/ice-machines/10-to-20-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('range_10_20_ton')}</Link>
+          <Link href="/ice-machines/20-to-50-ton-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('range_20_50_ton')}</Link>
+          <Link href="/ice-machines/bitzer-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('bitzer_compressor')}</Link>
+          <Link href="/ice-machines/hanbell-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('hanbell_compressor')}</Link>
+          <Link href="/ice-machines/danfoss-compressor-flake-ice-machine" className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm">{hp('danfoss_compressor')}</Link>
         </div>
       </div>
     </main>

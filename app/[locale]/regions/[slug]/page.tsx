@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { notFound } from "next/navigation"
 import { getAllRegionSlugs, getRegionBySlug } from "@/lib/machines"
@@ -46,12 +47,13 @@ export default async function RegionPage({ params }: Props) {
   if (!region) notFound()
 
   const machines = getProductsByRegion(slug)
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Regions", href: `/${locale}/regions` },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('regions'), href: `/${locale}/regions` },
         { label: region.name },
       ]} />
 
@@ -65,7 +67,7 @@ export default async function RegionPage({ params }: Props) {
           <p className="text-sm text-gray-500 mb-4">{machines.length} machine{machines.length !== 1 ? "s" : ""} available in {region.name}</p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {machines.map(machine => (
-              <ProductCard key={machine.slug} product={machine} />
+              <ProductCard key={machine.slug} product={machine} locale={locale as any} />
             ))}
           </div>
         </>

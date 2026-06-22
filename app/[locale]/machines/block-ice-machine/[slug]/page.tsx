@@ -167,7 +167,7 @@ export default async function BlockIceMachinePage({ params }: Props) {
           dimensions: machine.dimensions,
           categoryName: "Block Ice Machine",
         }
-        return <ProductDetailContent product={productContent} categorySlug="block-ice-machine" />
+        return <ProductDetailContent product={productContent} categorySlug="block-ice-machine" locale={locale} />
       })()}
 
       {related.length > 0 && (

@@ -169,7 +169,7 @@ export default async function TubeIceMachinePage({ params }: Props) {
           weight: machine.weight,
           categoryName: "Tube Ice Machine",
         }
-        return <ProductDetailContent product={productContent} categorySlug="tube-ice-machine" />
+        return <ProductDetailContent product={productContent} categorySlug="tube-ice-machine" locale={locale} />
       })()}
 
       {related.length > 0 && (

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { categories } from "@/lib/categories"
 import { SITE_URL } from "@/lib/constants"
@@ -50,21 +51,26 @@ const colorMap: Record<string, { border: string; hoverBorder: string; title: str
 
 export default async function MachinesCategoryPage({ params }: Props) {
   const { locale } = await params
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
+  const catT = await getTranslations({ locale, namespace: 'category' })
+  const mp = await getTranslations({ locale, namespace: 'machinesPage' })
+
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Machines" },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('machines') },
       ]} />
 
-      <h1 className="text-4xl font-bold mb-2">Icesnow Industrial Ice Machines</h1>
+      <h1 className="text-4xl font-bold mb-2">{mp('title')}</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
-        Complete range of industrial ice making solutions. Find the right machine, component, or system for your specific ice production needs.
+        {mp('description')}
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {categories.map(cat => {
           const colors = colorMap[cat.color] || colorMap.blue
+          const catName = catT(cat.slug)
           return (
             <Link
               key={cat.slug}
@@ -72,7 +78,7 @@ export default async function MachinesCategoryPage({ params }: Props) {
               className={`block border-2 ${colors.border} rounded-xl p-8 hover:shadow-lg ${colors.hoverBorder} transition-all bg-white`}
             >
               <div className="flex items-start justify-between mb-3">
-                <h2 className={`text-xl font-bold ${colors.title}`}>{cat.name}</h2>
+                <h2 className={`text-xl font-bold ${colors.title}`}>{catName}</h2>
                 {cat.hasProducts && (
                   <span className={`text-xs ${colors.badge} px-2 py-1 rounded-full font-medium`}>
                     {cat.productCount} models
@@ -81,7 +87,7 @@ export default async function MachinesCategoryPage({ params }: Props) {
               </div>
               <p className="text-gray-600 text-sm leading-relaxed">{cat.description}</p>
               <div className={`mt-4 flex items-center font-medium ${colors.title}`}>
-                <span>Browse {cat.name.split(" ")[0]}</span>
+                <span>Browse {catName.split(" ")[0]}</span>
                 <span className="ml-2">→</span>
               </div>
             </Link>

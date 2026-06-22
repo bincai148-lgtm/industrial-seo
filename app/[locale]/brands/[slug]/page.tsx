@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { notFound } from "next/navigation"
 import { getBrandBySlug } from "@/lib/machines"
@@ -47,12 +48,13 @@ export default async function BrandPage({ params }: Props) {
   if (!brand) notFound()
 
   const machines = getProductsByBrand(slug)
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Brands", href: `/${locale}/brands` },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('brands'), href: `/${locale}/brands` },
         { label: brand.name },
       ]} />
 
@@ -66,7 +68,7 @@ export default async function BrandPage({ params }: Props) {
           <p className="text-sm text-gray-500 mb-4">{machines.length} machine{machines.length !== 1 ? "s" : ""}</p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {machines.map(machine => (
-              <ProductCard key={machine.slug} product={machine} />
+              <ProductCard key={machine.slug} product={machine} locale={locale as any} />
             ))}
           </div>
         </>

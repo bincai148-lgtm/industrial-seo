@@ -157,7 +157,7 @@ export default async function IceCrusherMachinePage({ params }: Props) {
           dimensions: machine.dimensions,
           categoryName: "Ice Crusher Machine",
         }
-        return <ProductDetailContent product={productContent} categorySlug="ice-crusher-machine" />
+        return <ProductDetailContent product={productContent} categorySlug="ice-crusher-machine" locale={locale} />
       })()}
 
       {related.length > 0 && (

@@ -59,6 +59,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const t = await getTranslations({ locale, namespace: 'nav' })
   const foot = await getTranslations({ locale, namespace: 'footer' })
   const common = await getTranslations({ locale, namespace: 'common' })
+  const catT = await getTranslations({ locale, namespace: 'category' })
 
   const orgJsonLd = organizationJsonLd()
   const webJsonLd = websiteJsonLd()
@@ -148,7 +149,7 @@ export default async function LocaleLayout({ children, params }: Props) {
                         href={`/machines/${cat.slug}`}
                         className="block px-3 py-2 rounded-md hover:bg-gray-50 hover:text-blue-600 text-sm leading-tight"
                       >
-                        {cat.name}
+                        {catT(cat.slug)}
                         {cat.hasProducts && <span className="text-xs text-gray-400 ml-1">({cat.productCount})</span>}
                       </Link>
                     ))}

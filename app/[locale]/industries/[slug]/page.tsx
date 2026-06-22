@@ -1,13 +1,16 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { notFound } from "next/navigation"
-import { getAllIndustrySlugs, getIndustryBySlug } from "@/lib/machines"
+import { getAllIndustrySlugs, getIndustryBySlug, getAllIndustrySlugs as getAllSlugs } from "@/lib/machines"
 import { getProductsByIndustry } from "@/lib/all-products"
 import { getIndustryContent } from "@/lib/industry-content"
 import { getLandingPageData } from "@/lib/landing-pages"
 import { SITE_URL } from "@/lib/constants"
 import ProductCard from "@/components/ProductCard"
 import Breadcrumb from "@/components/Breadcrumb"
+import { getTranslatedIndustry } from "@/lib/translate"
+import type { Locale } from "@/lib/i18n/locales"
 
 export const revalidate = 86400
 
@@ -50,6 +53,10 @@ export default async function IndustryPage({ params }: Props) {
 
   const machines = getProductsByIndustry(slug)
   const content = getIndustryContent(industry.name, slug, machines.length)
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
+
+  const loc = locale as Locale
+  const displayName = getTranslatedIndustry(loc, industry.name)
 
   // Determine relevant landing page slugs for this industry
   const landingPages = [
@@ -66,13 +73,13 @@ export default async function IndustryPage({ params }: Props) {
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Industries", href: `/${locale}/industries` },
-        { label: industry.name },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('industries'), href: `/${locale}/industries` },
+        { label: displayName },
       ]} />
 
       <h1 className="text-4xl font-bold mb-2">
-        Ice Machines for {industry.name}
+        Ice Machines for {displayName}
       </h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
         {industry.description}
@@ -97,7 +104,7 @@ export default async function IndustryPage({ params }: Props) {
           <p className="text-sm text-gray-500 mb-4">{machines.length} machine{machines.length !== 1 ? "s" : ""} found</p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {machines.map(machine => (
-              <ProductCard key={machine.slug} product={machine} />
+              <ProductCard key={machine.slug} product={machine} locale={locale as any} />
             ))}
           </div>
         </>
@@ -140,7 +147,7 @@ export default async function IndustryPage({ params }: Props) {
       <div className="mt-12 border-t pt-8">
         <h2 className="text-2xl font-bold mb-4">Explore Other Industries</h2>
         <div className="flex flex-wrap gap-3">
-          {getAllIndustrySlugs()
+          {getAllSlugs()
             .filter(s => s !== slug)
             .slice(0, 6)
             .map(slug => {
@@ -152,7 +159,7 @@ export default async function IndustryPage({ params }: Props) {
                   href={`/${locale}/industries/${slug}`}
                   className="px-4 py-2 border rounded-lg hover:bg-gray-50 transition-colors text-sm"
                 >
-                  {ind.name}
+                  {getTranslatedIndustry(loc, ind.name)}
                 </Link>
               )
             })}

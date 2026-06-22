@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { getTranslations } from 'next-intl/server'
 import { Link } from "@/lib/i18n/navigation"
 import { getAllIndustries } from "@/lib/machines"
 import { SITE_URL } from "@/lib/constants"
@@ -36,22 +37,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function IndustriesPage({ params }: Props) {
   const { locale } = await params
   const industries = getAllIndustries()
+  const bc = await getTranslations({ locale, namespace: 'breadcrumb' })
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
       <Breadcrumb items={[
-        { label: "Home", href: `/${locale}` },
-        { label: "Industries" },
+        { label: bc('home'), href: `/${locale}` },
+        { label: bc('industries') },
       ]} />
 
-      <h1 className="text-4xl font-bold mb-2">Industries We Serve</h1>
+      <h1 className="text-4xl font-bold mb-2">{bc('industries')}</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-3xl">
         Industrial ice machines are used across diverse sectors. Find the right ice machine for your specific industry application.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {industries.map(industry => (
-          <IndustryCard key={industry.slug} industry={industry} />
+          <IndustryCard key={industry.slug} industry={industry} locale={locale as any} />
         ))}
       </div>
 

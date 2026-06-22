@@ -42,14 +42,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function FlakeIceMachinePage({ params }: Props) {
-  const { slug } = await params
+  const { locale, slug } = await params
   const machines = getAllMachines().filter(m => !m.name.toLowerCase().includes("seawater"))
   const machine = machines.find(m => m.slug === slug)
   if (!machine) notFound()
 
   return (
     <main className="p-10 max-w-6xl mx-auto">
-      <MachineDetailContent machine={machine} />
+      <MachineDetailContent machine={machine} locale={locale} />
     </main>
   )
 }

@@ -1,17 +1,18 @@
 import { Machine } from "@/lib/types"
 
-export default function SpecTable({ machine }: { machine: Machine }) {
+export default function SpecTable({ machine, specLabels }: { machine: Machine; specLabels?: Record<string, string> }) {
+  const _ = (key: string, fallback: string) => specLabels?.[key] || fallback
   const specs: [string, string][] = [
-    ["Ice Type", machine.type],
-    ["Daily Capacity", `${machine.capacity} Ton`],
-    ["Power Consumption", `${machine.power} kW`],
-    ["Cooling Method", machine.cooling],
-    ["Refrigerant", machine.refrigerant],
-    ["Compressor", machine.compressor],
-    ["Evaporator Material", machine.evaporator],
-    ["Dimensions", machine.dimensions],
-    ["Weight", `${machine.weight} kg`],
-    ["Voltage", machine.voltage],
+    [_("iceType", "Ice Type"), machine.type],
+    [_("dailyCapacity", "Daily Capacity"), `${machine.capacity} Ton`],
+    [_("powerConsumption", "Power Consumption"), `${machine.power} kW`],
+    [_("coolingMethod", "Cooling Method"), machine.cooling],
+    [_("refrigerant", "Refrigerant"), machine.refrigerant],
+    [_("compressor", "Compressor"), machine.compressor],
+    [_("evaporatorMaterial", "Evaporator Material"), machine.evaporator],
+    [_("dimensions", "Dimensions"), machine.dimensions],
+    [_("weight", "Weight"), `${machine.weight} kg`],
+    [_("voltage", "Voltage"), machine.voltage],
   ]
 
   return (

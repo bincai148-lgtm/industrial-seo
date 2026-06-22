@@ -37,7 +37,7 @@ export default async function Page({ params }: Props) {
   const category = getCategoryBySlug("screw-ice-delivery-system")
   if (!category) notFound()
   return (
-    <CategoryPage category={category}>
+    <CategoryPage category={category} locale={locale}>
       <div className="mt-12 border-t pt-8">
         <h2 className="text-2xl font-bold mb-4">About Screw Ice Delivery Systems</h2>
         <div className="prose max-w-none text-gray-600 space-y-4">
